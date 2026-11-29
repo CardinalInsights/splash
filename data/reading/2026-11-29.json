@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:28:08+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Resilience",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Cyberattack hits U.K. work and pensions department, some systems still offline",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNE1MNkM4bTktYjJzLVhpcEpzdGV2M29Sb2p3TWE2NW96aFV2ZTJKcjVRRm0xX09qejFLM2tUQnJkSnhPd3JBYlpSTTNvTUZ4TWF1YTB6MFZVSktfRkI4eWpOaUhLYVhHbXhVbHBmcFEtamJOVW9RX1pMVVkzSkl0Y2NuNTU?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-11-28",
+      "summary": "Covers a cyberattack on the UK Work and Pensions Department that left some systems offline. Title only; no text supplied for detailed summary.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "AI and the Future of Canadian Policing: AI is already reshaping Canadian policing. Is it well governed?",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOENKZWRWNDhFVHhieC04ZFJXQ21JWWUtOTNVNEJ6eTlBa25BQm9rYkFhOEZydExZdEswdTVYdDhfZ0phcTk3ank0OVltTTl0VEtGQ21oSGFEVUt2WHBFbGc2MnBFWlc1OFJ3aC1IZ2xVWDA3a25kcUZhRktnNUZPUF9idHlaSUZFLXJvV0pyM19GeDlPOVo5aURiMmZtVnc0WmdEQ1kza0plQXZvSXN0czR6MkxTT0JrcVRnRmFEVDRsanFDbVM5Ml9KeDVCRVl6cFBIM0JHWHR5OXB5ZkJn?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-11-29",
+      "summary": "Examines whether artificial intelligence reshaping Canadian policing is adequately governed. Title only; no text supplied for detailed summary.",
+      "tags": [
+        "AI Governance",
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "What smart people are saying about Leopold Aschenbrenner's leaked investor letter",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU01MMUFQOVhWbzZsZDFQXzQ0RWwwblNfNXRZT3dqLXlXU2VCOTQxZ0xlYVhCcUdwcnk0eWFVYldSYm9nVVd3YVloRE9ORk9fMDNJMHJBUUo0eHBHdDV1QzJlUHktMmRxUGZHSEFWOUxjN2s5UHVxTUtqUFFUWWlCSEJWQXkzdmRKRW01M3Zob0pia3l6MHhtc1JiXzhONHhTV01CVHdNYkZKQ0k4MFpBVg?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-11-29",
+      "summary": "Discusses commentary from experts regarding Leopold Aschenbrenner's leaked investor letter. Title only; no text supplied for detailed summary.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3E0M2VPai1lUnZhZnNkV180UWdpLXYyam1HREo0TnZCWHBLMTNXSmVhRk4yZWVKNGZvaWdmOUVLMkYzQ3BzaEZ4MXZIbTVzcVpqUTBlcjBfSVkwalRnaF9TdGNPaFcxQUloOXpUT3A5ZW5TX1ltYnI0RTNtZ0JqMHJIOVMtN3ZlekpWajVqVGFob0pnTnU2U3BmS1FGOU8xMHZBTFFzdnJEcWd3Q2RUdFJzSEpReEdrd1ZsdHJyR2tjeThHRjBnblp3WUpLMkhmc2htZ2ptZi1EWC1L?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-11-28",
+      "summary": "Live coverage of NASA and SpaceX launching Northrop Grumman Cygnus spacecraft to the International Space Station. Title only; no text supplied for detailed summary.",
+      "tags": [
+        "Space"
+      ]
+    },
+    {
+      "title": "Katie Harbath on the 'Collision' of Tech and Democracy",
+      "url": "https://techpolicy.press/katie-harbath-on-the-collision-of-tech-and-democracy",
+      "source": "Tech Policy Press",
+      "date": "2026-11-29",
+      "summary": "Katie Harbath, former Facebook trust and safety executive, discusses her book on technology and democracy's collision. Interview conducted after US midterm elections, examining how tech industry decisions impact politics.",
+      "tags": [
+        "Information Disorder",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Iran reportedly used Starlink in war with US",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "summary": "Iran allegedly used Starlink satellites to assist strikes on American military bases. SpaceX imposed strict identity-verification requirements following the incident. Elon Musk reportedly became enraged upon discovery.",
+      "tags": [
+        "Space",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "source": "Wired",
+      "date": "2026-11-29",
+      "summary": "Global institutions from the US to Australia are restricting smart glasses use, including Ray-Ban Meta specs, due to privacy concerns about unauthorised filming.",
+      "tags": [
+        "Privacy",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
+      "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+      "source": "Wired",
+      "date": "2026-11-29",
+      "summary": "Setting up Apple's new parental controls in iOS 27 proved extremely difficult, requiring two months of effort with Apple support assistance.",
+      "tags": [
+        "Child Safety",
+        "Privacy"
+      ]
+    }
+  ]
+}

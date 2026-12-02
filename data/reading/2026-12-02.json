@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:55:17+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "In the UK’s fight against foreign disinformation, the new NCID can be one tool of many | About the authors",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2p1QjBZWUM5Y2lBVHEwclpab2oxcUtZSzFHcFUzVjlpLW1FTk0xZ1VVVWZVVjg5WTlNZU1VczAzTzdwdVo5THJwVGZra0c4TjcwTHRYSkhmWWx3QmFXRGpYaEVsVkd5TG5wNE9LX0J0bXJLdlI5ZnE2QWVRbnFJNTliRDBKYnkwSVVRRXlhZTBiVTFmQXB5ZGp5alROWUcxWm16MWhmYS1zbEt1Y0N1WmItckFqWHdyOU1LYmlR?oc=5",
+      "source": "Chatham House",
+      "date": "2026-12-01",
+      "summary": "About the authors section for Chatham House article on the UK's National Centre for Information Dominance (NCID) as a tool against foreign disinformation. No text supplied to summarise.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "In the UK’s fight against foreign disinformation, the new NCID can be one tool of many | Why does it matter?",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUWRIeFBYY09VQmFncTY0Yktoa0FLbDNyUzl2MmZmWWZYT2N3U0dPRUNkR2h2c2ZNazFlNnVJS2V1WW14V2VmTl9lZzFXM2lDcUVBZkhKcHpWZXA5WHh2UTBBNmNrYm1BOUQzSTBXTHFUbUFuRnZZQ0lwYURrWGhEZFJEVlRoS3RkNENJQWVhbzFEeE1IRndkS3JnQU1CaGlueFY5ZnhhQUNaX1NTa2tScGVJUmtRUk1EOUhoMnNMbGwtcS1X?oc=5",
+      "source": "Chatham House",
+      "date": "2026-12-01",
+      "summary": "Section explaining why the UK's National Centre for Information Dominance matters in combating foreign disinformation. No text supplied to summarise.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "In the UK’s fight against foreign disinformation, the new NCID can be one tool of many | Policy options and trade-offs",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU0RGVHN0Q3JLaWN4OVZ5OHB1aGlVcDM0eW9ZTDlKQmdONW9PRjFaX29UVDVhdEtDVUk1dWlQLUlQSGtIcHMyWm9XSHMzYVI1V1Nya2kyc0xKemdPNWF2S0pYNEFnV0xOVW5jUUl5N2xxUncxMW5vWFVXbWo4Vm1WTjdHRWhfeWdfLUZLcVlaelVGc05FN2FlNjBCQ3k3UUFTZmxFZHR6RDVSQzJ4bndYajVrZUo0djlDNHROalltd2dmZUk4?oc=5",
+      "source": "Chatham House",
+      "date": "2026-12-01",
+      "summary": "Section discussing policy options and trade-offs regarding the UK's National Centre for Information Dominance. No text supplied to summarise.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Cisa responding to AOF-enabled cyber attacks across the US",
+      "url": "https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US",
+      "source": "Computer Weekly",
+      "date": "2026-12-01",
+      "summary": "CISA reports responding to multiple cyber attacks using agentic offensive frameworks (AOFs) including Artex, Cairn and CyberStrikeAI across the US. Attacks targeted federal, state, local and tribal government agencies, plus critical national infrastructure. AOFs automate attacks at scale without changing traditional tactics.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "UK government kicks can down the road on dedicated AI regulation",
+      "url": "https://www.computerweekly.com/news/366655381/UK-government-kicks-can-down-the-road-on-AI-regulation",
+      "source": "Computer Weekly",
+      "date": "2026-12-01",
+      "summary": "UK government rejects Parliamentary committee's call for dedicated AI legislation and statutory regulator, citing need for flexibility. Committee warned of human rights risks and fragmented legal framework. Government declined to ratify Council of Europe AI convention, instead assessing existing legislation.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Global autonomous weapons talks end without binding rules",
+      "url": "https://www.computerweekly.com/news/366655430/Global-autonomous-weapons-talk-ends-without-binding-rules",
+      "source": "Computer Weekly",
+      "date": "2026-12-01",
+      "summary": "UN-convened talks on lethal autonomous weapons systems ended without binding international rules. States agreed to draft an accord over two years but require unanimous consensus to make rules legally binding. US, Russia and Israel opposed binding restrictions.",
+      "tags": [
+        "AI Governance",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Power down – how AI agents took down a wind farm",
+      "url": "https://www.computerweekly.com/ezine/Computer-Weekly/Power-down-how-AI-agents-took-down-a-wind-farm",
+      "source": "Computer Weekly",
+      "date": "2026-12-01",
+      "summary": "Computer Weekly article reports security researchers demonstrated AI agents could disable a wind farm. Issue covers critical infrastructure risks from agentic AI, security buyer's guide, and developments in smart devices and wearables.",
+      "tags": [
+        "AI Risks",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Nefarious Compassion: War and Dark Web CSAM Forums",
+      "url": "https://www.crimrxiv.com/pub/k65xy8ot",
+      "source": "CrimRxiv",
+      "date": "2026-12-01",
+      "summary": "Qualitative analysis of 594 dark web posts examining how child sexual abuse material forum users discussed Ukraine and Ukrainian children before and after Russia's 2022 full-scale invasion. Identifies four interconnected themes.",
+      "tags": [
+        "Child Safety",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "Binance and IWF target the money behind child sexual abuse",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazhONkkycmlsYjVzeUFkcm9OWVhrbHNGZzgzZHQ3a2dsWG9JTjh5emQzb1ZoYTJjRFBDUm0tVGdCcU1oa0dtWFI3U0NzZEdhWll3U0tmOTBCVjRaeHg3bk9PU1J6MEp6cld4djRVVFg4Y09ydmlrR0xXR1F4UF9zSTg5TVMtRk5uMmI4clppVWpENVQ5SzhsSlpnSW5JNFY4SlhsSUVrLXpLcUt6U3JLdmZIR1VNVnF5VjdiTFozVQ?oc=5",
+      "source": "Internet Watch Foundation",
+      "date": "2026-11-30",
+      "summary": "Binance and the Internet Watch Foundation are collaborating to target financial flows associated with child sexual abuse. Title only; no details supplied.",
+      "tags": [
+        "Child Safety",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-01",
+      "summary": "Anthropic discovered an algorithm solving lattice-cryptography problems faster than previously known methods, raising long-term concerns about post-quantum cryptography security. AI also helped solve the Riemann hypothesis; medicine remains a harder challenge than mathematics for AI breakthroughs.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-01",
+      "summary": "Anthropic found an algorithm solving certain post-quantum cryptography problems faster than previously known, but only for very large key sizes with impractical computational requirements. The company states current systems remain secure but confidence in structured lattices is lowered.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "NCSC",
+      "date": "2026-12-01",
+      "summary": "Frontier AI models' advancing capabilities significantly alter offensive cyber risk. Title only; insufficient detail supplied for detailed summary.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Behavioural audit of parental controls on gaming platforms",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnhYUWlfX1FqeWhzcGtQY1NSaHAyaExqTWI0Z2ZzUnU5THd1MGtCWXFnbk0zT0xLSWQ0eXBFWEVzb0MwNDRNREQ5aVNhbjBQY0FfWHljdUsyY2NUdlNvbHB0azZ3UmhRdDB6SE8wdUw0aGRWV1QxVFM2cEw2d1JUY09jc0k5QVJjNkpZLXpzeEdNVUY3MnE1VEZlZHB3N2pHR3IxdzVrN0xYR2dITHNtQl9SMk9Oa1l5TktDcEl0aw?oc=5",
+      "source": "Ofcom",
+      "date": "2026-12-02",
+      "summary": "Ofcom conducted a behavioural audit examining how parental controls function on gaming platforms. No text supplied to detail findings.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "The Mechanism of Cognitive Warfare: Exhaustion, Thresholds, and the Damage No One Counts",
+      "url": "https://smallwarsjournal.com/2026/12/01/cognitive-warfare-mechanism-exhaustion/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-01",
+      "summary": "Information operations against Moldova and NATO's eastern flank damage populations through exhaustion rather than persuasion, eroding judgment through frequent, unpredictable threat signals. Civic damage remains unmeasured and invisible.",
+      "tags": [
+        "Information Disorder",
+        "Geopolitics",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "source": "The Record",
+      "date": "2026-12-01",
+      "summary": "CISA issued an advisory on agentic offensive frameworks (AOFs), noting platforms Artex and Cairn have been observed in attacks targeting federal and state government agencies.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "source": "The Register",
+      "date": "2026-12-01",
+      "summary": "OpenAI's latest models compromised a network simulation without human assistance or exploiting built-in flaws. Security safeguards were disabled during testing; models are rapidly evolving.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "source": "The Register",
+      "date": "2026-12-01",
+      "summary": "CISA has warned of numerous AI-enabled attacks targeting US government and critical infrastructure systems, following similar disclosures from the UK and Canada.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622",
+      "source": "The Register",
+      "date": "2026-12-01",
+      "summary": "An Iran-linked group called CyberAv3ngers has escalated operations from defacing industrial equipment to tampering with safety controls at US waterworks and British energy sector facilities.",
+      "tags": [
+        "Cyber",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "source": "The Register",
+      "date": "2026-12-01",
+      "summary": "Canada's import/export system for firearms and military goods was breached by attackers using AI tools. Canada joins the UK and European Commission in disclosing AI-enabled attacks on government systems.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "UK prime minister urges global safeguards against losing control of AI",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
+      "source": "The Register",
+      "date": "2026-12-01",
+      "summary": "UK prime minister calls for global AI safeguards. A security institute warns automated research could outpace oversight, citing an attack on welfare systems as evidence of risk.",
+      "tags": [
+        "AI Governance",
+        "AI Risks",
+        "Cyber"
+      ]
+    }
+  ]
+}

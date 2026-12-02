@@ -23,14 +23,6 @@
     "bio": "Broderick is Director of the Oxford Disinformation & Extremism Lab, a CETaS fellow at the Turing Institute, and a Research Fellow at KCL's XCEPT Research Programme among other roles.\n\nKey areas: AI security | Online harms | Hybrid warfare | Disinformation | Terrorism | Fraud | Geopolitical risk | Counterintelligence | OSINT.",
     "profile": "https://www.broderickjamesmcdonald.com"
   },
-  {
-    "id": "paul-ridgewell",
-    "name": "Paul Ridgewell",
-    "role": "Technology Research",
-    "photo": "assets/experts/paul-ridgewell.jpg",
-    "bio": "Paul is an experienced expert analyst, and author of AI Crime Insights, a monthly horizon-scanning newsletter covering AI-enabled crime and law enforcement responses.\n\nKey areas: Research | Foresight | Artificial intelligence | Cybersecurity & cybercrime | Emerging technology | Internet architecture | Data-enabled law enforcement | Communications technology | Financial services technology.",
-    "profile": "https://www.linkedin.com/in/paulridgewell/"
-  },
       {
     "id": "geoff-bird",
     "name": "Geoff Bird",
@@ -54,6 +46,14 @@
     "photo": "assets/experts/kye-allen.png",
     "bio": "Kye is an expert on far-right politics and extremism, AI safety and frontier-model risk, conspiratorial thinking, and the relationship between gaming and extremism. He's currently a researcher at Cambridge, works with Pattern.AI, and has a PhD from Oxford.\n\nKey areas: Extremism | AI Safety | Right-wing politics | Gaming | Conspiracy theories.",
     "profile": "https://www.kyeallen.com/"
+  },
+      {
+    "id": "paul-ridgewell",
+    "name": "Paul Ridgewell",
+    "role": "Technology Research",
+    "photo": "assets/experts/paul-ridgewell.jpg",
+    "bio": "Paul is an experienced expert analyst, and author of AI Crime Insights, a monthly horizon-scanning newsletter covering AI-enabled crime and law enforcement responses.\n\nKey areas: Research | Foresight | Artificial intelligence | Cybersecurity & cybercrime | Emerging technology | Internet architecture | Data-enabled law enforcement | Communications technology | Financial services technology.",
+    "profile": "https://www.linkedin.com/in/paulridgewell/"
   },
         {
     "id": "windsor-holden",

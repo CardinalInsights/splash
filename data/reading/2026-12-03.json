@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:22:30+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "My Apple Watch Recorded Other Peoples’ Conversations",
+      "url": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+      "source": "404 Media",
+      "date": "2026-12-02",
+      "summary": "Apple Watch's Siri Recap and Live Rewind features listen to wearers and surrounding people, producing AI summaries and 15-second audio transcripts. The author tested these features and found they recorded conversations without participants' knowledge.",
+      "tags": [
+        "Privacy",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "source": "404 Media",
+      "date": "2026-12-02",
+      "summary": "Apple Watch's Siri Recap recorded the author's conversation with a barista without consent, including personal details. The Watch also captured unrelated conversations between other patrons about holiday plans, drunken activities, and private family information the author hadn't consciously heard.",
+      "tags": [
+        "Privacy",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Quantum poses the next big cybersecurity threat. Urgent preparation is needed",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVRhT0FlekhlcXZlMjF4VWNtYWExOWhhTlRZZXRwSEpKSUJNaDkwV20wUlZrNTFHZ3FWcVpNeEFOZnNuRFdnR3E5aVhXbm9ManJCajFMNlFrMjYyYS1LLTh0dXo4dHNfcXZydGxLYm9UenU0YjFPTDV1MW0yaWNpQnUxRzJnNXdYME5yanVfOE9lR2dvWXc3ekNVdzNYUXRJYXVpQUd2OXJmZw?oc=5",
+      "source": "Chatham House",
+      "date": "2026-12-02",
+      "summary": "Chatham House report on quantum computing's cybersecurity threat. Urgent preparation needed for organisations to address post-quantum risks.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The EU's ban on AI nudifiers starts today. Nine of the biggest ones are still online.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0pzVXBoZm03MTE2a19Lemg4ZFRmWXpkWFV2d0tVRUczLWNVcTZqS3FFNzFreTlGVDlFalMwNVJWTktsVTVYZDlvLWt2MkJBZ0VwZHZ6SXBsODlwQUdub2V3TEZhZWMtSkYwWm1YY09tWWlPMW8taGlrNFhOOUwyUDFsV1lDcDJvYjVLbVdIcXp3SkRROF9BZ2ZzTkNsSEhKNlU3QWNvWTVaWTRhcEE?oc=5",
+      "source": "Indicator",
+      "date": "2026-12-02",
+      "summary": "EU ban on AI nudifiers commenced. Nine major platforms offering such services remain online despite the prohibition.",
+      "tags": [
+        "AI Governance",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Terrorists Aren’t Waiting for AI Safety to Catch Up",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjFDcHhVbEVlTk9HN3g5bTNPdFVUOVg5WU9QS0E3dHp5SUE3elRqdWw0VVYzdWhhR0RCbUdZemppRDRqeDN0NjgwWUxBMzYtOFZXZEg1aU1wOU8zaThqakg1Z3RuOWVUWWRwdmxpOHJlRnBxTDhvRDlCZV9mMmdHRUJzWTVTR3NlR18tYUJzUER1Zw?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-02",
+      "summary": "Article examining how terrorist organisations are leveraging and deploying AI without waiting for safety measures to mature.",
+      "tags": [
+        "AI Risks",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "source": "NCSC",
+      "date": "2026-12-02",
+      "summary": "NCSC advisory emphasises urgent migration to post-quantum cryptography, referencing US guidance on the importance of organisations meeting specified transition timelines.",
+      "tags": [
+        "Cyber",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "AI is Becoming a Fraud Intermediary. Are Payment Rules Ready?",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/ai-becoming-fraud-intermediary-are-payment-rules-ready",
+      "source": "RUSI Commentary",
+      "date": "2026-12-02",
+      "summary": "AI systems are becoming fraud intermediaries; fraudsters need only deceive AI tools rather than humans. Payment regulations have not yet adapted to this shifted risk landscape.",
+      "tags": [
+        "AI Risks",
+        "AI Governance",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "AI is Becoming a Fraud Intermediary. Are Payment Rules Ready?",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/ai-becoming-fraud-intermediary-are-payment-rules-ready",
+      "source": "RUSI Publications",
+      "date": "2026-12-02",
+      "summary": "AI systems are becoming fraud intermediaries; fraudsters need only deceive AI tools rather than humans. Payment regulations have not yet adapted to this shifted risk landscape.",
+      "tags": [
+        "AI Risks",
+        "AI Governance",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "EU AI Act Bans Nonconsensual AI \"Nudes\" With No Clear Standard",
+      "url": "https://reclaimthenet.org/eu-ai-act-bans-nonconsensual-ai-nudes",
+      "source": "Reclaim The Net",
+      "date": "2026-12-02",
+      "summary": "If you're tired of censorship and surveillance, subscribe to Reclaim The Net . Starting this Wednesday, December 2, the EU AI Act’s ban on AI systems that generate or manipulate realistic intimate images of an identifiable person without consent, and those that generate child sexual abuse material, comes into force.…",
+      "tags": [
+        "AI Governance",
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "The Resilience Race",
+      "url": "https://smallwarsjournal.com/2026/12/02/the-resilience-race/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-02",
+      "summary": "Abstract Western security policy remains weighted toward deterring and defeating conventional military aggression, yet states face increasing exposure to sustained coercion below the threshold of kinetic war. Cyber operations, economic pressure, illicit networks, sabotage, information manipulation, supply-chain dependency, and attacks on public confidence can be combined to degrade a society’s…",
+      "tags": [
+        "Resilience",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "DWP hack: data may not have been stolen, but the damage was done in other ways",
+      "url": "https://theconversation.com/dwp-hack-data-may-not-have-been-stolen-but-the-damage-was-done-in-other-ways-298032",
+      "source": "The Conversation (UK technology)",
+      "date": "2026-12-02",
+      "summary": "When the prime minister, Andy Burnham, told MPs on Monday that the cyber-attack on the Department for Work and Pensions (DWP) had been enabled by AI, he offered one line of comfort. There was, he said, “no evidence at this point that personal data has been taken”. That is welcome…",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+      "url": "https://therecord.media/spyware-pegasus-poland-israel",
+      "source": "The Record",
+      "date": "2026-12-02",
+      "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "source": "The Record",
+      "date": "2026-12-02",
+      "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+      "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+      "source": "The Record",
+      "date": "2026-12-02",
+      "summary": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+      "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "source": "The Register",
+      "date": "2026-12-02",
+      "summary": "AI-assisted cryptanalysis adds another reason to worry",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+      "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+      "source": "The Register",
+      "date": "2026-12-02",
+      "summary": "And seven other orgs likely fell victim to similar attacks, too",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The Cyber Conflict We See and the One We Miss",
+      "url": "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss/",
+      "source": "War on the Rocks",
+      "date": "2026-12-02",
+      "summary": "Refrigeration systems malfunctioned across US military bases and European supermarkets in 2026, raising questions about potential cyber attacks. An US Army base in Arizona and naval station in Rhode Island reported incidents in August; French supermarkets were hit in October; Belgian, Estonian, Finnish, Irish, Luxembourgish, Dutch and Swedish supermarkets in November. Connection unclear despite joint investigation.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Making AUKUS Pillar 2 deliver: A scenario-driven capability pathway",
+      "url": "https://www.aspi.org.au/report/making-aukus-pillar-2-deliver/",
+      "source": "ASPI",
+      "date": "2026-12-02",
+      "summary": "ASPI Defence Fellow proposes scenario-driven capability pathway for AUKUS Pillar 2, starting with shared operational problems rather than particular technologies. Recommends assessing existing capabilities and interoperability before directing experimentation toward gaps. Success should be measured by demonstrated performance against operational requirements and time to initial fielding, not initiative numbers alone.",
+      "tags": [
+        "Future Defence",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "UK government pools £1bn cloud spend in single buying programme",
+      "url": "https://www.computerweekly.com/news/366655616/UK-government-pools-1bn-cloud-spend-in-single-buying-programme",
+      "source": "Computer Weekly",
+      "date": "2026-12-02",
+      "summary": "UK government launched National Cloud Infrastructure Programme to pool approximately £1bn annual cloud spending into single buying programme managed by Government Commercial Agency. Aims to provide faster market access, greater choice, reduced supplier reliance, improved resilience and AI-scale infrastructure. Industry engagement opens this month; first stage expected late 2027; formal procurement to start by year-end.",
+      "tags": [
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Celosphere 2026: Carsten Thoma exhorts customers to refuse surrender to AI black boxes",
+      "url": "https://www.computerweekly.com/news/366655637/Celosphere-2026-Carsten-Thoma-exhorts-customers-to-refuse-surrender-to-AI-black-boxes",
+      "source": "Computer Weekly",
+      "date": "2026-12-02",
+      "summary": "Celonis chairman urged customers to resist passive reliance on US AI frontier models, citing IDC research showing 69% of organisations report significant gaps between AI spending and measurable outcomes. Celonis unveiled Enterprise AI Platform featuring Context Model and Apollo natural language interface. Also developing specialised foundation models Delphi Tab, Time and Event from Ikigai Labs acquisition.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    }
+  ]
+}

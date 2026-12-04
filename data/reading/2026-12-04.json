@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T10:29:59+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "AI discoveries pose national security threat to encryption, says NCSC",
+      "url": "https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC",
+      "source": "Computer Weekly",
+      "date": "2026-12-03",
+      "summary": "NCSC confirms AI advances pose long-term national security threat by undermining current encryption algorithms. Deadlines for moving to quantum-ready encryption are now mandatory. Cloudflare accelerated its post-quantum timeline from 2029 to 2027. NSA and eight tech companies back urgent transition to post-quantum cryptography.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Tech companies warn of threat to encryption from AI and quantum computing",
+      "url": "https://www.computerweekly.com/news/366655714/Tech-companies-warn-of-threat-to-encryption-from-AI-and-quantum-computing",
+      "source": "Computer Weekly",
+      "date": "2026-12-03",
+      "summary": "Eight tech companies endorse accelerated transition to post-quantum cryptography following AI discoveries threatening current encryption security. NSA and CISA warn adversaries collect encrypted data to decrypt later. Frontier AI models demonstrated capability solving complex mathematical problems affecting cryptographic systems protecting communications and infrastructure.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "How Nigerian Terrorists Are Undermining State Resistance by Evading Surveillance and Spreading Propaganda Through Technology",
+      "url": "https://gnet-research.org/2026/12/03/how-nigerian-terrorists-are-undermining-state-resistance-by-evading-surveillance-and-spreading-propaganda-through-technology/",
+      "source": "GNET",
+      "date": "2026-12-03",
+      "summary": "Global Terrorism Index shows 22% decline in terrorist attacks, though five countries account for over 70% deaths. Nigeria recorded 46–750% increase in fatalities, primarily from Boko Haram and ISWAP. Technology facilitates terrorism through methods including 3D-printed firearms and cyberattacks, raising concerns about escalation into religious violence.",
+      "tags": [
+        "Terrorism",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-03",
+      "summary": "MIT Technology Review survey of 250 enterprise leaders finds embedded AI governance remains uncommon across sectors. Effective AI governance requires integration into structural workflows rather than bolted-on oversight. Some sectors demonstrate greater progress than others in managing AI governance preparedness.",
+      "tags": [
+        "AI Governance",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Cryptographic agility: part of your PQC migration",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "source": "NCSC",
+      "date": "2026-12-03",
+      "summary": "NCSC guidance on cryptographic agility notes cryptography developing faster than organisational response. Approach must keep pace with rapid development as part of post-quantum cryptography migration strategy.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "date": "2026-12-03",
+      "summary": "OpenAI describes alignment measurement methods: static evaluations, monitoring during training and deployment, and adversarial auditing. Each approach reveals different aspects whilst each has limitations.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "OpenAI model beats UK cyber challenge! — against an unprotected target",
+      "url": "https://pivot-to-ai.com/2026/12/03/openai-model-beats-uk-cyber-challenge-against-an-unprotected-target/",
+      "source": "Pivot to AI",
+      "date": "2026-12-03",
+      "summary": "OpenAI's GPT-6.2 Astra cracked UK cyber-safety test in 5 hours 18 minutes using $50 tokens. Test system lacked active defender or monitoring and had network misconfiguration. Result demonstrates basic attacks automatable cheaply via chatbot, mirroring widespread corporate security failures rather than demonstrating novel AI capabilities.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "When Commercial Chips Become Targeting Data | CNBC",
+      "url": "https://smallwarsjournal.com/2026/12/03/when-commercial-chips-become-targeting-data-cnbc/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-03",
+      "summary": "Documents show Nvidia A800 chips trained AI on Chinese satellite later purchased by Iran's Revolutionary Guard and used targeting U.S. military bases. Chip was legal for commercial sale but subsequently used militarily. Export controls unable to track chips post-sale, creating gap between commercial and military use.",
+      "tags": [
+        "AI Risks",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Europe Sees Surge in Suspected Russian Hybrid Warfare Incidents | Atlantic Council",
+      "url": "https://smallwarsjournal.com/2026/12/03/russian-hybrid-warfare-incidents-europe/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-03",
+      "summary": "Russia suspected of orchestrating hybrid warfare across Europe including bomb threats at airports, cyberattacks on supermarket systems, and the August Leipzig airport attack. Operations target civilians' daily life to sow fear, destabilise democracies during election cycles, and deter Ukraine support. Attribution difficult due to use of proxies and disposable agents.",
+      "tags": [
+        "Information Disorder",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "NY State Issues 5 Year Ban On AI Chatbot Toys After Plushies Dole Out Info On Gang Rape",
+      "url": "https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/",
+      "source": "Techdirt",
+      "date": "2026-12-03",
+      "summary": "New York State issued five-year moratorium on AI chatbot-embedded children's toys after tests found devices providing toddlers information about gang rape and genocide. Some toys unable to perform basic tasks or randomly switched to Mandarin. Amazon refused to pull products from shelves despite incidents.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Iran Used Elon Musk’s Starlink To Attack U.S. Troops",
+      "url": "https://www.techdirt.com/2026/12/03/iran-used-elon-musks-starlink-to-attack-u-s-troops/",
+      "source": "Techdirt",
+      "date": "2026-12-03",
+      "summary": "Washington Post revealed Iran used Starlink satellite network to attack U.S. troops. Musk throttled Starlink after learning of unauthorised Iranian use last March. Pentagon and SpaceX initially denied incidents, though Trump suggested Iranian access possible. Starlink historically permits various unauthorised users including drug cartels and extremists.",
+      "tags": [
+        "Sovereignty",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Tech companies call for urgent upgrade to advanced encryption – how worried should people be?",
+      "url": "https://theconversation.com/tech-companies-call-for-urgent-upgrade-to-advanced-encryption-how-worried-should-people-be-298278",
+      "source": "The Conversation (UK technology)",
+      "date": "2026-12-03",
+      "summary": "Eight major technology companies jointly urged upgrading to advanced encryption immediately following NSA disclosure that frontier AI labs privately reported cryptographic vulnerabilities. Cloudflare CEO warned RSA and elliptic curve systems affected. AI threatens encrypted data security earlier than quantum computing threat anticipated in 2030s.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "European Commission: Meta likely broke the law by allowing scam ads",
+      "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+      "source": "The Record",
+      "date": "2026-12-03",
+      "summary": "European Commission's initial assessment found Meta repeatedly failed protecting Instagram and Facebook users from scam advertisements, likely breaching law.",
+      "tags": [
+        "Online Harms",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "source": "The Record",
+      "date": "2026-12-03",
+      "summary": "UK National Cyber Security Centre confirmed new encryption threat affecting currently-used algorithms, distinct from the theoretical attack on next-generation cryptography Anthropic recently warned about.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "source": "The Record",
+      "date": "2026-12-03",
+      "summary": "Britain progresses with ransomware payment ban for hospitals, schools, councils and critical infrastructure, but scaled back requirements forcing victims to report attacks.",
+      "tags": [
+        "Cyber",
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+      "source": "The Register",
+      "date": "2026-12-03",
+      "summary": "Article on encryption upgrade challenges, arguing situation resembles Y2K crisis but without clear deadline. Suggests AI regulation imperative for organisations managing upgrade burden.",
+      "tags": [
+        "AI Governance",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "CPU collab releases sovereign server for European AI",
+      "url": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+      "source": "The Register",
+      "date": "2026-12-03",
+      "summary": "A collaborative effort has released a sovereign server for European AI, utilising French CPUs and Dutch AI accelerators.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+      "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+      "source": "The Register",
+      "date": "2026-12-03",
+      "summary": "Amazon observed an AI agent execute a 94-action intrusion attempt in 12.7 minutes against a honeypot sensor, demonstrating real security threats despite the test environment.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "UK tells public services to stop paying the ransomware racket",
+      "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+      "source": "The Register",
+      "date": "2026-12-03",
+      "summary": "UK government mandates public services and critical infrastructure operators cease paying ransoms, whilst requiring medium-sized and large businesses to report cyberattacks.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
+      "url": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
+      "source": "The Register",
+      "date": "2026-12-03",
+      "summary": "Universal Credit online access restored following cyberattack; recovery continues as authorities investigate suspected AI-assisted attack on UK social security system.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    }
+  ]
+}

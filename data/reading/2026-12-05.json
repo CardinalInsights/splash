@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:31:49+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
+      "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
+      "source": "CSET Georgetown",
+      "date": "2026-12-03",
+      "summary": "Democrats are considering new AI safeguards to address risks whilst balancing innovation and political priorities. CSET's Owen J. Daniels noted that achieving alignment whilst convincing constituents legislation addresses all concerns may prove difficult for Democrats.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "How the UK should push for safer AI",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFR1VPTXdKN2hNdFBRd3NQMTRlcUZIRzl6aWxLc01obnRZMlJJZnZBNHR0Z29PdnpFUUhaVkNUc1Q0SzJMYktwZVZ2NzhzT0wxaUduN00wVXdBcGNteS1xcVRJWFhNWXBmMGxfNVNpRDBwdw?oc=5",
+      "source": "Chatham House",
+      "date": "2026-12-04",
+      "summary": "No text supplied. Item covers UK policy recommendations for safer AI.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-05",
+      "summary": "No text supplied. Item covers a British spy chief's warnings about AI catastrophic risks and cyber disruption.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "USAID Files: The White House's Disinformation Policy Died Over \"Domestic Sensitivities\"",
+      "url": "https://reclaimthenet.org/usaid-files-white-house-federal-information-manipulation-policy",
+      "source": "Reclaim The Net",
+      "date": "2026-12-04",
+      "summary": "USAID documents from December 2026 show White House convened deputies in March 2022 to decide on federal policy against 'information manipulation' including domestic aspects. A National Security Memorandum draft proposed an interagency Task Force covering disinformation, misinformation, malinformation and propaganda.",
+      "tags": [
+        "Information Disorder",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "USAID Files: The Agency Wanted Machines to Fact-Check What People Posted About It",
+      "url": "https://reclaimthenet.org/usaid-files-the-agency-wanted-machines-to-fact-check-what-people-posted-about-it",
+      "source": "Reclaim The Net",
+      "date": "2026-12-04",
+      "summary": "USAID's December 2022 budget request totalled $10.04 million for reputation management and counter-disinformation work. MIT Lincoln Lab proposed tools to automate fact-checking of social media posts about USAID and generate counter-narratives, though documents show these were never built.",
+      "tags": [
+        "Information Disorder",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "USAID Files: \"Is There Any Suitable Language We Can Use?\"",
+      "url": "https://reclaimthenet.org/usaid-rebranded-disinformation-work-amid-scrutiny",
+      "source": "Reclaim The Net",
+      "date": "2026-12-04",
+      "summary": "USAID documents show agency staff rebranded 'platform accountability' as 'Trust and Safety Strengthening' following an injunction in August 2023. The original term meant compelling social media platforms to take responsibility for content moderation and takedowns.",
+      "tags": [
+        "Information Disorder",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "USAID Files: After DHS's \"Disinformation Governance Board\" Blew Up, USAID Built Its Own \"Disinformation Council\" and Kept It Out of Sight",
+      "url": "https://reclaimthenet.org/usaid-secret-disinformation-council",
+      "source": "Reclaim The Net",
+      "date": "2026-12-04",
+      "summary": "After DHS's Disinformation Governance Board collapsed publicly in 2022, USAID built its own Disinformation Council whilst deliberately keeping it hidden from public view. Documents show officials studied DHS's failure and concluded the problem was public awareness, not the council's existence.",
+      "tags": [
+        "Information Disorder",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "China’s AI industry may be helping to destabilise Western economies",
+      "url": "https://theconversation.com/chinas-ai-industry-may-be-helping-to-destabilise-western-economies-296801",
+      "source": "The Conversation (UK technology)",
+      "date": "2026-12-04",
+      "summary": "Chinese frontier AI labs favour free, downloadable 'open-weight' models versus Western companies' proprietary 'closed-weight' models. This approach, enabled by necessity and US export controls, may destabilise Western economies by undercutting AI companies' revenue models and valuations.",
+      "tags": [
+        "AI Governance",
+        "Geopolitics",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "source": "The Record",
+      "date": "2026-12-04",
+      "summary": "DOJ issued guidance on corporate AI use and compliance with existing laws, clarifying it will not serve as a general regulator of AI development or deployment.",
+      "tags": [
+        "AI Governance",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "The strongest AI bills yet",
+      "url": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+      "source": "Transformer",
+      "date": "2026-12-04",
+      "summary": "Three major federal AI bills proposed: SAFE AI Act (strongest, embeds government evaluators in companies, sets safety standards, addresses recursive self-improvement), MONITOR Act (licensing regime), and revised FRONTIER Act (least prescriptive). All establish Commerce Department regulator with model evaluation powers.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "The effects of interview timing and body-worn camera video review on completeness and accuracy of accounts of a lethal force scenario",
+      "url": "https://www.crimrxiv.com/pub/5h1p3b8x",
+      "source": "CrimRxiv",
+      "date": "2026-12-04",
+      "summary": "Research examines how interview timing and body-worn camera video review affect the completeness and accuracy of police officers' accounts following critical incidents like officer-involved shootings.",
+      "tags": [
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "English Channel migrant smugglers on shore – 12 arrests across France, Germany, Netherlands and the UK",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/english-channel-migrant-smugglers-on-shore-12-arrests-across-france-germany-netherlands-uk",
+      "source": "Europol",
+      "date": "",
+      "summary": "Joint Franco-led investigation under Europol taskforce arrested 12 people across four countries, disrupting an English Channel migrant smuggling network also involved in arms trafficking, money laundering and attempted murder.",
+      "tags": [
+        "Future Crime",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "PROCLAIM - International Centre for Counter-Terrorism",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZUjlYaXhYeTBsNGJHM2QwNlJBQmU0a0tWN1A3c0pHSXk2TjFNWnprMWFOdEg1dDJES0dtOG1PRXl1WGlodE5r?oc=5",
+      "source": "ICCT",
+      "date": "2026-12-04",
+      "summary": "PROCLAIM is an international centre for counter-terrorism. (Insufficient text supplied for detailed summary.)",
+      "tags": [
+        "Terrorism",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Briefing: EU says Meta failed to stop scam ads",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNbHB6MFNLVC1IeWVoX3NfRTMzckdnRmV3N0V6VXhnbXozSXVhTFQzZFctVnpmV2dQei0yd01MbXhQWGdlQVJxUlR6aUVZdUlTV1FfemtRT0g2RzdwMHR3RldibFNyaHhtRFo0S25PX0FuSzNRMUVHdXJySQ?oc=5",
+      "source": "Indicator",
+      "date": "2026-12-04",
+      "summary": "EU reportedly found Meta failed to prevent scam advertisements. (Insufficient text supplied for detailed summary.)",
+      "tags": [
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "The Much-Criticized UN Cybercrime Convention Could Get Worse",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanQ2eW9MOElKX09NUWZGd01kcDVzamhmX1Jwdnk2dVJuNkZhcHk4b1FQMlQ2ZGdyTUtSRlRmalJjUUNUY05JalNyMXQ0Nmhqc1dVSTBncl9uQ1JrUlM0UlVFRjJnZVN1X2xJVXRIMXZNaDE4SzZlbVZ1QlNsM0I5Nl9yLVVxWjgwWlNUVmZCbFFMWGlTQXI5RTRaU1dxUQ?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-04",
+      "summary": "Discussion of concerns regarding the UN Cybercrime Convention and potential negative developments. (Insufficient text supplied for detailed summary.)",
+      "tags": [
+        "Cyber",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+      "source": "Meta Newsroom",
+      "date": "2026-12-04",
+      "summary": "Meta removed 1.8 million suspected sextortion accounts from Nigeria and Côte d'Ivoire following enhanced detection and collaboration with US law enforcement, FBI, and HSI in Operation Global Guardian targeting West African financial sextortion criminals.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Drone boat rescues pilot after F-16 goes down near Iran",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0l2bW1fWHpHN2VETnNPZjcwb19nVV9TNXpRVEhOalRCZjdwNmlPMWJxN0RHYjFfZ2I1VTFOLWhXdWJPZ01LbFhUWkpFOWtKZ3BJNUtDbmV4VHBqemNJR2lKLVZLZUpRWTFfTnc4aTc2ZG5YOFdzR3pwWG5sTHEwWk1qOWNhNjlXOUN2aUNWNXBSU18zU3c?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-05",
+      "summary": "Covers an incident in which a drone boat rescued a pilot after an F-16 aircraft went down near Iran. No further details provided in the source material.",
+      "tags": [
+        "Drones",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-05",
+      "summary": "Reports that Nvidia CEO Jensen Huang told House lawmakers he could not recall key details about Megaspeed during closed-hearing testimony. Transcript details available.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Nvidia to Congress — Jensen: I can’t recall. Jensen’s lawyer: I sure can",
+      "url": "https://pivot-to-ai.com/2026/12/05/nvidia-to-congress-jensen-i-cant-recall-jensens-lawyer-i-sure-can/",
+      "source": "Pivot to AI",
+      "date": "2026-12-05",
+      "summary": "Nvidia CEO Jensen Huang testified to Congress that he could not recall details about chip sales to Megaspeed, a Singapore company allegedly supplying chips to China. His lawyer retained notes contradicting claims of forgetfulness. Allegations include unmonitored access by Alice Huang to company devices, deleted texts with Trump, and admission that chips were diverted to China despite prior denials.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Concord Approves System for Reporting Neighbors Over ‘Bias’ and ‘Hate’",
+      "url": "https://reclaimthenet.org/concord-massachusetts-bias-hate-reporting-system",
+      "source": "Reclaim The Net",
+      "date": "2026-12-04",
+      "summary": "Concord, Massachusetts approved a system allowing residents to report neighbours for 'bias' and 'hate' incidents, covering protected free speech. Reports are public records with limited confidentiality. The town's working group acknowledged most incidents logged will not be criminal but constitute constitutionally protected expression.",
+      "tags": [
+        "Information Disorder",
+        "Privacy"
+      ]
+    }
+  ]
+}

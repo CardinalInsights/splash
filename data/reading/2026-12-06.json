@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:33:24+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Understanding police-recorded stalking involving young people aged under 18 years",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmRJNC0yUG5iQXJRU1h6SnFHQmlBZ2NfdS1Ma0JuVzk2Y0hxM0hZZTJuXzJNcXo2MHdnX0JaeVY1bWRtbnM3b0xwMTFSX1dIeHVKa0dYZGE4Y0hrNzQyNDJ3dUNtbnRMT2R6NWFwZFdyTm8zNC1nX0FpM3g5bnp3b2tQMjZQR0lmOFZkTmVKM0w4V2ZFNmtsMzE2c1FVenhlMEtrdjFLZXBoUTFyUHpabmdTbjJKVktfTkEw?oc=5",
+      "source": "College of Policing",
+      "date": "2026-12-06",
+      "summary": "Understanding police-recorded stalking involving young people aged under 18 years. No text supplied; covers stalking of minors based on title.",
+      "tags": [
+        "Child Safety",
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic report identifying weaknesses in online cryptography and support faster adoption of NIST's post-quantum standards, which remain unaffected by these flaws.",
+      "tags": [
+        "AI Risks",
+        "Cyber",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic separately identified weaknesses in internet security cryptography, rooted in current mathematical systems. They disclosed findings to US government and acknowledged being frontier companies referenced in NSA's December post-quantum cryptography transition announcement.",
+      "tags": [
+        "AI Risks",
+        "Cyber",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "US military investigating if friendly fire downed F-16 near Iran",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaVmpkUlR1eU1vVEdVY3RrS0szMUV6QUxaai1CTU1DeTIxUEZXYzhqYUxIeVRsSEpHNVBMejl2MFh3RFphVjRzYWNXQTJZMjhJZUEtYllwMzRwSk5ZU2E5Nlk1UEdfUWZxRVJzN3JzVWFXSUMwTU5ZWG1yc9IBgAFBVV95cUxNQTYwMXdnTEY3ODBBc3Y5emh0T2lHV3YwM19fOTJSODVMaS1OR2pTTHpZMXJpSkhrRFdMbHJUc3JEajhTR09manVLUnlvaEpNNzJBMEIzLTdtUXlfcUZ4ZGhvV3ZRTDVtb05JOGVGeUhRbzF2b1hKV243VksyREhfMw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-06",
+      "summary": "US military investigating if friendly fire downed F-16 near Iran. No text supplied; covers military incident based on title.",
+      "tags": [
+        "Future Defence",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1FlTEF0bnJkZ2hGeDVJNXRxcDI5clR4M2ZuY2NLXzlBYklENTdrTE5mM2pBbUM3SDFtaGtkdWtaRTBYRWM3QVNzN1FKTm1SMldlQWROelFIM0tYY2xMOVd6UEJSXzdBdWRVeTBlMVBjUkxWQzBFSHhWVTlpZHNhdGVWdGJUc0RSSnpMbFhyWDhtZldsNkJ6VXltaXZMNXBZMXhzRDBjY2V6YzczTnZTZDZsVjVDT3BB?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-06",
+      "summary": "Canada's Barrick suspends Pakistan mining operations after militants kill 8. No text supplied; covers mining suspension based on title.",
+      "tags": [
+        "Terrorism",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkd2NUNDMzA0OENhVkptdl8zVGlNVDdsbnhaRElVX2x2UUVkdVJoYm9IY29VSWtadG9wVHhIMmpXLTZORmV3eFF6dnZKbllUWVZsWGtnVUxpWVpreUpLdl8xdE9jeU91U1FYQUlXb1hlYk5vSjNnQWFMZEpVY2ZoNi1keEVBNmRrZFRJMDdsYUREZWhRNzlnZXRrOThYMnNMRXRQOHpmWVNHWG1CR3lSRFBNQ1dmZw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-05",
+      "summary": "SpaceX launches intelligence-gathering satellites for the NRO. No text supplied; covers satellite launch based on title.",
+      "tags": [
+        "Space",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Sony Files Patent for Drone Software That Knows When It Might Be Lost",
+      "url": "https://patentlyze.com/patent/sony-drone-warns-when-location-guess-weak/",
+      "source": "Patentlyze",
+      "date": "2026-12-05",
+      "summary": "Sony patents drone software enabling position-confidence assessment using GPS, camera, ambient brightness and landmark detection. When uncertain, drones warn pilots or steer toward better-visibility conditions, addressing safety risks from position loss over populated areas.",
+      "tags": [
+        "Drones",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Toyota Patents Using Pairs of Passing Cars to Spot Pedestrians Hidden From View",
+      "url": "https://patentlyze.com/patent/toyota-passing-cars-train-ai-hidden-cyclists/",
+      "source": "Patentlyze",
+      "date": "2026-12-05",
+      "summary": "Toyota patents using paired fleet vehicles to train autonomous driving AI on hidden pedestrians. When one car's view is blocked, another car's clear view provides ground-truth data, reducing manual annotation needs whilst improving hidden-object detection capability.",
+      "tags": [
+        "AI Risks",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Apple Files Patent for Cameras That Keep Tracking People Who Step Out of Frame",
+      "url": "https://patentlyze.com/patent/apple-tracking-people-after-they-leave-frame/",
+      "source": "Patentlyze",
+      "date": "2026-12-05",
+      "summary": "Apple's patent filing describes a camera tracking system that estimates where a person has gone after leaving frame, using sound, motion and depth data via Kalman filters. The gimbal-mounted camera can reposition based on predicted position. System requires no new hardware and works with existing sensors.",
+      "tags": [
+        "Privacy",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Mercedes-Benz Patents an On-Screen Avatar That Mirrors Your Slouch and Coaches You Upright",
+      "url": "https://patentlyze.com/patent/mercedes-benz-car-avatar-fixes-your-posture/",
+      "source": "Patentlyze",
+      "date": "2026-12-05",
+      "summary": "Mercedes-Benz patent describes an in-car avatar that mirrors your posture and breathing, then guides you into healthier positions to encourage wellness habits during long drives. Display suppresses during active driving. First examiner review rejected claims as filed.",
+      "tags": [
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Qualcomm Patents a Phone Screen That Dims When You Look Away",
+      "url": "https://patentlyze.com/patent/qualcomm-phone-screen-dims-when-you-look-away/",
+      "source": "Patentlyze",
+      "date": "2026-12-05",
+      "summary": "Qualcomm's patent application describes a low-power always-on camera that dims the phone screen when you look away and brightens it when you look back. It can lock the phone if an unauthorized face is detected. Dimming can reduce display power by up to 60 per cent.",
+      "tags": [
+        "Privacy"
+      ]
+    },
+    {
+      "title": "IBM Patents a Fact-Checker That Catches AI Making Things Up in Code Explanations",
+      "url": "https://patentlyze.com/patent/ibm-fact-checking-ai-summaries-software-code/",
+      "source": "Patentlyze",
+      "date": "2026-12-05",
+      "summary": "IBM's patent describes a fact-checker for AI code explanations. It converts code into normalised triplets via static analysis, constrains what the AI can generate using valid options from code, then compares AI-generated triplets against code triplets to catch fabricated details.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Researchers Say Propaganda Doesn't Have to Persuade to Work",
+      "url": "https://techpolicy.press/researchers-say-propaganda-doesnt-have-to-persuade-to-work",
+      "source": "Tech Policy Press",
+      "date": "2026-12-06",
+      "summary": "Clemson University researchers tracked how Russian propaganda about Ukrainian President Zelenskyy spread through social media into Google searches. Paper in Proceedings of the National Academy of Sciences finds modern Russian influence operations aim to change conversation topics rather than beliefs.",
+      "tags": [
+        "Information Disorder",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "date": "2026-12-06",
+      "summary": "YouTube is demonetising fully AI-generated music across its platforms, following similar moves by Tidal and Deezer. YouTube is also launching a new likeness detection tool to flag AI imitators that steal artists' voices, expanding beyond its existing video likeness detection.",
+      "tags": [
+        "AI Risks",
+        "Information Disorder"
+      ]
+    }
+  ]
+}

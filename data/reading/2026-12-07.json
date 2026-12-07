@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T13:26:22+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "A prospective audit of TikTok’s response to UK drug-selling accounts",
+      "url": "https://www.crimrxiv.com/pub/cau3nx7v",
+      "source": "CrimRxiv",
+      "date": "2026-12-06",
+      "summary": "Independent audit of TikTok's performance in responding to user reports of drug-selling content on the platform. Research examines effectiveness of TikTok's user-reporting systems for drug-related posts, addressing gap in evidence about social media moderation of such content.",
+      "tags": [
+        "Online Harms",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-07",
+      "summary": "OpenAI's chief scientist Jakub Pachocki warns of AI arms race risks and proposes enforcing an AI slowdown between rival labs through cooperation. Newsletter covers his concerns about uncontrolled AI development outpacing human control, plus updates on China-linked AI hacking, NSA encryption concerns, and orbital missile tests.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-07",
+      "summary": "OpenAI's chief scientist Jakub Pachocki expresses concern about AI arms race and uncontrolled development creating systems smarter than humans. He proposes using perplexity as a measure to track AI progress and enforce slowdowns, citing recent advances in maths as harbingers of rapid development across domains including deep learning.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Meta to roll out world-first anti-grooming measures in response to Ofcom’s call to action",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX21JM21Sdkk3WTJQUHRnSnltMVd2Y2phMy1aZUN2Zk1TS0JZT1JHaWFfZEtXYkUtdDFVdVc3NmVzbDY5UUdmdU9WMEVPU3dBY0tMUUNjTHZURVhlRWtlVUUwQ21FeXJfRmpiTUZYY1k2MXRiSnVkakdXOXNhcjN3V0J4bDBYZloySUtRWWNITmo3SXBfVnhIM2lOUEJnSmtGeHhiVkozNmVqT2dTbWlYdlNBMEU2WUY1bndIVkZzT2ttOTF6b2xKckd6aU16WEZjQ0JYV0xFWHB0WDFNVUNuOVM2OWlKeUc5d1hoVg?oc=5",
+      "source": "Ofcom",
+      "date": "2026-12-07",
+      "summary": "Covers Meta's implementation of anti-grooming measures in response to Ofcom's recommendations. Reports on world-first safety features announced by Meta to address child protection concerns raised by the UK regulator.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Why DSAR readiness is really a test of your data governance",
+      "url": "https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance",
+      "source": "Computer Weekly",
+      "date": "2026-12-07",
+      "summary": "Examines Data Subject Access Requests (DSARs) as a test of organisational data governance. Discusses obligations under UK GDPR and Data Protection Act 2018, noting one-month response deadlines, challenges of locating information across multiple systems, and importance of preparedness before requests arrive.",
+      "tags": [
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Gartner: Why CISOs must take ownership of AI access management",
+      "url": "https://www.computerweekly.com/feature/Gartner-Why-CISOs-must-take-ownership-of-AI-access-management",
+      "source": "Computer Weekly",
+      "date": "2026-12-07",
+      "summary": "Gartner analysis argues CISOs must take strategic ownership of identity and access management as AI agents move to production. Reports 94% of organisations increased machine identities and 58% experienced compromise of non-AI machine identities, emphasising IAM as central cyber security control.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "AI is killing bug bounties. What does this mean for open source?",
+      "url": "https://www.computerweekly.com/opinion/AI-is-killing-bug-bounties-What-does-this-mean-for-open-source",
+      "source": "Computer Weekly",
+      "date": "2026-12-06",
+      "summary": "Argues AI is undermining the bug bounty model by making vulnerability discovery cheaper and faster. AI tools enable organisations to scan code themselves and external researchers to find flaws with minimal effort, whilst increasing volume of findings overwhelms maintenance teams, particularly in open source.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+      "source": "Meta Newsroom",
+      "date": "2026-12-07",
+      "summary": "Meta reports removing over 1,530,000 accounts across Facebook and Instagram in Australia assessed as belonging to under-16s, through December 2025 to November 2026. Describes improvements including proactive AI enforcement, easier reporting mechanisms, AI-supported review and stronger re-registration prevention measures.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "In London, Zelenskiy says Russia wants to destroy UK's financial centre",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGlFUkNnQkxfcmNPVHJzYzVIMXVGN1ZVZlFxZ1pwZjBVRXVBYTd1cE11dDNvRngxYUJuRVYwaHZJVmJvS3ZHV2ZRRkh0cUJDem9nNDRHZkdlN1A1Z3pHbjJRTFA1UTFmcHpVWlRicFE4Z3lFYXlKelJwaHpUTm5pUWQ3QjU4VDBvUW94WW1Nb3NxcE1xc1Y1bnFmbEE1ZTRhU19Sc05OUjZPWDZYQWN0UTQ4UXdYRnM4NmNhblFqRQ?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-07",
+      "summary": "Zelenskiy stated in London that Russia aims to destroy the UK's financial centre. No further details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-07",
+      "summary": "Houthi drone strikes targeted an iconic tower in Riyadh. No further details supplied.",
+      "tags": [
+        "Drones",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Consultation response Volume 1: Context",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORWViSEhPNkVYck02VkhiZDRBOWM2OE8tLWNiYzJtRTFLci1tdkdUR1dSOV9aOVFvY01hZUlpR2htYnZxd3BxaUhFMjZqWVE5QTNqUURqaHhXYWxZNVpQbDJ6T0NTbGU5XzlaRDl0VUVkbEtQZW5mOGdRa3BpNWhUaHRzRzRMR19WQUdOS1dwU0VhSFBtdm9IZFltQjF0cERJSVZySW5PQlNZVDdRVzRJR24zTWVISHNJTG1CZU1pd09BZXJWYy1SQURobS1jak1HSVdFUWxsZks0dGhGY2dPRGs1ZWxZQUlUbF9wZnd0MFlnMDB4ZXBzV2Z6TWIwWnA0R0xodDRR?oc=5",
+      "source": "Ofcom",
+      "date": "2026-12-07",
+      "summary": "Ofcom consultation response covering contextual matters. No text provided to summarise.",
+      "tags": [
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Research Security Policies for Universities Need Evidence, Not Caricature",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/research-security-policies-universities-need-evidence-not-caricature",
+      "source": "RUSI Commentary",
+      "date": "2026-12-07",
+      "summary": "UK research security policy relies excessively on anecdotal evidence. New evidence demonstrates UK academics take security seriously but require improved support structures.",
+      "tags": [
+        "Sovereignty",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Research Security Policies for Universities Need Evidence, Not Caricature",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/research-security-policies-universities-need-evidence-not-caricature",
+      "source": "RUSI Publications",
+      "date": "2026-12-07",
+      "summary": "UK research security policy relies excessively on anecdotal evidence. New evidence demonstrates UK academics take security seriously but require improved support structures.",
+      "tags": [
+        "Sovereignty",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "url": "https://therecord.media/lg-energy-cyberattack-factories",
+      "source": "The Record",
+      "date": "2026-12-07",
+      "summary": "LG Energy Solution gradually resuming production at factories worldwide after cyberattack forced manufacturing halt.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+      "source": "The Register",
+      "date": "2026-12-07",
+      "summary": "Tesla and GM supplier LG battery division halted factories worldwide following cyberattack; wider LG Group investigating suspected intrusion.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Most Brits are still unaware of January landline switch-off",
+      "url": "https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957",
+      "source": "The Register",
+      "date": "2026-12-07",
+      "summary": "Most British consumers remain unaware of January analogue telephone service switch-off. Industry must increase awareness efforts before deadline.",
+      "tags": [
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+      "source": "The Register",
+      "date": "2026-12-07",
+      "summary": "Airbus incorporates disaster recovery into every AI agent it develops, with human staff serving as fallback option when artificial intelligence proves unreliable or unavailable.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The Promise and Peril of Underwater Autonomy",
+      "url": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
+      "source": "War on the Rocks",
+      "date": "2026-12-07",
+      "summary": "Discussion of autonomous underwater vehicles for Navy operations, covering their missions in intelligence and deception, integration with traditional platforms, and business considerations including battery supply chains and data rights.",
+      "tags": [
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+      "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+      "source": "Wired",
+      "date": "2026-12-07",
+      "summary": "ICE admits it paused a job training programme for new officers that DHS and ICE officials had testified to Congress was actively occurring.",
+      "tags": [
+        "Future Policing"
+      ]
+    }
+  ]
+}

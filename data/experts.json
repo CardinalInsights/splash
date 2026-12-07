@@ -47,6 +47,14 @@
     "bio": "Kye is an expert on far-right politics and extremism, AI safety and frontier-model risk, conspiratorial thinking, and the relationship between gaming and extremism. He's currently a researcher at Cambridge, works with Pattern.AI, and has a PhD from Oxford.\n\nKey areas: Extremism | AI Safety | Right-wing politics | Gaming | Conspiracy theories.",
     "profile": "https://www.kyeallen.com/"
   },
+  {
+    "id": "volkan-topalli",
+    "name": "Volkan Topalli",
+    "role": "Future Crime",
+    "photo": "assets/experts/volkan-topalli.jpg",
+    "bio": "Volkan is a Professor of Criminal Justice and Criminology in the Andrew Young School of Policy Studies at Georgia State University. He studies criminal decision-making through qualitative, experimental, and quantitative methods. He is a specialist in AI and crime, offender behaviour, and community violence prevention.\n\nKey areas: Criminal behaviour | AI & crime | Violence prevention | Emerging tech.",
+    "profile": "https://volkantopalli.ai/"
+  },
       {
     "id": "paul-ridgewell",
     "name": "Paul Ridgewell",

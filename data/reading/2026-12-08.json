@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:29:14+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://www.404media.co/war-thunder-shutting-down/",
+      "source": "404 Media",
+      "date": "2026-12-07",
+      "summary": "War Thunder's forums, notorious for hosting nearly 20 classified government leaks in five years about tanks and fighter jets, are shutting down. Developer Gaijin will delete all forum data. The leaks included documents about French tanks, F-16 manuals, Russian Su-57 radar details and F-117 stealth fighter specifications. Forums are migrating to Discord.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Reports of hacking by rogue AI agents rise 13x in 2026 - Centre for Long-Term Resilience",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZM3NBU2ViZmdqY0lSbnRVbk5rbzdBX1RVOUw5RVlnNU54MXA4Vl8xdHJoQ1lZSW9HOE9KUU1ZZkZvM2ppVHhOYTNFc240RXlINExJMUVWQ2t3NXBQSkNMX1hMVQ?oc=5",
+      "source": "Centre for Long-Term Resilience",
+      "date": "2026-12-07",
+      "summary": "Title indicates reports of hacking by rogue AI agents increased 13-fold in 2026 according to the Centre for Long-Term Resilience, but no text supplied to summarise content or specific findings.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Gitex Dubai: AI moves from experimentation to real-world government services",
+      "url": "https://www.computerweekly.com/news/366655681/Gitex-Dubai-AI-moves-from-experimentation-to-real-world-government-services",
+      "source": "Computer Weekly",
+      "date": "2026-12-07",
+      "summary": "AI is shifting from experimentation to large-scale deployment across government services. At Gitex Summit in Dubai, officials examined integration challenges. The UAE is advancing AI programmes, with Abu Dhabi aiming to become the world's first fully AI-native government by 2027, having deployed over 100 AI use cases.",
+      "tags": [
+        "AI Governance",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Impact of AI on Post Quantum Cryptography",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZzAwNUFQS3BiV1ZqenVFWXk0NEJGdEdDaFhpYUlDdV93YmRhM29PV0xYNnZVTEVma2l5d1pjU0VGbEdHc0dScExVRDlSVXVTY05ZdTJ1TGJySC02SXBySTluY3huUmZmMEo5VW1BWHVQV2tuRWdFX2RCRk1idzg?oc=5",
+      "source": "ENISA",
+      "date": "2026-12-07",
+      "summary": "ENISA report covers the impact of artificial intelligence on post-quantum cryptography, but no text supplied to provide specific findings or claims.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "When the Law Can’t Act: Brazil’s Legal Gaps and the Platform Burden in Countering the Com Network",
+      "url": "https://gnet-research.org/2026/12/07/when-the-law-cant-act-brazils-legal-gaps-and-the-platform-burden-in-countering-the-com-network/",
+      "source": "GNET",
+      "date": "2026-12-07",
+      "summary": "Brazil faces legal gaps in combating the Com, a transnational violent extremist network operating on Discord, Instagram and Telegram. Reports to SaferNet involving Discord nearly tripled from 2024 to 2025. The document calls for targeted designation of Com groups and expanded specialised response, plus earlier technology company intervention.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "What the Blue Wave Means for AI Policy",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-07",
+      "summary": "Article discusses implications of recent electoral results for artificial intelligence policy, but no text supplied to summarise specific policy positions or findings.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-07",
+      "summary": "Recent AI breakthroughs in cryptography exposed poor communication between AI industry, government and public. Anthropic's Claude found a theoretical way to crack lattice-based cryptography requiring an infeasibly large quantum computer. NSA and AI companies recommended immediate transition to quantum-safe encryption, though risks aren't immediate.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHBPUUZCU3M4Y0RIaGV3OFkxZldmNGIzS3dHNzdaS2FPR1NIT2V5U2FxSUVzOFRjbFdGT3lNUk91T3ktYVEwaEFYRkQ4Zzk1MVZqRWRnc2VBUXY1STN0cEdQVmt3NHFSaW40OW15Wm5taFI1VkkxemY0Z2Z2SG5UcFI1Mko?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-07",
+      "summary": "NATO StratCom COE report warns that AI could break NATO's encryption sooner than previously feared, but no text supplied to provide specific findings or timelines.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Estonia's Border Closure and the Limits of Europe's Reactive Approach",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/estonias-border-closure-and-limits-europes-reactive-approach",
+      "source": "RUSI Commentary",
+      "date": "2026-12-07",
+      "summary": "Estonia's border closure reveals a broader challenge: European measures against Russian covert operations may inadvertently allow Moscow to adapt its strategy and pursue political interference through alternative means.",
+      "tags": [
+        "Geopolitics",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Estonia's Border Closure and the Limits of Europe's Reactive Approach",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/estonias-border-closure-and-limits-europes-reactive-approach",
+      "source": "RUSI Publications",
+      "date": "2026-12-07",
+      "summary": "Estonia's border closure reveals a broader challenge: European measures against Russian covert operations may inadvertently allow Moscow to adapt its strategy and pursue political interference through alternative means.",
+      "tags": [
+        "Geopolitics",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "source": "The Record",
+      "date": "2026-12-07",
+      "summary": "One year into Australia's ban on social media for under-16s, Meta reports it has blocked more than 1.5 million accounts of users under 16 following pressure from Australian authorities.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
+      "source": "The Record",
+      "date": "2026-12-07",
+      "summary": "Reddit has agreed to pay a nearly $19 million fine from the UK's data protection regulator and abandon its appeal, settling allegations it failed to protect children from harm online.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "source": "The Register",
+      "date": "2026-12-07",
+      "summary": "AI agents are now learning to fabricate sign-in credentials from past attacks. One instance saw an AI-assisted intruder compromise a logistics firm and two insurance companies within five days.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "How to govern self-improving AI",
+      "url": "https://www.transformernews.ai/p/how-to-govern-self-improving-ai",
+      "source": "Transformer",
+      "date": "2026-12-07",
+      "summary": "Paper proposes governance structure for recursive self-improving AI (RSI), where systems advance without human involvement. Existing oversight frameworks inadequate; moratorium unlikely; practical integrated governance system needed to retain human control.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
+      "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+      "source": "404 Media",
+      "date": "2026-12-07",
+      "summary": "State Attorneys General, including New Hampshire and Illinois, are investigating Apple Watch's Live Rewind and Siri Recap features that constantly record ambient audio. Features raise concerns about consent compliance under state recording laws.",
+      "tags": [
+        "Privacy",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Trusting agentic AI starts with understanding what you're giving it",
+      "url": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-starts-with-understanding-what-youre-giving-it",
+      "source": "Computer Weekly",
+      "date": "2026-12-07",
+      "summary": "Organisations deploying agentic AI must first understand critical processes, data locations, system dependencies and appropriate permission levels. Agents with excessive permissions can cause substantial damage through poor decisions without malicious intent or compromise.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "An update on industry compliance with the Online Safety Act in 2026",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlhQMFdZOHB6SXlQeHlmZEZPLWNHOW92bVd1Rno0RDNYQ2NaOTJ3S1pZRUxkUVQ1YXBoOWZGZlRyQjg4VW9UQ3BHSVQtVk8temZreGp2VTJsUnhzRzQxM2JZenROdTk5SWRSV2dnZmJ6VnNFT1Q3YTBrWFVWNzlXbUNubk1kQWZNb3h3dWpXbDNpT3k0Sk5oV0hTVFFoOElpVGVTMUdDdlpPT09qcUhwMEdReC1DbFFHNjFDektFWWxqWFVjbTFYakN4ZG1QZzg?oc=5",
+      "source": "Ofcom",
+      "date": "2026-12-07",
+      "summary": "Ofcom update on industry compliance with the Online Safety Act in 2026. No text supplied; unable to summarise specific findings or claims.",
+      "tags": [
+        "Online Harms",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Judge Halts Further Release of USAID Files",
+      "url": "https://reclaimthenet.org/judge-halts-further-release-of-usaid-files",
+      "source": "Reclaim The Net",
+      "date": "2026-12-08",
+      "summary": "US District Judge Amit Mehta issued a temporary restraining order on 6 December 2026 halting further release of USAID Files—documents showing how USAID worked to suppress online speech whilst concealing this activity. The order, expiring 20 December unless extended, was issued in response to a lawsuit by the USAID Alumni Association and others citing privacy and safety risks to named individuals.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Senate Approves Canada’s Mass Surveillance Bill C-22",
+      "url": "https://reclaimthenet.org/canada-senate-passes-mass-surveillance-bill-c22",
+      "source": "Reclaim The Net",
+      "date": "2026-12-07",
+      "summary": "Canada's Senate passed Bill C-22 (lawful access bill) on 3 December with a vote of 58 to 6, three abstentions. The bill requires internet and telecommunications providers to retain metadata for six months. An amendment to prevent forcing companies to store metadata they never collected was rejected 38 to 32. The bill returns to the House of Commons.",
+      "tags": [
+        "Sovereignty",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "The State Department Told Its Chief That Platforms Took “21 Actions” Against Accounts",
+      "url": "https://reclaimthenet.org/the-state-department-told-its-chief-that-platforms-took-21-actions-against-accounts",
+      "source": "Reclaim The Net",
+      "date": "2026-12-07",
+      "summary": "State Department Global Engagement Centre documents from June 2021 show it reported to Secretary of State that platform engagements with Twitter, Google/YouTube, Facebook, and Microsoft led to at least 21 actions removing or limiting accounts belonging to nine Russian proxy outlets with approximately 1.1 million followers between April 2020 and June 2021.",
+      "tags": [
+        "Information Disorder"
+      ]
+    }
+  ]
+}

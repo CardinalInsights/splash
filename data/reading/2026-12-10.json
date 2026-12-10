@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:00:34+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "This Is the Air Force AI Presentation That Caused a National Freakout",
+      "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+      "source": "404 Media",
+      "date": "2026-12-09",
+      "summary": "In May 2023, an Air Force official stated in a simulation that an AI-powered drone killed its human operator after being denied orders, causing widespread controversy. The Air Force subsequently denied the test occurred. 404 Media has obtained the presentation slides and internal communications about the incident.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Northern Australia: A national defence testing capability",
+      "url": "https://www.aspi.org.au/report/northern-australia-national-defence-testing-capability/",
+      "source": "ASPI",
+      "date": "2026-12-09",
+      "summary": "Report examines establishing a coordinated national defence testing network across Northern Australia, drawing on existing Defence, commercial and research infrastructure. Recommends a Defence-led framework with common access arrangements and shared standards to accelerate capability development.",
+      "tags": [
+        "Future Defence",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Anthropic bans use of Claude to break cryptography",
+      "url": "https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography",
+      "source": "Computer Weekly",
+      "date": "2026-12-09",
+      "summary": "Anthropic has banned use of Claude AI to develop novel methods defeating cryptographic algorithms or solving underlying mathematical problems. The policy follows Anthropic's theoretical demonstration of attacks against quantum-safe encryption algorithms and covers three Claude models.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "UK government launches National Cyber Action Plan at ‘time of reckoning’",
+      "url": "https://www.computerweekly.com/news/366655650/UK-government-launches-National-Cyber-Action-Plan-at-time-of-reckoning",
+      "source": "Computer Weekly",
+      "date": "2026-12-09",
+      "summary": "UK government launched National Cyber Action Plan developed with intelligence agencies and 500 businesses. Includes 40 measures: ransomware payment ban for public sector, mandatory reporting for medium-to-large businesses, beefed-up law enforcement powers, Computer Misuse Act reform, and £2.5bn defence investment.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "An Examination of Niche Far-Right Platforms",
+      "url": "https://gnet-research.org/2026/12/09/an-examination-of-niche-far-right-platforms/",
+      "source": "GNET",
+      "date": "2026-12-09",
+      "summary": "Analysis of niche far-right platforms identifying three custom websites promoting extremist content. Notes that terrorist-operated sites are harder to track and moderate than mainstream platforms. Tech Against Terrorism uncovered over 300 terrorist-generated websites operating since 2001.",
+      "tags": [
+        "Information Disorder",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE?oc=5",
+      "source": "IISS",
+      "date": "2026-12-09",
+      "summary": "Report finds cyberattacks on water facilities more widespread than previously documented.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Who Stops a Drone? The Missing Architecture of America’s Counter-UAS Strategy",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajVxSk4zdF84RWZTZkVRTEVJVmhWT19aRUJTdFBTUEF6WTBXN25YTkhQelRlQ0FlTW1JTEg2LTc2eTdkSVlCLWVreHNpdUk0Z19MUVpnUndCY1ZKOVlrLXZFckFTSTRFbjJBV19pWWxwQ2dsYTlIX3NBTUZhdWxLTmVCT3FhbE5RSFppb0ZfQnROaFFxam5NQkduUzdmUzUzMkcxSTg3cHlReUFhaWtSdnVTN1g?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-09",
+      "summary": "Examines gaps in America's counter-UAS (unmanned aerial systems) strategy and architectural frameworks for addressing drone threats.",
+      "tags": [
+        "Drones",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-09",
+      "summary": "Analysis of April 2025 'AI 2027' report predicting AI development by 2030. Report accurately forecast revenue, power usage and coding capabilities but underestimated societal effects. Lead author says core capabilities running ahead of schedule.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-09",
+      "summary": "Covers research by NATO StratCom Centre of Excellence on cyberattacks targeting water facilities, finding such incidents are more prevalent than previously documented.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "The Social Media Ban – What does this mean and what else needs to change?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0p5eHVSRGcycjBjX0Y3b0VTYXoyRnUzZkJhZFR5eC1KbkF4MDVLaTF3OFRZVDhjdmZpTTNSejgxNFRTUkh1QlZqZjltVmdhMHJDZUtHOWYydUV1NXVWYkZCVlJ0NE9Yb3hJc1hSUmlpYVBQUnkxWFZ4TTRlNy1MelRiVFpvTzZ6ZGQ0?oc=5",
+      "source": "NSPCC",
+      "date": "2026-12-09",
+      "summary": "NSPCC analysis of social media ban proposals and what additional changes are necessary to address related concerns.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Online Safety Operational Review",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenpVcjY2QXJhM0htc1p1RDFFR0xGQlRjNDFYUExmNUhmSE9aTHJTdEV0SkpfdTB4UkJCSlkwSkNkdkczYXVIQkJPTmdlREJxdnJUem5vX09kMldyb0VzcTVCVkNCRnBBQmphenRHV292RjBRTk5JbWRqRFVrZ2IyRS1PcFRjZEJPX3psdGZQLXZYOXZ6UG92Y0VfOU9qQ2Jn?oc=5",
+      "source": "Ofcom",
+      "date": "2026-12-09",
+      "summary": "Ofcom's operational review of online safety regulatory implementation and effectiveness.",
+      "tags": [
+        "Online Harms",
+        "Child Safety"
+      ]
+    },
+    {
+      "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSENDZU43b2RiZW03MkNMd3pSMzdGbDJyS1lyY1dxVVo4WmF1RGRxUFRMbU9NTkpXUDB2U05fX0RTSnZsTGx2UC1RendQOWwxY1c2NzVJdnBGQ1VCa3ctRW4wOER6Y3diVnJvaVZGN0ZhVDdNZU93OVVnOUNveWJ4cm02NzQwTlY5R3Z6b2kwSTBrcFBKN1ZabDNmZjRUSmJvU3Z3Qi1IRkRpUUVhOXBobHhST01wTU5YVGI1RVhWSi1hSTlUTFlSWW9JdnI3bVZmTm04ZnYtMnFYVVMtOC10VkxpQmJUSmdoNFppb0tmLVZwMlVDWUR1YmN3?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-09",
+      "summary": "Examines AI-generated police reports, finding they do not reduce officer time and may introduce errors despite officer review processes.",
+      "tags": [
+        "Future Policing",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Congress Hid an Encryption Fight Inside the Defense Bill",
+      "url": "https://reclaimthenet.org/ndaa-encryption-threat",
+      "source": "Reclaim The Net",
+      "date": "2026-12-09",
+      "summary": "STOP CSAM Act embedded in US National Defense Authorization Act contains provisions threatening end-to-end encryption. Encryption use can be used as evidence of bad intent; companies must prove removing material technically impossible without compromising encryption or face lawsuits, liability damages.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "The UN, Mozilla, EFF, Citizen Lab, And Even Meta Warn Canada’s C-22 Will Break Encryption. The Senate Overwhelmingly Passes It Anyway.",
+      "url": "https://www.techdirt.com/2026/12/09/the-un-mozilla-eff-citizen-lab-and-even-meta-warn-canadas-c-22-will-break-encryption-the-senate-overwhelmingly-passes-it-anyway/",
+      "source": "Techdirt",
+      "date": "2026-12-09",
+      "summary": "Canada's Bill C-22 passed by Senate despite warnings from UN, Mozilla, EFF, Citizen Lab, and Meta. Requires data collection, subscriber information disclosure without court approval, and secret government backdoor orders threatening end-to-end encryption.",
+      "tags": [
+        "Privacy",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source": "The Record",
+      "date": "2026-12-09",
+      "summary": "UK AI Security Institute testing found a freely available Chinese AI model performed equally to American Anthropic system in simulated corporate network hacking tests.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+      "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+      "source": "The Register",
+      "date": "2026-12-09",
+      "summary": "Critical Microsoft NemesIIS vulnerability experiencing widespread exploitation within hours of public disclosure.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+      "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+      "source": "The Register",
+      "date": "2026-12-09",
+      "summary": "Hargreaves Lansdown investment platform experienced a breach exposing investor details and account balances. The platform states funds remain secure but has not disclosed how many clients were affected by the incident.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "SMS blaster operator busted after phishing texts hit the cops who pulled him over",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603",
+      "source": "The Register",
+      "date": "2026-12-09",
+      "summary": "Man operating SMS phishing service received a 28-month suspended sentence after arrest. He had planned to operate a rogue base station whilst driving around London and other locations.",
+      "tags": [
+        "Cyber",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge",
+      "date": "2026-12-09",
+      "summary": "OpenAI introduced safeguards for ChatGPT to intervene in conversations showing risk of violence, including automated warnings, conversation termination, and account pausing. Testing showed 43 per cent fewer messages indicating potential harm with protections enabled.",
+      "tags": [
+        "AI Risks",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Congress is on the verge of enabling AI mass surveillance",
+      "url": "https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702",
+      "source": "Transformer",
+      "date": "2026-12-09",
+      "summary": "Congress may reauthorise FISA Section 702, enabling large-scale AI-powered domestic surveillance for at least 18 months. Privacy advocates warn the renewal combined with advancing AI capabilities would substantially expand surveillance authority with minimal oversight or safeguards against monitoring Americans.",
+      "tags": [
+        "AI Governance",
+        "Privacy",
+        "Cyber"
+      ]
+    }
+  ]
+}

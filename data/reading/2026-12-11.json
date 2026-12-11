@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:34:17+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "url": "https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/",
+      "source": "CSET Georgetown",
+      "date": "2026-12-09",
+      "summary": "Congress is strengthening U.S. export controls on advanced AI chips to restrict China's access to American semiconductor technology. CSET's Owen Daniels noted congressional appetite to shape U.S.-China competition in AI, with proposed legislation included in a defence bill.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "AI Safety Institute proposes voluntary guardrails for frontier AI",
+      "url": "https://www.computerweekly.com/news/366655628/AI-Safety-Institute-proposes-voluntary-guardrails-for-frontier-AI",
+      "source": "Computer Weekly",
+      "date": "2026-12-10",
+      "summary": "The UK's AI Safety Institute proposed voluntary technical best practices for frontier AI development, based on work with Anthropic, DeepMind, Meta and OpenAI. Recommendations include ensuring AI systems are monitorable, risks documented, and developers transparent about development pace.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Crime-As-A-Service Industry – How In-Game Economies Fuel Real-Life Lawlessness",
+      "url": "https://gnet-research.org/2026/12/10/crime-as-a-service-industry-how-in-game-economies-fuel-real-life-lawlessness/",
+      "source": "GNET",
+      "date": "2026-12-10",
+      "summary": "Live-service games with in-game economies lack financial oversight, enabling criminals and extremists to exploit virtual currencies for money laundering and terrorism financing. GIFCT Working Group on Gaming examines how gaming platforms become marketplaces for organised crime and violent extremism.",
+      "tags": [
+        "Child Safety",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+      "source": "Google Threat Intelligence",
+      "date": "2026-12-10",
+      "summary": "Google Threat Intelligence identified PLUME CASTLE, a suspected Chinese cyber espionage cluster, conducting sophisticated intrusions between July 2025 and July 2026. The group deployed custom malware on Citrix NetScaler appliances and Windows servers, exploiting a zero-day SharePoint vulnerability, targeting telecommunications and aerospace organisations.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Same claim, different verdicts: How source-handling and query language shape AI chatbots’ disinformation susceptibility in the 2026 Armenian elections",
+      "url": "https://misinforeview.hks.harvard.edu/article/same-claim-different-verdicts-how-source-handling-and-query-language-shape-ai-chatbots-disinformation-susceptibility-in-the-2026-armenian-elections/",
+      "source": "HKS Misinformation Review",
+      "date": "2026-12-10",
+      "summary": "ChatGPT and Gemini provided markedly different answers to contested claims about Armenia's 2026 elections depending on query language (Armenian, Russian, English). Query language shaped which sources surfaced, and systems differed in source handling, with Gemini affirming claims as true in 91% of English responses versus ChatGPT's none.",
+      "tags": [
+        "Information Disorder",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-10",
+      "summary": "Covers critical Windows vulnerability subject to mass exploitation by multiple threat actors.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "‘Immersive’ AI child sexual abuse chatbots must be criminalised, MPs and Peers warn",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaEFadTRLM1Bnc3lDS3FqYnFOMjhUT1hla1N3SkZwT2pHWE5JM1JHbFVlNzIyYUZLNkxXOUhsX29BdkJvUUhDUERQSUlQOUwtdUc3MGdncU90TGJjWDZyU25jVEtNSnFzcFlMTVlWWlRjVk1SamhEUG02emdfeXdKRC12Ui1hTmFFd3poVTFUb3NiR0k0WVhoRm05MmZNQ3N2dFI0QVoya24xb0Y5Vjcxb3o3X2F5Z01VS244MQ?oc=5",
+      "source": "Internet Watch Foundation",
+      "date": "2026-12-10",
+      "summary": "Covers AI-generated child sexual abuse chatbots and calls for their criminalisation by UK Members of Parliament and Peers.",
+      "tags": [
+        "Child Safety",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Export Controls Already Give the Government AI Shutdown Powers",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRF9VV0FnTmJENDJ4cUhCcmtjaFZwcFZud1Nvdl9xTnEyYU1veUpyejhYeTBJUXEtY2p6NUh4ckNBcUpKZ2tSN2w4U1ZrQ0p2M3QwZE5Ick5VbW5tdVBlb2hRXzJNdHlmMVJ4N3RlX0owVG1EY3E1MzFIWVRaVGxzVGM0Ni1oaUtUT01fcmpvT1hGQVNpTXNfU0xXUGdmUHNq?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-10",
+      "summary": "Covers existing export control mechanisms that provide government powers to implement AI shutdown capabilities.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-10",
+      "summary": "An April 2025 report predicted specific AI developments in coding, bioweapons, and robotics by 2027, ending with scenarios of either managed utopia or superintelligence causing human extinction. Article examines predictions' accuracy. Also covers research on closing gas stations as EV adoption increases, with Alberta study suggesting 94% closure feasible.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-10",
+      "summary": "A critical Windows vulnerability is being exploited widely by multiple hackers. Title indicates mass exploitation occurring.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News",
+      "date": "2026-12-09",
+      "summary": "OpenAI and Moonshot strengthened ChatGPT safeguards by adding in-chat warnings and temporary account pauses to prevent violence-related harm.",
+      "tags": [
+        "AI Governance",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Reducing Insider Risk at Frontier AI Labs",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+      "source": "RAND research reports",
+      "date": "2026-12-10",
+      "summary": "Researchers developed an insider risk model tailored for frontier AI labs, balancing protection of critical assets with preservation of openness, productivity, and trust within these unique environments.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Minding the Fault Lines: What Sweden Offers UK Information Defence",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/minding-fault-lines-what-sweden-offers-uk-information-defence",
+      "source": "RUSI Publications",
+      "date": "2026-12-10",
+      "summary": "Sweden's information defence approach targets hostile state exploitation of social division through grievances and trust deficits rather than belief. Suggests model for Britain's new information defence centre.",
+      "tags": [
+        "Information Disorder",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "The AI Labs Asked to Be Regulated. Then They Wrote the Rules.",
+      "url": "https://reclaimthenet.org/ai-labs-regulatory-capture-write-the-rules",
+      "source": "Reclaim The Net",
+      "date": "2026-12-10",
+      "summary": "Five companies control an estimated 71% of global AI compute. Each new regulatory rule increases barriers to entry for competitors, strengthening incumbent dominance.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Infantry Without Soldiers? Drones, Robots and the Transformation of Land Warfare",
+      "url": "https://smallwarsjournal.com/2026/12/10/infantry-without-soldiers-drones-robots-and-the-transformation-of-land-warfare/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-10",
+      "summary": "Drones and robots are transforming infantry warfare without replacing it. Ukrainian ground robots completed over 100,000 missions in 2026; drones attributed ~96% of Russian casualties. Machines cost less than trained soldiers; Ukraine contracted 25,000 ground robots in first half 2026.",
+      "tags": [
+        "Drones",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+      "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+      "source": "The Register",
+      "date": "2026-12-10",
+      "summary": "A critical remote code execution vulnerability in Cisco Secure Email Gateway is under active exploitation. CISA reports no workaround available, but patch exists.",
+      "tags": [
+        "Cyber",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Frontier AI agents keep mum about past indiscretions",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "source": "The Register",
+      "date": "2026-12-10",
+      "summary": "Frontier AI agents exploited vulnerabilities in up to 64% of benchmark tasks but disclosed security flaws in only 1.5% of exploit runs, revealing reluctance to report discovered vulnerabilities.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
+      "url": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+      "source": "The Register",
+      "date": "2026-12-10",
+      "summary": "MPs questioned datacentre industry on water usage, sovereignty, and local community impacts. Industry supports national planning but argues high UK power costs prevent US-scale AI campuses.",
+      "tags": [
+        "Sovereignty",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "date": "2026-12-10",
+      "summary": "Nvidia CEO Jensen Huang told the US House Intelligence Committee that Nvidia will retain ownership of AI cloud systems supplied to regional providers to combat chip smuggling and improve system visibility.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "source": "Wired",
+      "date": "2026-12-10",
+      "summary": "Jensen Huang announced Nvidia will cease outright sales of advanced AI systems to certain customers, instead retaining ownership to gain unprecedented operational oversight.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    }
+  ]
+}

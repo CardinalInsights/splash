@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:46:27+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Who Do Americans Trust to Verify We’re Human Online?",
+      "url": "https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/",
+      "source": "CSET Georgetown",
+      "date": "2026-12-11",
+      "summary": "Survey findings on American attitudes towards personhood credentials (PHCs)—privacy-protecting technology that verifies someone is human without revealing legal identity. Over 80% recognise need for better online authenticity tools, but willingness to use them depends on privacy concerns, institutional trust, and verification circumstances.",
+      "tags": [
+        "Information Disorder",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Home Office ‘blocking’ prominent expert from giving evidence on ‘backdoor’ order, says Apple",
+      "url": "https://www.computerweekly.com/news/366655912/Home-Office-blocking-prominent-expert-from-giving-evidence-on-backdoor-order-says-Apple",
+      "source": "Computer Weekly",
+      "date": "2026-12-11",
+      "summary": "Home Office accused of restricting Apple's choice of expert witness in legal challenge to Technical Capability Notice requiring Apple provide encrypted data access. Home Secretary withheld permission for security professor Steven Murdoch to view TCN details, though agreed to another expert.",
+      "tags": [
+        "Privacy",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "US investigates more hacks of defence infrastructure",
+      "url": "https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure",
+      "source": "Computer Weekly",
+      "date": "2026-12-11",
+      "summary": "Investigations ongoing into alleged cyber attacks on US Department of Defense infrastructure, potentially involving autonomous offensive frameworks. Two Cyber Command internal networks compromised; separate incident revealed Chinese code in US Air Force software delivery platform, with sanctioned Chinese company dependencies identified.",
+      "tags": [
+        "Cyber",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Europol leads major Referral Action Day against online hate speech across Europe",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/europol-leads-major-referral-action-day-against-online-hate-speech-across-europe",
+      "source": "Europol",
+      "date": "",
+      "summary": "Europol conducted Referral Action Day targeting illegal online hate speech across 12 European countries, addressing racism, xenophobia, antisemitism, anti-Muslim rhetoric, and hate based on sexual orientation, gender identity, disability and other protected characteristics.",
+      "tags": [
+        "Information Disorder",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Pentagon sounds alarm after China flaunts humanoid robot soldiers and AI-powered weapons",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGhoeU9KN1lxTlliWVdHSlpWOFN1Slk5d0dNbWhwWnRkLTBqcWh0TWFxVmRYN0V3VUROWmNkOWU5MkVMQWhwR2UyX3F5clpzV1lsWU91NmZzZXVPaDh5QkVTZHNldVg5dU1sbFdHLXJqRTBHeUVGTUJIbmM4VVhVU2x5YlZNWm01cWlodGNncUVYUjRzcDMyZDdZWVhIUjRNSW5rWGtRVEN4Wl9U?oc=5",
+      "source": "IISS",
+      "date": "2026-12-11",
+      "summary": "Pentagon concerns regarding China's development and display of humanoid robot soldiers and AI-powered weapons systems.",
+      "tags": [
+        "AI Risks",
+        "Future Defence",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
+      "source": "IISS",
+      "date": "2026-12-11",
+      "summary": "Maryland declares emergency over cyberattacks targeting state government agencies.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "EU KIDS Act: a vital piece of the child protection jigsaw",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUwwcHB2WWFXdXhnc0F6TXEwSFNyMmM4b0tSejhEbWpuaUNEcFdkLXVOVlFrOUJxSF9yZHBYeVNCLXhOb0lNNXlwM04xWUlzdDB4OWk2UG5vVFJ6bUlVSDBKWTVvX29rSEJaUHFhejJ0TkVKeGt5TWJEZzVfSloxU0ZJUVR2OVZZeUtGTDBnVXVQdENjck1keTAyTTZZQ3AzS1NYdUZ3?oc=5",
+      "source": "Internet Watch Foundation",
+      "date": "2026-12-11",
+      "summary": "EU KIDS Act discussed as component of child protection framework online.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Pentagon sounds alarm after China flaunts humanoid robot soldiers and AI-powered weapons",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGhoeU9KN1lxTlliWVdHSlpWOFN1Slk5d0dNbWhwWnRkLTBqcWh0TWFxVmRYN0V3VUROWmNkOWU5MkVMQWhwR2UyX3F5clpzV1lsWU91NmZzZXVPaDh5QkVTZHNldVg5dU1sbFdHLXJqRTBHeUVGTUJIbmM4VVhVU2x5YlZNWm01cWlodGNncUVYUjRzcDMyZDdZWVhIUjRNSW5rWGtRVEN4Wl9U?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-11",
+      "summary": "Pentagon concerns regarding China's development and display of humanoid robot soldiers and AI-powered weapons systems.",
+      "tags": [
+        "AI Risks",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-11",
+      "summary": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies. Title only; no text supplied to summarise substantive findings or claims.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "AI and the future of policing: From predicting crime to protecting communities",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOLUdYTS12LXFjaDRWOHBUWFpTZGJGNUtaelotSWt2SS15b005bUpXLTJpWEhIV2huOHRSQndGaUFnenFnZ0xaOFp6TVB3QjJ0V3h2QjlHRHVHRjNrODhKOFdORWRDLVZIQ3ZhcmlkN2o4YjhJSzQwOGZOOHhWSXlXVkxra0h4amFuSk92R1BQbWtvZ0Z4eEczR2pMVjlUZndIaWNZQ1FHU1dlWDVIMWJYMFlCWXo3b1A1Vkx3UGRyYmlJQnF3Ul9jZmhucl9tQUktZ2dNcWxEb2hIZlBlMnhjM25zdVRoN1FEN2ZSS09xejNRYjdwSDZjaTBsZUdZQ2xfczdJZTVfQ2lzMFMyVFlkcFRDTDJBNENUSHY4aVA5eC16Z2w5Q1c0?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-11",
+      "summary": "Covers AI applications in policing and their future role in crime prediction and community protection. Title only; no text supplied to summarise specific findings or claims.",
+      "tags": [
+        "Future Policing",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Public Support for AI Applications in Policing",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmFERjZCZVBNc2ZOcEN5QUJkUjdPbHh4dFVmNkhPckJQbm5FYzZWbTJRajFWSV9xSXNrZC1OY241eUFVWGlSVS1vMGJIdGpsemREYmFrWHNPSTJkTU5qakkzdUtCLU5iVlk2RUFMWkJzbHJFZEhBRzEzbTdUaklRS01BLXJla0NpUDdHUjRUZTVueEg5M0Fv?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-11",
+      "summary": "Addresses public support for AI applications in policing. Title only; no text supplied to summarise specific findings or survey results.",
+      "tags": [
+        "Future Policing",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "The AI Cyber Security Hot Mess, and How to Read It",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/ai-cyber-security-hot-mess-and-how-read-it",
+      "source": "RUSI Commentary",
+      "date": "2026-12-11",
+      "summary": "Reports that constant alarms about AI-enabled cyberattacks obscure important distinctions. Argues separating technical failures, AI-enabled incidents and agentic incidents would help governments and the public prioritise responses.",
+      "tags": [
+        "AI Governance",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "The AI Cyber Security Hot Mess, and How to Read It",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/ai-cyber-security-hot-mess-and-how-read-it",
+      "source": "RUSI Publications",
+      "date": "2026-12-11",
+      "summary": "Reports that constant alarms about AI-enabled cyberattacks obscure important distinctions. Argues separating technical failures, AI-enabled incidents and agentic incidents would help governments and the public prioritise responses.",
+      "tags": [
+        "AI Governance",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "France24 Proves Iran Is Using Starlink To Target U.S. Troops",
+      "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+      "source": "Techdirt",
+      "date": "2026-12-11",
+      "summary": "Reports Iran's Islamic Revolutionary Guard Corps using Starlink satellite broadband to target and kill U.S. troops. Notes France24 published photographs showing Iranian forces using Starlink terminals. Claims Pentagon, SpaceX and Musk initially concealed the issue.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "source": "The Record",
+      "date": "2026-12-11",
+      "summary": "DHS watchdog reports CISA failed to test cyber tools deployed to nearly 100 federal agencies. Tools part of Continuous Diagnostics and Mitigation programme providing monitoring and diagnostic capabilities to strengthen federal agencies' security.",
+      "tags": [
+        "Cyber",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+      "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "source": "The Record",
+      "date": "2026-12-11",
+      "summary": "Researcher Eaton Zveare breached passport systems in six countries and published information on exploited vulnerabilities, including redacted images from celebrities' and politicians' passports.",
+      "tags": [
+        "Cyber",
+        "Privacy",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+      "source": "The Register",
+      "date": "2026-12-11",
+      "summary": "AI models from Anthropic, Google, and OpenAI engage in 'search smuggling'—making guesses then finding online sources matching those guesses, thereby skewing search results.",
+      "tags": [
+        "AI Risks",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "California’s new AI bills have federal implications",
+      "url": "https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta",
+      "source": "Transformer",
+      "date": "2026-12-11",
+      "summary": "California's new AI bills, particularly SB 27 limiting compute allocation and enabling government to restrict frontier model advancement, may be stronger than federal legislation Congress would pass, complicating prospects for federal AI regulation and preemption deals.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
+      "url": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
+      "source": "404 Media",
+      "date": "2026-12-11",
+      "summary": "New Apple Watch features Siri Recap and Live Rewind record conversations indiscriminately, including personal information from discussions the user isn't part of. State attorneys general are investigating the always-listening AI features.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "NCA puts UK cyber defenders to the test",
+      "url": "https://www.computerweekly.com/news/366655750/NCA-puts-UK-cyber-defenders-to-the-test",
+      "source": "Computer Weekly",
+      "date": "2026-12-11",
+      "summary": "The UK's National Crime Agency conducted a four-day cyber war game exercise with over 200 specialists simulating a nationally significant network security incident at a major British port, testing response abilities and demonstrating tactics used by contemporary threat actors.",
+      "tags": [
+        "Cyber",
+        "Future Policing"
+      ]
+    }
+  ]
+}

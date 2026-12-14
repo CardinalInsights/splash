@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:48:13+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Exclusive: Health officials illegally share patients’ records with police",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3l4Ql9fYmhaNHJ1Z1o4UTFyZl9CZkJwNXZWOExfX3BqMHQtcGtkcnlQTzhTY0kyNWdoQmEtUTJFdGUtWm9faTJGQ1owaExNeFl4b29xUmZRQkJ5MUlyVUtoQUtkOVM3cWNWcXU2RlB1REJtdEFLN2RoTkpwWXJHT2ZBZnIwYk5jRl9TMEVSblhvQ19FcjRlNzY3Q254QVNYRTkxcDlZcWtRSW9SNWRmdVdnV3E4Wklw?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-12",
+      "summary": "Title indicates investigation into illegal sharing of patients' medical records with police by health officials. No text supplied to summarise specific findings or claims.",
+      "tags": [
+        "Privacy",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Researchers Map the Human Rights Risks of Large Language Models",
+      "url": "https://techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models",
+      "source": "Tech Policy Press",
+      "date": "2026-12-13",
+      "summary": "University of California Berkeley report on human rights impacts of large language models, based on interviews with 56 professionals across 24 countries. Finds LLMs could improve access to justice, newsrooms and education, but pose risks to information access, equality and freedom of thought.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired",
+      "date": "2026-12-13",
+      "summary": "Google's latest image model enables editing of lighting, layer separation and text with high precision. Facilitates passing synthetic modifications off as authentic imagery, marking arrival of AI's editing era.",
+      "tags": [
+        "AI Risks",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "From exploitation to emergency room: Health care discrimination, utilization, and health outcomes among youth who experienced commercial sexual exploitation",
+      "url": "https://www.crimrxiv.com/pub/ewbzofq9",
+      "source": "CrimRxiv",
+      "date": "2026-12-13",
+      "summary": "Study examining healthcare discrimination against youth with commercial sexual exploitation experience as barrier to quality care. Analyses how discrimination in primary care and emergency departments affects health outcomes and service utilisation.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "The Criminal Use of Legitimate Businesses by Criminal Networks: A Local-Level Perspective. Case Studies from Nine European Cities",
+      "url": "https://www.crimrxiv.com/pub/mx8gl8p2",
+      "source": "CrimRxiv",
+      "date": "2026-12-13",
+      "summary": "Report analysing how criminal networks exploit legitimate businesses across nine European cities using 28 case studies. Examines motivations and methods for criminal infiltration of legal economy in Antwerp, Brussels, Caserta, Frankfurt, Madrid, Paris, Sofia, Stockholm and Utrecht.",
+      "tags": [
+        "Future Crime",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEc0ZTFjdVpMZGVKbVQxRG9RbmFXaGhqaXJ3VVNiUjRkQTd5b0F5a0MwSEhPSzhHNEtnazcySTQzRURSaEc2cFc5enBNUG1ValBuS3ROMWVQTlpwV2xRWFQzM2J3dzVqcUltR2xORlV3RkZmZVRpZzFjNGhkWE9aaE8zS3l0NEJpem5FZFVhcUY4ek9EYUxlRmpMQS14eTM2UWhCRUlDYVNCZmxC0gGyAUFVX3lxTFAydDFMbTJnOVdua3A4WnNBTVpvUWRLT3JjZXZoWmlzZXo3Snc3SVEwVmVHc3VzYkdkT2RaYlRzbWJiVW5pY1dYYzlGMUlvSnFGWlQ2ZDAwU0MtZjltYWVVbVhIVy1DQ0FNa09nUmlfNmtxaTZVMmplQXF1SlV2aFMyWGRLSUlDUlVSQVZMN3dVUUZDUGxKRlJiamg0Wl9fMFY3ZUpaMVZILTlSRC05T01DU1E?oc=5",
+      "source": "IISS",
+      "date": "2026-12-13",
+      "summary": "Covers Serbia's arms trade sector. Title references Prva Iskra explosives factory blast. No text supplied for specific details.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEc0ZTFjdVpMZGVKbVQxRG9RbmFXaGhqaXJ3VVNiUjRkQTd5b0F5a0MwSEhPSzhHNEtnazcySTQzRURSaEc2cFc5enBNUG1ValBuS3ROMWVQTlpwV2xRWFQzM2J3dzVqcUltR2xORlV3RkZmZVRpZzFjNGhkWE9aaE8zS3l0NEJpem5FZFVhcUY4ek9EYUxlRmpMQS14eTM2UWhCRUlDYVNCZmxC0gGyAUFVX3lxTFAydDFMbTJnOVdua3A4WnNBTVpvUWRLT3JjZXZoWmlzZXo3Snc3SVEwVmVHc3VzYkdkT2RaYlRzbWJiVW5pY1dYYzlGMUlvSnFGWlQ2ZDAwU0MtZjltYWVVbVhIVy1DQ0FNa09nUmlfNmtxaTZVMmplQXF1SlV2aFMyWGRLSUlDUlVSQVZMN3dVUUZDUGxKRlJiamg0Wl9fMFY3ZUpaMVZILTlSRC05T01DU1E?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-13",
+      "summary": "Covers Serbia's arms trade sector. Title references Prva Iskra explosives factory blast. No text supplied for specific details.",
+      "tags": [
+        "Geopolitics",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmVXOUwwZHJBdmRmZmtDTURVMldMQW9OS00ycVkzS2s2MldYYjRlNHBiNDNoU3owYXNNc0d2NThmT3RxbGJHQWc1RmtHQ2NMSjFTZjlJdks4alZRMnloTmkyNUtzUnhaYWM0WE9MMElXR2lqOGZKbnQ3TnQwWExfQ2RxXzg2VENTYmtkTklYZFFMNXZrMTlUQTktZw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-13",
+      "summary": "Concerns Google's latest image editing model. Title indicates AI's editing era has arrived. No text supplied for specific details.",
+      "tags": [
+        "AI Risks",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wTm01YVZtRXdDRE9VRWRNOXp5ZzFTSmxIUVB5RldTa2hGcXF3Snk3ZG1rRmQ1WUZVOXZ4SzBMU0s2NkhNTlhxc3p2a3J3Nmx2d000UERvX0tDTG1xXzFpbTUtUFNleTg1M05jQjdjOG1mbVNoUVo5ei16QQ?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-13",
+      "summary": "Covers how RFK Jr is handling the measles response, suggesting mismanagement of the issue.",
+      "tags": [
+        "Information Disorder",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "News Only 41 percent of Dutch police completed required firearms and self-defense training NL Times (Netherlands)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVJUclMzZ3VIOUlHUFZrQ2ZPVGsyUThQYW9XTDdLYXNtYjhuQm92Q3k3VV9iZVFEWDRGLThDSXNKdlpmYnJYOW5aWENPc0FTVkFhRFpCMy1XY3kyd0s3VTE3bU9nYzlRUHA5SmdzYjN3OGRXZjdKaUdBVGtBMWVlX0V1cFlfWFB0eFYwMW8xcUtjWFJTMjEzdnRkWlR5REsxVkxxZW9pMUdQejU0NnBmRXFXdm9FWGhRM2gwZXNMVmVnQWs3bW50c2lBSQ?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-12",
+      "summary": "Reports that only 41 percent of Dutch police completed required firearms and self-defence training.",
+      "tags": [
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "‘Trust is gone’: Inside bitter AFP-NSW Police counter terrorism feud",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUMtd216bnYzZkdabHNkQmRqdVNDd3lBMlNSanQweHZSb1J1V01Cem5sS3B6REY0Y1VhM0I0d2FTbWZvS2N2MzZSNEJwZDdJR0dxZnQ0Q0JhX2tzMjVFQzdMZ0JzLV9kR3FyOXM0LWlKWFBzZ3RCVWIxWVFRLXZYN0g1bDh1MDNLZ1o2eWlvZGMteDNGaF9tR05nSkJpTzhEYUxrYXV3bm05MVdJcExXaQ?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-13",
+      "summary": "Examines a bitter feud between AFP and NSW Police over counter-terrorism operations, describing deteriorated trust between the organisations.",
+      "tags": [
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "Short Report: Do Officers Buy In? Attitudes Toward De-Escalation Training in Law Enforcement",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTF1ZnJPVDkzX1c3Y3laOW12dFZhaUJhemQzWnFWNjZDbzBnd3VyTkF3Sk1VckVydjF2clRkVS01RHp2Mml2Uk14V0FZYms5cGNnR01zNVBNM3E0aF9WRF9lUk13LWU1c3BPaWpNXzRVSXVzZkxSVEItVUpLSkhjWGwzYVFieWp0MGdaS1pVVUY3bkM5RVNCQTZmSlY1QXpHNVd3ZWdFWVp5UXAyUzFaTWtfSVJ2RGNtNVdUc2dhSmJHVUJ2RXpmZVpBZEl4dEhKRFE?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-13",
+      "summary": "Short report investigating whether law enforcement officers accept and support de-escalation training.",
+      "tags": [
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "source": "The Register",
+      "date": "2026-12-13",
+      "summary": "Microsoft caused Azure storage outage affecting multiple downstream services; a faulty update rather than cyberattack was responsible.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    }
+  ]
+}

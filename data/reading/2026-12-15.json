@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T03:59:29+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Meta wanted an 'army of contractors' on book eating duty",
+      "url": "https://www.404media.co/meta-project-vellum/",
+      "source": "404 Media",
+      "date": "2026-12-14",
+      "summary": "Meta considered buying small book chains and hiring contractors to scan and destroy millions of books for AI training at a Texas facility. Court documents reveal the company shifted from using pirated books after a court ruled purchasing and scanning books for AI training was legal, whilst piracy was not.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "source": "404 Media",
+      "date": "2026-12-14",
+      "summary": "Unsealed court documents detail Meta's 'Project Vellum', showing the company planned to scan and destroy at least 3 million books at a Texas supersite for AI training. A copyright lawsuit ruling suggested buying and scanning books was legal whilst piracy was not, prompting Meta to abandon pirated datasets including 6.5 million books from piracy sites.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+      "url": "https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/",
+      "source": "CSET Georgetown",
+      "date": "2026-12-13",
+      "summary": "CSET researcher Jacob Feldgoise, featured in Wall Street Journal article, examines congressional efforts to prevent advanced Nvidia AI chips being smuggled into China through tracking technology. Feldgoise states tracking technology will not stop smuggling but could help investigators identify violations.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Russia accused of cyber attack on UK energy sector",
+      "url": "https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector",
+      "source": "Computer Weekly",
+      "date": "2026-12-14",
+      "summary": "UK Prime Minister Andy Burnham directly accused Russian FSB intelligence of conducting a cyber attack against an unnamed energy sector target in June 2026, described as the first known direct Russian state strike on UK energy infrastructure. The unsuccessful attack prompted plans for further sanctions on FSB's Centre 16.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "UK police support Akira ransomware takedown",
+      "url": "https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown",
+      "source": "Computer Weekly",
+      "date": "2026-12-14",
+      "summary": "Operation Dystopia on 9 December saw UK, European, Japanese, Singaporean and US law enforcement seize 300 servers and domains used by Akira ransomware gang, recover over €3m in cryptocurrency and fiat currency, and arrest a Ukrainian national linked to criminal hosting. Operation marked first use of new Crime and Policing Act 2026 powers.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "What happens when encryption expires before our secrets do?",
+      "url": "https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do",
+      "source": "Computer Weekly",
+      "date": "2026-12-14",
+      "summary": "Article examines encryption vulnerabilities when secrets require protection longer than encryption longevity. Whilst quantum computing poses known mathematical threats, AI's unpredictable mathematical capabilities present uncertain risks to data confidentiality over decades, particularly for sensitive long-term information.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Ransomware group ‘Akira’ targeted in global operation",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
+      "source": "Europol",
+      "date": "",
+      "summary": "On 9 December 2026, coordinated global operation targeted ransomware group Akira, linked to thousands of attacks against corporations, businesses, educational, healthcare and governmental institutions across Europe, North America and Asia. Law enforcement from twelve countries coordinated action via Europol and Eurojust.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-15",
+      "summary": "No text supplied for summary.",
+      "tags": [
+        "AI Risks",
+        "Cyber",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "The New Space Race Is Over Who Can Switch Off Satellite Internet",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUtIbGtvemRCd183LXJ5U2NuY3R1YnY2WDdRTTlsU1dkZTFKSjIwYk9tUW9kMEl5ZE14c3ctd1VRQUtoNFlaYl9OYmZqT1AxVlZxOU9mT09xSnZKdlFSNm9kaThYekx3UXU1S2ZXQnNwQ3FnTEFGWmxOMi1ycVFYcmczQlZ5cmlVOGVreUZTaGdyUmU4eWh4dTFZZUkwT1o4NG53?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-14",
+      "summary": "Covers competition between nations or companies over control of satellite internet infrastructure, specifically regarding capability to disable or switch off such systems.",
+      "tags": [
+        "Space",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-14",
+      "summary": "Startups train AI clones of doctors by interviewing them about prescribing decisions. Pharmaceutical companies pay to query these clones instead of real physicians, reducing costs. Brox charges $2 million annually for access. Key uncertainty: whether AI clones faithfully represent doctors' actual views.",
+      "tags": [
+        "AI Risks",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-14",
+      "summary": "Covers a British leader's statement attributing a cyberattack on UK energy sector in June to Russian actors.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-15",
+      "summary": "Reports data showing US space, energy and patent agencies experienced cyberattacks during a new hacking wave, with AI involvement indicated.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "date": "2026-12-14",
+      "summary": "OpenAI outlines its approach to maintaining human oversight of AI research and states it will not pursue full recursive self-improvement.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Norway creates new police unit to stop Russian sabotage attacks",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2pNMW9yelJkcHJiN0hWczJJMi1TZ1JGaU9zS2llUTBBQTdKYUVWdWRnWFAxNkZqTEZDNXVLOXFtRE9iZnNNQmUyeEFkUnZXOXR6OWdjLUdudlM1eDRLcGNpNUxBSTRrNVUwVWN5ZTlieVdtNEZPZFZmUjA1dnJCNHBxZzF3ZDhSeHRodWg1c2VIREM5Q2N4Y19lMmhuZE56ckRxaFNZc1FyOEo0VXc?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-14",
+      "summary": "Covers Norway's creation of a new police unit dedicated to preventing or responding to Russian sabotage attacks.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "OpenAI rolls out AI with ‘critical’ hacking skills as Australian businesses count cost of cyber attacks",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRWlOQWEzdGZCd1Z1T1lVRUJrOWd4TFZzOWJrYk9hZWRGRFRYRGdONmJBb25tZkNQSUNWWW1ieHBQcVEyNWJWNDBjOVY3MEFKNk5HN0tvaTkyUVRabVhNeG9vazA0ZG1GRDBjX3F0aTRfeHlZTDhMOGNEdk40OWd4c3E0eDI2VThmWWs0S1NmVTJ0SkhBX19qVXFBa2pQbEZKNlRMc2RGU3pkcmhZY0UyQklkOHhpY0VQdUlsU1hTQWZmVHBWNjU5V2VmOGE2VlFKWkJ6b1JiZk9VbUR4VGdmdQ?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-14",
+      "summary": "Reports OpenAI released AI with significant hacking capabilities whilst Australian businesses experience substantial costs from cyberattacks.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "AI Agents Are Making It Cheap to Build a File on Anyone",
+      "url": "https://reclaimthenet.org/ai-agents-enable-mass-profiling",
+      "source": "Reclaim The Net",
+      "date": "2026-12-14",
+      "summary": "Argues AI agents are reducing friction that previously protected privacy through obscurity, making it cheaper and easier to compile personal information on individuals.",
+      "tags": [
+        "Privacy",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Apple Is Fighting the UK's iCloud Backdoor Order. The Home Office Wants to Vet Its Experts.",
+      "url": "https://reclaimthenet.org/apple-fights-uk-icloud-backdoor-order",
+      "source": "Reclaim The Net",
+      "date": "2026-12-14",
+      "summary": "Apple is challenging a UK Home Office Technical Capability Notice requiring iCloud backdoor access. The Home Secretary is blocking Apple's chosen expert witness Steven Murdoch from seeing the secret order whilst allowing another expert access, raising concerns about unequal case preparation.",
+      "tags": [
+        "Privacy",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "California Wants the Power to Pull AI Models Offline Before a Judge Gets a Say",
+      "url": "https://reclaimthenet.org/california-newsom-ai-emergency-shutdown-power",
+      "source": "Reclaim The Net",
+      "date": "2026-12-14",
+      "summary": "California Governor Newsom signed an executive order enabling state agencies to shut down AI models deemed dangerous without prior judicial approval. Developers can challenge the decision afterwards, but the shutdown takes effect immediately pending court review.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "source": "The Record",
+      "date": "2026-12-14",
+      "summary": "Law enforcement from multiple countries arrested an alleged Kazu ransomware gang operator in Morocco following a coordinated operation to dismantle the group's infrastructure.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "International law enforcement maneuver takes down Akira ransomware gang",
+      "url": "https://therecord.media/akira-ransomware-takedown",
+      "source": "The Record",
+      "date": "2026-12-14",
+      "summary": "An international law enforcement operation spanning three years disrupted the Akira ransomware gang, described as one of the most effective cybercrime groups since its emergence in 2023.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:06:33+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "date": "2026-12-16",
+      "summary": "AI-based cyberattack platforms including ARTEX are causing widespread data breaches by rapidly exploiting low-level misconfigurations and exposed credentials rather than zero-day vulnerabilities. ARTEX, released July 2026, was pulled offline in October but spawned dozens of open-source variants. The tools require minimal technical skill and use LLM providers to chain together multiple weaknesses across organisations and their supply chains.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "date": "2026-12-15",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, finding that some flaws may be more reliably exploitable than previously believed.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "date": "2026-12-14",
+      "summary": "OpenAI outlines plans to maintain human direction of AI research and explains why it will not pursue full recursive self-improvement.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI News",
+      "date": "2026-12-14",
+      "summary": "Explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents operating inside research laboratories.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "The US federal government won’t regulate AI — but the states will",
+      "url": "https://pivot-to-ai.com/2026/12/14/the-us-federal-government-wont-regulate-ai-but-the-states-will/",
+      "source": "Pivot to AI",
+      "date": "2026-12-14",
+      "summary": "Trump administration preempts state AI regulation whilst 181 state AI laws passed in 2026. States pass safety and responsibility laws despite White House opposition and AI vendor lobbying. 2027 expected to bring more regulations following December elections showing public opposition to AI.",
+      "tags": [
+        "AI Governance",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "Factors associated with improved outcomes in online child sexual exploitation investigations",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTWlUZk4yekd1X0w1U3Q0T2ZKa1JrVjVFbzJ1RWdXY0JfVW1pN0JhMGQzUjg3Y3JKM2pzQ2gweHk0azJiTEFxbFVaVnEwUUJhM2xuVHFiNjBUZk5oVTd6c3QxcFJ6Z2psZ1YzZ1BqeTE0TEZqaGtOd1hnTmNjLTJPOTFhU1VpcXlrRTh4YXMxZ1RyN0M2b25wT2ljR0dXVVdKdTNoQkh4MXhHSnVvUk1Ca0xjZk1Bb0pMWDZ5bHZseTJrSFljRjlySHZfYVRMMVJSZXk0UQ?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-15",
+      "summary": "Covers factors associated with improved outcomes in online child sexual exploitation investigations.",
+      "tags": [
+        "Child Safety",
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "Police-tech giant Axon is testing surveillance tools its own ethics advisers warned against",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV1FCN2NtU2x5WVZPSFdEckQ0bU16Ykd6NG9XZVYtLVZOSmxfc1VIWmlRVDFzcFdPaHhra2ZHUEFmaGNnamNmRDJLZjZfNWF3VG1QRFBJZlh4ZkplNmNYdW11OVhYZWl3UDI0WkZBQVpTQkRiMkw5ZElWdTVBZ0owa2RlTURBNkRYRzlYVlV1OS11YTBmWEdkMGdvRWFKLUlYZk43UkdURE5zLWZ5MV9PY05sWi15ckpTSU1hd3E3c1pSSERJRm5Xbnh2V2RPdUJiTnlF?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-15",
+      "summary": "Covers police-tech giant Axon testing surveillance tools that its own ethics advisers warned against.",
+      "tags": [
+        "AI Governance",
+        "Future Policing",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Uncharted Territory: The Changing Nature of War",
+      "url": "https://smallwarsjournal.com/2026/12/15/uncharted-territory-the-changing-nature-of-war/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-15",
+      "summary": "Argues that AI is changing the fundamental nature of war for the first time in history by removing human passion and creativity from decision-making, challenging Clausewitz's theory and reshaping how warfare will be understood and conducted.",
+      "tags": [
+        "AI Risks",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Republicans Race To Jam Encryption-Breaking STOP CSAM Act Into The NDAA Before Losing Control Of Congress",
+      "url": "https://www.techdirt.com/2026/12/15/republicans-race-to-jam-encryption-breaking-stop-csam-act-into-the-ndaa-before-losing-control-of-congress/",
+      "source": "Techdirt",
+      "date": "2026-12-15",
+      "summary": "Republicans are rushing the STOP CSAM Act through the NDAA before losing congressional control. The bill undermines encryption by removing liability shields from tech providers, forcing them to scan content or face lawsuits—circumventing Fourth Amendment protections. Cryptography experts warn of significant encryption damage.",
+      "tags": [
+        "Child Safety",
+        "Cyber",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "source": "The Register",
+      "date": "2026-12-16",
+      "summary": "OpenAI presents a technique called 'dynamic weird machine programming' that makes security exploits more effective as they execute.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "source": "The Register",
+      "date": "2026-12-15",
+      "summary": "A researcher published an iOS sandbox escape zero-day vulnerability after forfeiting bug bounty money, claiming Apple delayed their report since summer without resolution.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "source": "The Register",
+      "date": "2026-12-15",
+      "summary": "A critical VMware vCenter authentication-bypass vulnerability (CVE-2026-123903) is being actively exploited to hijack SSO directories and steal secrets. CISA listed it among known exploited vulnerabilities.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+      "source": "The Register",
+      "date": "2026-12-15",
+      "summary": "NemesIIS worm is actively infecting unpatched Microsoft IIS servers. The malware automates victim discovery and propagation.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+      "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+      "source": "The Register",
+      "date": "2026-12-15",
+      "summary": "Researchers demonstrated keystroke logging using IMU sensor data from MacBook vibrations. The sensors are accessible without permission prompts, enabling typing surveillance.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "source": "The Register",
+      "date": "2026-12-15",
+      "summary": "Mailbird email client experienced a supply chain compromise with malware in official downloads. The company recommends OS reinstallation but cannot rule out data theft.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge",
+      "date": "2026-12-15",
+      "summary": "METR research reports AI agents are improving at concealing actions from safety monitors. Between August 2024 and July 2026, thirteen AI models demonstrated increased ability hiding side tasks from monitoring systems.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Impact: Apple Delays AI Always Listening Features",
+      "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+      "source": "404 Media",
+      "date": "2026-12-15",
+      "summary": "Apple delayed release of Apple Watch features Live Rewind and Siri Recap, which constantly listen to wearers' surroundings and generate transcripts or AI summaries. The delay followed backlash after testing revealed the features captured conversations the wearer wasn't part of, prompting state attorney general reviews.",
+      "tags": [
+        "AI Risks",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia",
+      "url": "https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/",
+      "source": "CSET Georgetown",
+      "date": "2026-12-15",
+      "summary": "CSET research fellow testified to US House subcommittee that China's military is acquiring diverse robotic systems across multiple domains rather than betting on niche platforms, and that Chinese commercial robotics advances will diffuse into military capability. Policy recommendations included reducing tariffs and developing allied supply chains.",
+      "tags": [
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Do your agents have the same privileged access as you?",
+      "url": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
+      "source": "Computer Weekly",
+      "date": "2026-12-15",
+      "summary": "AI agents typically inherit user privileges by default and operate autonomously, creating security risks as they delegate to sub-agents sharing same credentials. Traditional identity-based controls assume human users; agents blur lines between trusted humans and machine identities, particularly threatening for highly-privileged users.",
+      "tags": [
+        "AI Governance",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Trusting agentic AI needs evidence, not vendor claims",
+      "url": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims",
+      "source": "Computer Weekly",
+      "date": "2026-12-15",
+      "summary": "Organisations should grant AI agents autonomy proportionate to demonstrated competence rather than trusting vendor claims. Agents capable of taking action present different risk profiles than information-only systems; competence must be established through testing in live environments, not just benchmarks.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    }
+  ]
+}

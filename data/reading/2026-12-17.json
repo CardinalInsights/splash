@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:42:37+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "A Defence preparedness framework for the 2028 National Defence Strategy",
+      "url": "https://www.aspi.org.au/report/defence-preparedness-framework-2028-nds/",
+      "source": "ASPI",
+      "date": "2026-12-16",
+      "summary": "ASPI argues the 2028 National Defence Strategy should establish a Defence preparedness framework to assess the Australian Defence Force's capacity across near, medium and longer terms. The framework would identify preparedness shortfalls, their strategic risks, and trade-offs between current and future force investments.",
+      "tags": [
+        "Future Defence",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "UK must plan better to combat evolving ransomware threat",
+      "url": "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat",
+      "source": "Computer Weekly",
+      "date": "2026-12-16",
+      "summary": "Law enforcement pressure fragmenting ransomware gangs into smaller, harder-to-track operations, according to a Royal United Services Institute report. UK authorities showed hesitancy pre-2021 Colonial Pipeline attack, with only 15 countermeasures between 2013–2016 and 20 from 2017–2020.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Agentic autonomy must be earned, not granted",
+      "url": "https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted",
+      "source": "Computer Weekly",
+      "date": "2026-12-16",
+      "summary": "AI agents receive increasing human approval rates—93% in March 2026, 97% by August—raising questions about approval's protective value. Gartner outlines four autonomy levels: observe, advise, act with approval, act autonomously. Organisations should tailor autonomy to business risk, not apply uniform governance.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Clocks in the Filenames: Time-Zone Traces in Media Uploaded to a Pro-Islamic State Rocket.Chat Server",
+      "url": "https://gnet-research.org/2026/12/16/clocks-in-the-filenames-time-zone-traces-in-media-uploaded-to-a-pro-islamic-state-rocket-chat-server/",
+      "source": "GNET",
+      "date": "2026-12-16",
+      "summary": "Analysis of 214,482 file uploads to pro-Islamic State Rocket.Chat server (December 2018–October 2026) reveals timezone metadata embedded in filenames, left by software creating files. Time-zone gaps between filename timestamps and UTC reveal device locations and suggest over a quarter of uploads copied from Telegram.",
+      "tags": [
+        "Terrorism",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "From data voids to data landfills: How AI chatbots fill gaps with unverifiable content",
+      "url": "https://misinforeview.hks.harvard.edu/article/from-data-voids-to-data-landfills-how-ai-chatbots-fill-gaps-with-unverifiable-content/",
+      "source": "HKS Misinformation Review",
+      "date": "2026-12-16",
+      "summary": "ChatGPT 3.5 and Microsoft Copilot audits show AI chatbots debunk well-documented misinformation but fill data voids (queries with minimal reliable information) with unverifiable content, termed 'data landfills'. Systems hedge, redirect, cite thin sources, and legitimise conspiratorial narratives on less-known topics.",
+      "tags": [
+        "AI Risks",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "source": "IISS",
+      "date": "2026-12-17",
+      "summary": "Four US states sue American and Chinese AI companies, demanding independent safety oversight.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-17",
+      "summary": "MIT Technology Review survey shows AI scaling pressures from data scarcity and chip costs (potential $6.7 trillion data-centre spending by 2030), whilst China catches up to US dominance. Future development may shift from scaling to smarter algorithms, smaller models, and AI that learns post-release.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Cognitive Defense at Human Speed",
+      "url": "https://www.rand.org/pubs/commentary/2026/12/cognitive-defense-at-human-speed.html",
+      "source": "RAND commentary",
+      "date": "2026-12-16",
+      "summary": "Cognitive warfare operates at machine speed through AI, disinformation and social media. Effective defences must operate at human speed through trust, relationships and communities.",
+      "tags": [
+        "Information Disorder",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Does the UK National Cyber Action Plan Meet the ‘National Reckoning’?",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/does-uk-national-cyber-action-plan-meet-national-reckoning",
+      "source": "RUSI Commentary",
+      "date": "2026-12-16",
+      "summary": "UK's National Cyber Action Plan, delayed over a year, consolidates policy commitments for two-year delivery but falls short of the 'national reckoning' ministers have described.",
+      "tags": [
+        "Cyber",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Episode 136: Inside NATO's 2026 Cyber Coalition Exercise",
+      "url": "https://www.rusi.org/podcasts/global-security-briefing/episode-136-inside-natos-2026-cyber-coalition-exercise",
+      "source": "RUSI Publications",
+      "date": "2026-12-16",
+      "summary": "Discussion of NATO's annual Cyber Coalition exercise, exploring how the alliance defends critical infrastructure against cyber-attacks through collective cyber defence training.",
+      "tags": [
+        "Cyber",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Does the UK National Cyber Action Plan Meet the ‘National Reckoning’?",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/does-uk-national-cyber-action-plan-meet-national-reckoning",
+      "source": "RUSI Publications",
+      "date": "2026-12-16",
+      "summary": "UK's National Cyber Action Plan, delayed over a year, consolidates policy commitments for two-year delivery but falls short of the 'national reckoning' ministers have described.",
+      "tags": [
+        "Cyber",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Countering Ransomware: Government Interventions, 1989–2026",
+      "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/countering-ransomware-government-interventions-1989-2026",
+      "source": "RUSI Publications",
+      "date": "2026-12-16",
+      "summary": "Examines evolution of government ransomware responses from isolated policing to coordinated campaigns targeting criminals, infrastructure, finance and victim resilience through 1989–2026.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "The Cyber Kill Chain at Machine Speed: AI as the Weapon, Shield, and Target",
+      "url": "https://smallwarsjournal.com/2026/12/17/cyber-kill-chain-machine-speed-ai/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-17",
+      "summary": "AI has become cyber weapon, shield and target simultaneously. Offensive AI dramatically shortens vulnerability exploitation timelines; PHP2Shell incident showed millions of exploitation attempts within hours, overwhelming defenders.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "The Promise And Peril Of Battlefield AI",
+      "url": "https://smallwarsjournal.com/2026/12/17/the-promise-and-peril-of-battlefield-ai/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-17",
+      "summary": "Tactical AI systems like Swarm C2 and MAC2 advance rapidly amid military modernisation, but sophisticated weapons pose risks. Militaries must shape future weapons development rather than ceding control to engineers.",
+      "tags": [
+        "AI Risks",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Remember the Gray Zone",
+      "url": "https://smallwarsjournal.com/2026/12/17/remember-the-gray-zone/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-17",
+      "summary": "US must prioritise gray-zone capabilities alongside drone defence. Adversaries employ cyberattacks, information warfare, espionage and sabotage to avoid conventional escalation whilst achieving strategic effects.",
+      "tags": [
+        "Drones",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Countering Cyber and Information Warfare Takes a National Effort",
+      "url": "https://smallwarsjournal.com/2026/12/17/countering-cyber-and-information-warfare-takes-a-national-effort/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-17",
+      "summary": "Integrated cyber and information warfare targets national power; AI proliferation compounds threats. Policymakers need education strategies to mitigate attacks and clear deterrence posturing, though attribution remains difficult.",
+      "tags": [
+        "AI Governance",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "New York And California Age Gating Rules Go Into Effect In The New Year",
+      "url": "https://www.techdirt.com/2026/12/16/new-york-and-california-age-gating-rules-go-into-effect-in-the-new-year/",
+      "source": "Techdirt",
+      "date": "2026-12-16",
+      "summary": "California and New York age-gating laws take effect January 2027. California's three laws require parental consent for algorithmic feeds to under-18s, ban addictive features for under-16s, and mandate age-assurance checks. EFF opposes these as trading privacy and free expression for safety whilst increasing data collection and surveillance risks.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
+      "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
+      "source": "The Conversation (UK technology)",
+      "date": "2026-12-16",
+      "summary": "AI agents capable of autonomous task execution will expand in 2027 beyond chatbots. Eighty per cent of financial services firms deployed them by 2026. However, mistakes carry serious consequences. Concurrently, investors question AI spending returns amid market volatility, likely becoming more selective about funding projects.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+      "source": "The Record",
+      "date": "2026-12-17",
+      "summary": "Switzerland reported cyberattacks on critical infrastructure surged in early December, exceeding November's total. Government attributed the increase partly to hackers deploying AI agents.",
+      "tags": [
+        "Cyber",
+        "AI Risks",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "source": "The Register",
+      "date": "2026-12-16",
+      "summary": "UK claims first Russian cyberattack on critical infrastructure, attributing it to FSB. However, prior energy sector intrusions were previously attributed to the same FSB unit, raising questions about what distinguishes this incident.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    }
+  ]
+}

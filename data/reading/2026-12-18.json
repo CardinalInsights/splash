@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:19:21+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI",
+      "url": "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/",
+      "source": "404 Media",
+      "date": "2026-12-17",
+      "summary": "Podcast episode covering Meta's plan to acquire millions of books, scan and destroy them for AI training; an AI-generated infinite scroll app personalised to user interests; and TIME Person of the Year being identified as a piracy kingpin.",
+      "tags": [
+        "AI Governance",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Designing AI governance fit for scale",
+      "url": "https://www.computerweekly.com/opinion/Designing-AI-governance-fit-for-scale",
+      "source": "Computer Weekly",
+      "date": "2026-12-17",
+      "summary": "Enterprises must build AI governance into systems at design stage, not bolt it on later. Experian research found only 2% of organisations comfortable with fully autonomous AI decisions. Effective governance requires visibility, transparency, and ability to judge agent behaviour before deployment.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Burnham’s plan for Britain: Focus on sovereign chips and AI",
+      "url": "https://www.computerweekly.com/news/366655927/Burnhams-plan-for-Britain-Focus-on-sovereign-chips-and-AI",
+      "source": "Computer Weekly",
+      "date": "2026-12-17",
+      "summary": "UK government's 10-Year Plan aims to build sovereign AI capabilities and chip manufacturing, reducing dependence on overseas AI. Plans include datacentre capacity, government stakes in British AI companies, manufacturing clusters across regions, and 'British computing' infrastructure combining chip designers, infrastructure providers and software companies.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Community-oriented motivational interviewing does not significantly shift reproductive health discourse in a quasi-experimental field study on TikTok",
+      "url": "https://misinforeview.hks.harvard.edu/article/community-oriented-motivational-interviewing-does-not-significantly-shift-reproductive-health-discourse-in-a-quasi-experimental-field-study-on-tiktok/",
+      "source": "HKS Misinformation Review",
+      "date": "2026-12-18",
+      "summary": "Ten-month study of community-oriented motivational interviewing on TikTok addressing reproductive health misinformation found little meaningful change in discourse nature, content or sentiment compared to pre- and post-intervention periods, with results favouring no-effect models.",
+      "tags": [
+        "Information Disorder",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "World experts to meet in Cambridge on tech-enabled child sexual abuse",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3JhVDN3eU5BemJ6RUxZNmJGWjVZMTJvcXFTREs0dmlzRkVoVW9sYkxZaURFTm5NYzh0MnVlbmhwVjlxakQtX1hKQmZ1aWRmYzBnRzkydnpBMDNFcWEwWk1jeXBQV2lPXzJVSmF1djk2eEZodjNoYlk2LUJybU1VOHc5cFludHd2OUVYLTJPbFY5d0ozVDRFWmh0blF4Q1gwUmdrazM2aURySjk0WlE1UUFNdGxTcGFSZHZn?oc=5",
+      "source": "Internet Watch Foundation",
+      "date": "2026-12-17",
+      "summary": "World experts meeting in Cambridge to discuss tech-enabled child sexual abuse.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWFlLUVPNTdrcXZWU05IanZ1angyWVFzd1NOZzJsc3FNTTVRQjdOR2FFemJhOVBPamhLV2JYdjRmTFBWS0NEb0xXTkhXN1QtWmNnbVVsUS00UXB5bG54RUZoNjJVUm4zcnZQb1JFMGpfYTNJNG1jQzNuMkF5UHE0a2dfdXBmVkp3aHMyZWFlOWc3dmJnQWxuMkNucTZvdVpENUdfZS1XT2JHQ1FtWnhF?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-17",
+      "summary": "Illinois law enabling AI company audits could establish higher industry standards.",
+      "tags": [
+        "AI Governance",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+      "source": "Microsoft On the Issues",
+      "date": "2026-12-17",
+      "summary": "Microsoft Threat Analysis Center research identifies two AI influence operation trends: non-state networks producing politically charged content for commercial gain, and openly AI-generated propaganda using entertainment. Russia, China and Iran produce content faster at scale, but most successful AI efforts use entertainment, with broader influence difficult to assess.",
+      "tags": [
+        "Information Disorder",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Open letter to UK online service providers regarding organised drug-facilitated sexual assault",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHpWaGY3Ty1zUHY2R1A3QTc3eVhQbDlUaExvd3UtR0F3MDd1cTl1TWE0WWFESzBQbGRlT3lPQUszWXBDTnFDVllDNmZPV29XeG5yalRXT3lZUHBMWmY2Sl91cE8xc3JBUXJOel9LNGFWMmVKMERhdTNQRDBFaUtkRnBVbGhSWTJiZUUyWWlScHhYYnpLbUczVTc1VmRMN1hYTnozSzdfUUNYMUpXdFZKM1Z6WnY5dVA3MHkzOHY3S0JSaXlZWHBSWTl2Vjl3VFkwVWdqQlJYRWRJdjdQeUplbVFzWVlmMUFWbmVwdFpQejFCSXM?oc=5",
+      "source": "Ofcom",
+      "date": "2026-12-17",
+      "summary": "Open letter to UK online service providers regarding organised drug-facilitated sexual assault.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Artificial intelligence in policing: five things you need to know College of Policing",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEtnTmJUUE8tT3lqYnVaZTFSZkxlTzk5MHhQZEVKSUE5RmNMSjFLZFNOYVM2bXZKXzhiM0VSeFpsZEF3YkcwOEJOQmJaZHVvMFNDVEx5Zk9zeUZHdWxSVWhrX3V4Z1NxSmlHa3FaSFhDeWg1QjFPSUItYXZDWXVFaGtlTEdGQmNIbFE0aE0xLWJ4Y25mcVMtaDlKT082ZzNJZ1pqWmZ0Si01WjdmR1Zn?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-18",
+      "summary": "College of Policing guidance on artificial intelligence in policing. No text supplied; item covers five key points about AI in policing based on title.",
+      "tags": [
+        "AI Governance",
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "Feature Inside the Met’s Live Facial Recognition operation as tech rolled out in West End The Standard",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS0FIMzExaXJuSFZMQXVCaW9uenF0YnBPS2dBZTRveGpCVUU4Z3lpV0h0M0h4MGR5Z2I4VjgtNjd3Vy05M3hMRi1ndU5XNkQ5anFseVJzWTlzTm9xYjBpZUl5T0UzaDlTWUVFc2lRU0tTYjVOb0pNSm1hQlQzNlA3N1ZQV0xzXzdyUTZlajV6cGVTa2RKUE1BTHkyVzJNOWZjdE11ODZESkNjakNRRVNfXzJkVkFrejMzR0hKMlRZTkJrVTZB?oc=5",
+      "source": "Policing Insight",
+      "date": "2026-12-17",
+      "summary": "Feature examining the Metropolitan Police's live facial recognition operation deployed in London's West End. No text supplied; covers the technology's rollout based on title.",
+      "tags": [
+        "Future Policing",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "The Utility of a Cyber Force",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/utility-cyber-force",
+      "source": "RUSI Commentary",
+      "date": "2026-12-17",
+      "summary": "Commentary argues the UK's National Cyber Force should operate through cyberspace using offensive cyber capabilities as a foreign policy tool, rather than primarily fighting hackers.",
+      "tags": [
+        "Cyber",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "The Utility of a Cyber Force",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/utility-cyber-force",
+      "source": "RUSI Publications",
+      "date": "2026-12-17",
+      "summary": "Publication argues the UK's National Cyber Force should operate through cyberspace using offensive cyber capabilities as a foreign policy tool, rather than primarily fighting hackers.",
+      "tags": [
+        "Cyber",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Four States Ask a Judge to Put AI Development Behind a Court-Approved Gatekeeper",
+      "url": "https://reclaimthenet.org/states-seek-court-approved-ai-gatekeeper",
+      "source": "Reclaim The Net",
+      "date": "2026-12-17",
+      "summary": "Four US state attorneys general filed suit seeking a court-imposed injunction requiring third-party approval before developing 'high-risk' AI, disclosure of incidents, computing power limitations, and tamper-resistant open-weight models.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Human Judgement in the Age of Artificial Superintelligence: The Psychological and Strategic Consequences of ASI for Deterrence and Crisis Management",
+      "url": "https://smallwarsjournal.com/2026/12/18/human-judgement-in-the-age-of-artificial-superintelligence-the-psychological-and-strategic-consequences-of-asi-for-deterrence-and-crisis-management/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-18",
+      "summary": "Abstract examines challenges for military and political leaders exercising judgement when artificial superintelligence provides analytical advice exceeding their own intellectual capabilities, distinguishing AGI from ASI implications for strategy.",
+      "tags": [
+        "AI Risks",
+        "AI Governance",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "When GPS Becomes Unreliable: Testing Autonomous Drone Resilience and Mission Readiness in Contested Environments",
+      "url": "https://smallwarsjournal.com/2026/12/18/when-gps-becomes-unreliable-testing-autonomous-drone-resilience-and-mission-readiness-in-contested-environments/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-18",
+      "summary": "Examines operational risks of autonomous drones' reliance on GPS in contested environments, addressing GPS jamming, spoofing, and degraded signal reliability affecting military reconnaissance and safety.",
+      "tags": [
+        "Drones",
+        "Resilience",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "source": "The Record",
+      "date": "2026-12-18",
+      "summary": "At least 22 British brands warned customers of cyber incidents within ten days, with hackers potentially accessing personal data including addresses and medical prescriptions, often through compromised shared technology suppliers.",
+      "tags": [
+        "Cyber",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "source": "The Record",
+      "date": "2026-12-18",
+      "summary": "Cryptocurrency thefts exceeded $10 billion in 2026, a record high. Blockchain analysis firm Chainalysis reports North Korean hacker groups were responsible for most losses.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "source": "The Record",
+      "date": "2026-12-18",
+      "summary": "Russian national sentenced to 100 months imprisonment after pleading guilty to cyberattacks on U.S. and European energy infrastructure and hotels.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+      "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+      "source": "The Record",
+      "date": "2026-12-17",
+      "summary": "Spyware maker Candiru developed zero-click exploit targeting WeChat users. Logs showed deployment against phone numbers in Israel, Finland, China and Yemen; researchers suggest server used for development and testing.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
+      "source": "The Record",
+      "date": "2026-12-17",
+      "summary": "Cyberattack on Alberta provincial government exposed personal information of over five million residents. Local government issued warnings Wednesday evening.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    }
+  ]
+}

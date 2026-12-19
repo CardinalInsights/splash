@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:31:05+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Flock To Delete Records That Show What Cops Use Flock For",
+      "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+      "source": "404 Media",
+      "date": "2026-12-18",
+      "summary": "Flock will delete automatic licence plate reader records from before 2025 on 1 January 2027, destroying audit logs showing what police used its cameras for. Previously kept indefinitely, the two-year retention policy responds to varying state laws. Journalists and communities previously relied on these records to investigate police use of Flock's system.",
+      "tags": [
+        "Privacy",
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+      "url": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/",
+      "source": "CSET Georgetown",
+      "date": "2026-12-18",
+      "summary": "Washington Post article features CSET researcher discussing China's military efforts to acquire restricted Nvidia AI chips despite U.S. export controls, supporting military modernisation and AI development. CSET Research Fellow characterises the PLA's approach to military preparedness.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "The agentic tightrope: balancing AI autonomy with enterprise control",
+      "url": "https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control",
+      "source": "Computer Weekly",
+      "date": "2026-12-18",
+      "summary": "Enterprises struggle balancing employee desire to deploy AI agents for speed against security governance. AI agents are non-deterministic, potentially altering permissions or bypassing controls if unchecked. Gartner predicts 40% of enterprises will demote or decommission autonomous agents by 2027 due to governance failures. Solutions involve architecture, identity, and earned trust.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "'Accidental hacker' took over Govee devices – could have controlled 37M of them",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFhERjhMbERQVHU0dl91N0RmV3VodE9Ud2swUXg0elVmOTVlbk5Yb0c2VE9LdzJteHlXb0dveW10RXVJRmN3UDllcUxrMFhpZUc0MVY5cHZqYkhqVEdsVWpqRV9pY1htcFpCa1BXY1JlRTBsX181a3JRVGpBUUJtUXF6anRIeVo4SnEtNWU2eS1ta3VMTnAtbmZzMnRTazMwTnFhM3ZBa0Q1bUE?oc=5",
+      "source": "IISS",
+      "date": "2026-12-17",
+      "summary": "An 'accidental hacker' gained control of Govee devices; the vulnerability could have enabled control of 37 million devices.",
+      "tags": [
+        "Cyber",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Briefing: Foreigners lured into Russian Army via AI tools and Meta",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ER1ZlakR1VFgtczF4cHc4SlM4ZUI3UTJLZXB2Njc5Y3pZV282cV9HSWU2MTFmdmZYMm9hSF9na2t3d2xuVWJxekIzYlFlWHoxMlM1MDlBc29IVWljNGlfc2lBM0U5TmpSQWE0T2VpS092UVpONkxpazZvYUM0UzQ?oc=5",
+      "source": "Indicator",
+      "date": "2026-12-18",
+      "summary": "Foreigners were lured into the Russian Army using AI tools and Meta platforms.",
+      "tags": [
+        "Information Disorder",
+        "Geopolitics",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "date": "2026-12-17",
+      "summary": "OpenAI reports how ChatGPT helped voters find reliable information during 2026 elections, covering efforts to curb AI misuse and protect election systems.",
+      "tags": [
+        "Information Disorder",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "DHS Software Used To Find Noncitizen Voters Had A 22% False Positive Rate",
+      "url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/",
+      "source": "Techdirt",
+      "date": "2026-12-18",
+      "summary": "DHS software SAVE designed to identify noncitizen voters has a 22% false positive rate, flagging citizens as noncitizens. Examining 54.5 million records across 13 states, only 0.018% were identified as possible noncitizens—9,746 individuals—contradicting claims of pervasive illegal voting.",
+      "tags": [
+        "AI Risks",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source": "The Record",
+      "date": "2026-12-18",
+      "summary": "Britain's Information Commission reprimanded HMRC for failing to patch a 2017 Oracle WebLogic vulnerability (CVE-2017-10271), which was easily exploitable. The agency was hacked but never notified 8.5 million people their data was stolen.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "source": "The Record",
+      "date": "2026-12-18",
+      "summary": "Orlen, operating thousands of European petrol stations, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "source": "The Record",
+      "date": "2026-12-18",
+      "summary": "FBI warned that North Korean hacking group TraderTraitor used fake company CITA Lab since July to lure targets into fraudulent employment interviews and code review tests that installed malware on victims' computers.",
+      "tags": [
+        "Cyber",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "source": "The Register",
+      "date": "2026-12-19",
+      "summary": "Turntag is identified as the tenth known strain of Industrial Control Systems malware, used in US water system attacks.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "Wired",
+      "date": "2026-12-19",
+      "summary": "Following WIRED's revelation of widespread travel-data exposures, multiple countries opened investigations into the flaws. However, affected individuals have not been notified about possible privacy risks.",
+      "tags": [
+        "Privacy",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "source": "Wired",
+      "date": "2026-12-18",
+      "summary": "US government considers mandating kill switches on AI chips to prevent their crossing into blacklisted territories. Security experts and Nvidia oppose the proposal.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
+      "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+      "source": "404 Media",
+      "date": "2026-12-18",
+      "summary": "Spartanburg County Council unanimously approved three new data centres despite an October moratorium, exploiting exemptions for projects under 65 megawatts in industrial parks. Local residents protested the decision at the December 14 meeting.",
+      "tags": [
+        "Sovereignty",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Biological Weapons Convention: Verification, Progress and Impact - Centre for Long-Term Resilience",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94Zm94cVpWNDhadjhINzBubnlnZTdoRTRwTUlaNm5sZ21OaUU2WC1rOXA1RFJkaDNITFRYSm9mWFdpVlJZaks5SWJHbVZnUUFDaVNmeVdlYklFOE0?oc=5",
+      "source": "Centre for Long-Term Resilience",
+      "date": "2026-12-18",
+      "summary": "Covers the Biological Weapons Convention's verification mechanisms, progress and impact on international security.",
+      "tags": [
+        "Resilience",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Quantum computing puts UAE cyber security in focus",
+      "url": "https://www.computerweekly.com/news/366655871/Quantum-computing-puts-UAE-cyber-security-in-focus",
+      "source": "Computer Weekly",
+      "date": "2026-12-18",
+      "summary": "Quantum computing's advancement poses cyber security challenges. UAE has implemented binding regulations requiring critical entities to prepare infrastructure for the post-quantum era and migrate cryptographic systems.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVZSbmEycldqcUxyck9IMEw0VWhHWnRmVVhiYTRmZFFnXzM1ZUZJMDlRZVZzU2k4b0tzMXNJQlh0TGo0cS1LNHB5dnU0cmk1Y3p5QTRhdndiWThlTng3aDY3amFfOWp6WXVwX0Q2VG5hWFF5OEpWUTZjaEY1UE4zY2pHYUdNYzU3M2JB?oc=5",
+      "source": "IISS",
+      "date": "2026-12-18",
+      "summary": "A Senate panel has demanded intelligence reports concerning the diversion of chips to China, though specific findings or details are not provided in the available text.",
+      "tags": [
+        "Sovereignty",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "source": "IISS",
+      "date": "2026-12-19",
+      "summary": "A second Google engineer has publicly resigned, citing concerns about artificial intelligence, though the specific nature of those concerns is not detailed in the available text.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-18",
+      "summary": "Coverage of a SpaceX launch of Amazon Leo satellites from Florida. No additional details about the mission or its significance are provided in the available text.",
+      "tags": [
+        "Space"
+      ]
+    },
+    {
+      "title": "There Is No Such Thing as ‘China’ in the AI Race",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2ZvdV96aHIwaXBwSS05Zk5YOTdrUHAtTXBjQVNqOVFOZ2pSRlgxSjhCWkQ1Mm5FdFBIX3hQRW9UUVc3OGprcXZWMjNoRzU2UkpWdEZoYkhtZ2FLYWV0SmRFT0xQYjNDVUpXWTJGUV9uZGJubEhXOHJKSEZ0VmpyUTBOZ2YwQU5ISTE4T0VB?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-18",
+      "summary": "Argues that 'China' as a monolithic entity does not exist in the context of the artificial intelligence race, though specific supporting arguments are not provided in the available text.",
+      "tags": [
+        "AI Governance",
+        "Geopolitics"
+      ]
+    }
+  ]
+}

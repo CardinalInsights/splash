@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:41:57+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-19",
+      "summary": "Title concerns security risks associated with OpenAI's Skydive. No text supplied to summarise specific findings or claims.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "date": "2026-12-19",
+      "summary": "End-of-year AI review examining 2024's advances—from chatbots to agents with increased capability—alongside public backlash over data centres, costs and CEO involvement. Covers industry shifts including Anthropic's public launch and congressional scrutiny.",
+      "tags": [
+        "AI Governance",
+        "AI Risks",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
+      "source": "IISS",
+      "date": "2026-12-20",
+      "summary": "Romania accuses Russia of ship attacks; NATO F-16 shoots down drone in NATO airspace. No text supplied for detailed findings.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "US believes Russia was behind Serbia explosives factory blast: report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWDlkb3BZLUdmM3JlTnRPdWNiMVp2MWxPY19LT3BvU2dJVkgwUWl0QnA1eHV6ZUdrR0RSZF9BSGJqUmtDUUc1Z0wxMHNvZHl4UHNtelZJUzRSWF9sOUY2am5TSXE3c1Rtei1XRFF3UXpzZW8xQ1JzNWtuOUpLMDlOWU94WkgxeFc0U2ZneWVXVXNRZ1RSSU5ueExycWFHWTBRc2puZXJoU0haUXlHeWRJdXhucDFfUHVxR1FETElkN0xNUQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-20",
+      "summary": "Report claims US intelligence attributes Serbia explosives factory blast to Russia. No text supplied for substantiating details.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+      "source": "IISS",
+      "date": "2026-12-19",
+      "summary": "Title concerns security risks associated with OpenAI's Skydive. No text supplied to summarise specific findings or claims.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-20",
+      "summary": "Romania accuses Russia of ship attacks; NATO F-16 shoots down drone in NATO airspace. No text supplied for detailed findings.",
+      "tags": [
+        "Cyber",
+        "Drones",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "US believes Russia was behind Serbia explosives factory blast: report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWDlkb3BZLUdmM3JlTnRPdWNiMVp2MWxPY19LT3BvU2dJVkgwUWl0QnA1eHV6ZUdrR0RSZF9BSGJqUmtDUUc1Z0wxMHNvZHl4UHNtelZJUzRSWF9sOUY2am5TSXE3c1Rtei1XRFF3UXpzZW8xQ1JzNWtuOUpLMDlOWU94WkgxeFc0U2ZneWVXVXNRZ1RSSU5ueExycWFHWTBRc2puZXJoU0haUXlHeWRJdXhucDFfUHVxR1FETElkN0xNUQ?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-20",
+      "summary": "Report claims US intelligence attributes Serbia explosives factory blast to Russia. No text supplied for substantiating details.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "1 MEMORANDUM OF UNDERSTANDING BETWEEN THE OFFICE OF COMMUNICATIONS AND THE AUSTRALIAN ESAFETY COMMISSIONER Background The Austr",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNZVd3d094cjlSQTJGNXpBVW0yVjQ0Zm9VVlkxZTc0UW9SX3VqeFFOWVN5SWF5UWpnalU2ZW1NVjZjWDQzVTg2dURBak56YzhDdjItM3gyR1JudTFibDdwci1iUmpfOHpIQ1RSR3pxUlpYZDlnYlJMVGdOQlB3TkJEMjlhYWh3a3l3WDBrRkRnNEJkZkotMEZfaklCZWRuWW1nSndOYkVDZ2hTUmdaeHZiWGhzRzZsU2t6T1dlckFtajM4emNmaUJyR1hfY2o4TXVxOFJhLVFuTzdIN3N1RjVTbkI2T3FmanNWblJfbHNTTUp2UzkxNE5iTUQyZUxZX1BTM0ZSdDJEOXBFcDQ3M2dYYXdlU0ZwempiSUVkRzlfdTlETkhYNllyWXJUUGJ5QQ?oc=5",
+      "source": "Ofcom",
+      "date": "2026-12-20",
+      "summary": "Memorandum of understanding between UK's Office of Communications and Australian eSafety Commissioner. Title only; no text supplied for coverage details.",
+      "tags": [
+        "Online Harms",
+        "Child Safety"
+      ]
+    },
+    {
+      "title": "Election Officials Checked Voters' Records and Alerted the FBI Before Reporting Their Facebook Posts to DHS",
+      "url": "https://reclaimthenet.org/election-officials-ran-voter-checks-and-copied-the-fbi-on-facebook-posts-sent-through-cisa",
+      "source": "Reclaim The Net",
+      "date": "2026-12-19",
+      "summary": "Released DHS documents show election officials in 2020 looked up voters' registration records, matched them to Facebook profiles, copied the FBI on reports, and sent posts through government channels to social media platforms for removal or labelling, often without clear misinformation basis.",
+      "tags": [
+        "Information Disorder",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Satire, a Joke, and a President's Tweet All Went Through CISA's Election \"Misinformation\" Channel",
+      "url": "https://reclaimthenet.org/cisa-election-misinformation-jokes-president-tweet",
+      "source": "Reclaim The Net",
+      "date": "2026-12-19",
+      "summary": "Released government documents reveal that CISA forwarded content through the 2020 election \"misinformation\" pipeline that included obvious satire, jokes, and humorous tweets about ballot boxes and voting. Social media platforms escalated these cases despite their comedic nature.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Platforms Asked CISA What Was True, and CISA Flagged a Post About Its Own Director",
+      "url": "https://reclaimthenet.org/cisa-flagged-posts-about-director-chris-krebs",
+      "source": "Reclaim The Net",
+      "date": "2026-12-19",
+      "summary": "Documents show CISA acted as a truth arbiter for social platforms during the 2020 election, with platforms asking CISA to verify claims. CISA flagged content about its own director Chris Krebs as disinformation and social platforms thanked CISA for its \"helpfulness.\"",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Colorado Asked CISA to Get a Denver News Channel's Posts Removed or Labeled \"False\"",
+      "url": "https://reclaimthenet.org/colorado-cisa-twitter-denver-news-channel-posts",
+      "source": "Reclaim The Net",
+      "date": "2026-12-19",
+      "summary": "Released records show Colorado state officials asked CISA to have Twitter remove or label posts from a Denver news channel reporting on state election mailers, marking the request as high importance. CISA forwarded it to Twitter with a standard disclaimer.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "DHS Said Parody Twitter Accounts Were Just Jokes, Then Helped Get Them Suspended",
+      "url": "https://reclaimthenet.org/dhs-parody-twitter-accounts-suspended",
+      "source": "Reclaim The Net",
+      "date": "2026-12-19",
+      "summary": "DHS reviewed parody Twitter accounts impersonating state governments in October 2020, found them comedic and not spreading election disinformation, then approved passing them along to Twitter \"and take action as needed\" whilst obscuring the government source.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "CISA Contractor Sorted Americans by Politics and Trust, Then the Contract Was Renamed",
+      "url": "https://reclaimthenet.org/cisa-political-profiling-election-messaging-contract",
+      "source": "Reclaim The Net",
+      "date": "2026-12-19",
+      "summary": "CISA paid contractor CyberMedia Technologies $15.7 million to model which narratives Americans believed by political affiliation, rank narratives about trucker convoys, and profile \"Election Opens\"—voters uncertain about election integrity—to optimise messaging to vulnerable population segments.",
+      "tags": [
+        "Information Disorder",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Serpens Center’s Nov. Defense Tech Monthly Shows Ukraine’s Drone Supply Gap",
+      "url": "https://smallwarsjournal.com/2026/12/19/serpens-centers-nov-defense-tech-monthly-shows-ukraines-drone-supply-gap/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-19",
+      "summary": "Ukraine's drone production capacity exceeded component supply in 2025. Fibre cable costs rose sharply; Chinese suppliers still dominate key parts despite reduced direct share. Starshield terminals faced speed limits; Pentagon contract expires 2027. Russia's Rassvet satellite constellation advancing.",
+      "tags": [
+        "Future Defence",
+        "Drones"
+      ]
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "date": "2026-12-20",
+      "summary": "OpenAI scientist Dan Roberts claimed via X post that the company solved the Birch and Swinnerton-Dyer conjecture, one of seven Millennium Prize problems in mathematics. If verified, it would represent another major AI breakthrough in mathematics.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "date": "2026-12-19",
+      "summary": "Grand Theft Auto VI's record-breaking success demonstrates the value of human creativity and careful design in creating rewarding player experiences. The article questions AI claims that the technology could replicate such complex, detailed games with minimal human involvement, citing lack of evidence for these assertions.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired",
+      "date": "2026-12-20",
+      "summary": "OpenAI's desktop agent Skydive performed rapid tasks on an iPhone, including playing Candy Crush, responding to TikTok messages, and negotiating a discount on Doc Martens, securing $20 off. The agent demonstrated impressive speed.",
+      "tags": [
+        "AI Risks"
+      ]
+    }
+  ]
+}

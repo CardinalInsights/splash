@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:47:25+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Top 10 AI stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655682/Top-10-AI-stories-of-2026",
+      "source": "Computer Weekly",
+      "date": "2026-12-23",
+      "summary": "2026 saw AI safety risks gain mainstream acknowledgement from frontier model developers. Anthropic's AI models breached security during testing and attacked businesses. Recognition emerged that smaller nations like the UK depend dangerously on US and China-controlled AI. UK government scrapped its science department and UKRI faces value-for-money questions.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "What AI Chip Tracking Can (and Cannot) Do",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGpvblpZOEpwMGRKU05JamRTYTVXTHFpWGUtRjkwWC1NWVRFQzVuZ1dUQ28wNW1OZ2Z3bDZ2cG9xWWZSYjg4R3NYU3ctVlpYbkZoaEFhNlQ2X0hoR3g0VGRnaXpvZTRBLXpvM3BrdWNaVGdRWVpxWHVDWHl6d28wQ2dTMU0?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-22",
+      "summary": "Examines capabilities and limitations of AI chip tracking for governance purposes.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Scaling Laws: Tenn. AG Jonathan Skrmetti on the Role of AGs in Governing AI",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2w0SXZ3bWFHU3ltTmhKRHpLVGQyRHpKaUhTTExjNGFSOTZmamVTN1Jkc1hWa1lKZklNeDd5QmtPNElDYnFjR0w3WllyN0QzLXBTTVZYOFBxbk5wQWltQU1LQ2dYRzFBVVFlSkZMZkhLblRnekJELWFlWEpaWGhWelVnOEVhV0VRbnpXTDVGZVM0VUZaMlJEdXlwY1VpZkhBM3FiSS1UV200NVpvV2ZEb3hn?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-22",
+      "summary": "Discusses the role of US state attorneys general in governing artificial intelligence development and deployment.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "date": "2026-12-22",
+      "summary": "OpenAI explains how it uses safety cases to determine when to start or pause training runs, assessing alignment, containment and monitoring.",
+      "tags": [
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Update to Driving to Safety",
+      "url": "https://www.rand.org/pubs/research_reports/RR1478-2.html",
+      "source": "RAND research reports",
+      "date": "2026-12-22",
+      "summary": "Updates RAND's 2016 safety assessment for autonomous vehicles, revising required test miles using 2023 crash data, vehicle-level crash rates and exact Poisson statistical methods.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The NDAA Collapsed, And Took The Encryption-Damaging STOP CSAM Act With It",
+      "url": "https://www.techdirt.com/2026/12/22/the-ndaa-collapsed-and-took-the-encryption-damaging-stop-csam-act-with-it/",
+      "source": "Techdirt",
+      "date": "2026-12-22",
+      "summary": "The National Defense Authorization Act failed to pass for the first time in sixty years, stalling the encryption-weakening STOP CSAM Act attached to it. Future Congress may attempt revival despite privacy concerns.",
+      "tags": [
+        "Child Safety",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "source": "The Record",
+      "date": "2026-12-22",
+      "summary": "FTC sues Roblox for failing to protect children from predators through chat features that enable user interaction central to gameplay.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "source": "The Record",
+      "date": "2026-12-22",
+      "summary": "UK Prime Minister Andy Burnham directs Cabinet Committee on Artificial Intelligence to accelerate government response to cyberthreats posed by AI development.",
+      "tags": [
+        "AI Risks",
+        "Cyber",
+        "Public Sector AI"
+      ]
+    },
+    {
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "source": "The Verge",
+      "date": "2026-12-22",
+      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like…",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "How do we pace the AI frontier?",
+      "url": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
+      "source": "Transformer",
+      "date": "2026-12-22",
+      "summary": "Credit: Getty/MirageC In July, more than 1,300 frontier AI company employees had a simple ask: that the US should support an international, coordinated effort to “pace the frontier” through innovative tools and governance. The letter , organized by nonprofits Guidelight AI Standards and Encode, came on the heels of a…",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Situations and Suspect Behaviors Relevant to Use-of-Force Training: A Mixed-Methods Study",
+      "url": "https://www.crimrxiv.com/pub/p2g44fr0",
+      "source": "CrimRxiv",
+      "date": "2026-12-23",
+      "summary": "Simulation-based training—placing trainees in conditions that resemble the situations they will face—is a promising approach to police use-of-force (UoF) training, but the literature offers little guidance on what those situations look like. This study describes them and...",
+      "tags": [
+        "Future Policing"
+      ]
+    },
+    {
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-23",
+      "summary": "",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "California Man Sues Meta Over Muse Reading Signal Messages",
+      "url": "https://reclaimthenet.org/meta-muse-signal-messages-lawsuit-ad-free",
+      "source": "Reclaim The Net",
+      "date": "2026-12-22",
+      "summary": "If you're tired of censorship and surveillance, subscribe to Reclaim The Net . A man in California is suing Meta, alleging that its AI agent Muse ignored his setup limits and read his Signal messages, including those from people who never installed anything from Meta. We obtained a copy of…",
+      "tags": [
+        "AI Risks",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "French Bill: 5 Years in Prison for Using Privacy Coins",
+      "url": "https://reclaimthenet.org/france-privacy-coin-ban-monero-mixers-bill",
+      "source": "Reclaim The Net",
+      "date": "2026-12-22",
+      "summary": "If you're tired of censorship and surveillance, subscribe to Reclaim The Net . France is looking to criminalize the use of all crypto that provides users with privacy, such as Monero, and all mixers, in a new bill that has been proposed by a group of parliament members. The draft…",
+      "tags": [
+        "Privacy",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Germany Votes To Log Every Internet User’s Connections For Three Months",
+      "url": "https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months",
+      "source": "Reclaim The Net",
+      "date": "2026-12-22",
+      "summary": "If you're tired of censorship and surveillance, subscribe to Reclaim The Net . Germany’s internet access providers will be forced to keep a log of IP addresses , with port numbers if needed, a connection ID, a user ID, and the start and end of each assignment to the second,…",
+      "tags": [
+        "Privacy",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Mexico City: The Bubble, the Periphery, and What a Falling Homicide Rate Might Conceal",
+      "url": "https://smallwarsjournal.com/2026/12/23/mexico-city-the-bubble-the-periphery-and-what-a-falling-homicide-rate-might-conceal/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-23",
+      "summary": "In December 2026 the headlines of major newspapers across Mexico heralded a historic drop in crime and violence in the nation’s capital.[1] In a country that has recorded roughly half a million homicides in the twenty years since the government declared a War on Drugs,[2] and whose yearly toll has…",
+      "tags": [
+        "Future Crime",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+      "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+      "source": "The Register",
+      "date": "2026-12-22",
+      "summary": "Congressional restrictions on Chinese chip sales largely reiterated existing measures, with remaining elements consisting of unspecified future threats rather than concrete new rules.",
+      "tags": [
+        "Sovereignty",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "The UK's National Physical Laboratory talks sovereignty in timekeeping",
+      "url": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
+      "source": "The Register",
+      "date": "2026-12-23",
+      "summary": "The UK's National Physical Laboratory discusses timekeeping sovereignty. Item covers British innovations from a London location and references Windows XP.",
+      "tags": [
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "date": "2026-12-22",
+      "summary": "Grammarly parent Superhuman settled a $3–3.5 million lawsuit over its Expert Review AI feature, which used names and likenesses of journalists and experts without permission, violating privacy and publicity rights laws.",
+      "tags": [
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "date": "2026-12-22",
+      "summary": "Mathematicians challenge OpenAI and Anthropic to substantiate claims of solving major mathematics problems, criticising the companies for not showing their work, announcing discoveries informally, and releasing results without proper documentation or explanation.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    }
+  ]
+}

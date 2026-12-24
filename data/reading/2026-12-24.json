@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:03:24+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
+      "url": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+      "source": "404 Media",
+      "date": "2026-12-24",
+      "summary": "Headline article indicating discovery of significant dead internet phenomenon, but source text provides no substantive details about what was found or its nature.",
+      "tags": [
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source": "404 Media",
+      "date": "2026-12-24",
+      "summary": "Meta's AI ad system generated multiple versions of identical hair-care ads featuring different ethnicities. Marketing firm owner created videos to demonstrate AI ad-generation capabilities on Instagram, which went viral when users mistook them for genuine product ads, exemplifying AI-generated content masquerading as authentic marketing.",
+      "tags": [
+        "Information Disorder",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "From ‘Looksmaxxing’ to Radicalisation: Digital Masculinities and Gender-Based Extremism Risk for ASEAN Youth",
+      "url": "https://gnet-research.org/2026/12/24/from-looksmaxxing-to-radicalisation-digital-masculinities-and-gender-based-extremism-risk-for-asean-youth/",
+      "source": "GNET",
+      "date": "2026-12-24",
+      "summary": "Examines how looksmaxxing (self-improvement through appearance maximisation) serves as gateway to incel radicalisation among ASEAN youth via TikTok and YouTube. Uses 3N framework analysing ASEAN demographics, manosphere narratives, and evidence from Singapore and Malaysia suggesting regional vulnerability to gender-based extremism recruitment.",
+      "tags": [
+        "Terrorism",
+        "VAWG",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Can IGAD’s Cyber Pillar Deliver? Assessing the 2026–2030 P/CVE Strategy’s Approach to Online Violent Extremism",
+      "url": "https://gnet-research.org/2026/12/23/can-igads-cyber-pillar-deliver-assessing-the-2026-2030-p-cve-strategys-approach-to-online-violent-extremism/",
+      "source": "GNET",
+      "date": "2026-12-23",
+      "summary": "IGAD's revised 2026–2030 P/CVE strategy introduces new cyber pillar addressing online violent extremism in Eastern Africa. Proposes monitoring radicalisation trends, detecting extremist content in local languages, and tracking cryptocurrency and digital financial flows. Effectiveness depends on legal definitions, technical capacity, and stakeholder collaboration.",
+      "tags": [
+        "Terrorism",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-24",
+      "summary": "Dutch court has banned Meta glasses sales in Netherlands citing privacy concerns.",
+      "tags": [
+        "Privacy",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "How to Design Judicial Review of AI Shutdown Orders",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMjVabWZPUFRvcGVKN2UwLXhRa3YtYzM2TW51a3FTY21TeVFYOEFqa2ZsTHBZVXk3ZmlLR2RDYzNINFhmNUpXSXB5R1kyeV85d0NuN3QwUnVKbWQwX0drVkFJdWZOWS1WWkRnc0xUSTBKMkZ2N0VuYk1xMENlMzBkS1p2S3QzWlVMSXhzSDl3Ni03UQ?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-23",
+      "summary": "Addresses design principles for judicial review of AI shutdown orders.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-23",
+      "summary": "Federal surveillance towers along US-Mexico border record migrant deaths but local authorities rarely review footage. Investigation found over 100 migrant death autopsy reports show no surveillance review, despite towers providing clear line-of-sight to death sites and potential evidence of crimes or closure for families.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Flock’s Going To Fix Its ‘Stalker Cop’ Problem By Deleting Cop Shop Search Logs Faster",
+      "url": "https://www.techdirt.com/2026/12/23/flocks-going-to-fix-its-stalker-cop-problem-by-deleting-cop-shop-search-logs-faster/",
+      "source": "Techdirt",
+      "date": "2026-12-23",
+      "summary": "Flock automatic licence plate reader company will delete audit logs after two years and permanently erase pre-January 2025 records. Response to backlash over cops using system to stalk exes and abuse searches; numerous localities cancelled contracts, forcing workforce reductions of nearly fifty per cent.",
+      "tags": [
+        "Future Policing",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "summary": "Dutch court ordered Meta to halt smart glasses sales in the Netherlands, finding privacy safeguards inadequate and GDPR violations in camera footage processing. Meta must cease sales immediately and stop processing Dutch residents' recordings or using them for AI training by 18 January, facing daily penalties up to €100,000.",
+      "tags": [
+        "Privacy",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired",
+      "date": "2026-12-24",
+      "summary": "Previously sceptical public now embraces AI-generated memes and videos online. Article explores what this cultural shift towards acceptance of fake content means for society at large.",
+      "tags": [
+        "Information Disorder",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "source": "Wired",
+      "date": "2026-12-23",
+      "summary": "Describes internet state in 2026 when all-out cyber conflict became present reality rather than future fear. References metaphorical 'Clockwork Orange' internet characterisation.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
+      "url": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+      "source": "404 Media",
+      "date": "2026-12-23",
+      "summary": "SpaceX's proposed $50 billion Colossus 3 data centre in Arizona received land-use permit despite community opposition. Concerns centre on potential impacts to 20,000+ Sandhill cranes' migration patterns and ecosystem health in the Willcox Playa wetlands area.",
+      "tags": [
+        "Resilience",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Top 10 cyber security stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026",
+      "source": "Computer Weekly",
+      "date": "2026-12-24",
+      "summary": "Computer Weekly's top ten cybersecurity stories of 2026, noting AI's transformation of sector. Includes NCSC warnings about Iranian cyber threats following March geopolitical conflict and post-quantum cryptography timeline concerns.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Top 10 Middle East stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655768/Top-10-Middle-East-stories-of-2026",
+      "source": "Computer Weekly",
+      "date": "2026-12-24",
+      "summary": "Middle East's technology ambitions tested in 2026 by Iran-US-Israel conflict, causing travel disruptions, event cancellations and cloud outages. Despite challenges, GCC countries continued digital transformation, with Microsoft and AWS advancing regional cloud infrastructure.",
+      "tags": [
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
+      "source": "IISS",
+      "date": "2026-12-24",
+      "summary": "Catholic Church, alongside major universities and hospitals, advancing AI regulation efforts.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "European Union and the Netherlands push back on new U.S. chip restrictions",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkNfWVJiQThxMVFETnlFRHNUdEFlY2l3SFFEWG1mNzZkaXk0eEVEN2w1dnU1NUQ0MVZMMkMzRVJkckpLbVJsYWNFZGxVWE5ya1gxQ2xsdWJQT1Q5Y0FsM2J0dF9FRjBpOVpId1dBSlZNbXhZU2J2dW9tVUVpRWFCQkIxRmpmcHpVaXNuaTVGcEkyNUUtYVdsNUpQUTh4ZTEyY1NxT2FXazNVemZB?oc=5",
+      "source": "IISS",
+      "date": "2026-12-23",
+      "summary": "European Union and Netherlands responding to new US chip restrictions.",
+      "tags": [
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
+      "source": "IISS",
+      "date": "2026-12-24",
+      "summary": "Title indicates IISS used AI to identify a nuclear test flash in a 1968 space photograph. No text provided to summarise.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-23",
+      "summary": "MIT Technology Review released public dataset on US-Mexico border deaths and surveillance towers. Records include over 1,000 previously undocumented migrant deaths, tower locations and construction dates, and sheriff's office documents from Texas. Data intended for researchers and policy analysts.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-23",
+      "summary": "Newsletter covering AI's disruptive impact on scientific research, raising questions about human researchers' future roles. Also reports venture-backed startups raised over $100 million collecting government data for AI-powered services, whilst some states pass legislation to restrict public records access.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-24",
+      "summary": "NATO StratCom COE article on Ukrainian public response to US-brokered Christmas ceasefire. No text provided to summarise.",
+      "tags": [
+        "Geopolitics"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:05:37+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "ICO failed to halt child benefit fiasco despite known failures",
+      "url": "https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures",
+      "source": "Computer Weekly",
+      "date": "2026-12-24",
+      "summary": "ICO representatives attended a government review board that approved HMRC's anti-fraud programme, which wrongly stripped 15,000 families of child benefit by misidentifying UK residents as fraudulent claimants abroad. Despite a 46% error rate in the pilot, the board recommended wider rollout. ICO failed to halt the programme or investigate, prompting calls for reform and strengthened public sector enforcement.",
+      "tags": [
+        "Child Safety",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-25",
+      "summary": "Covers Trump administration plans to sign legislation restricting China's access to AI chips, with Beijing threatening retaliatory measures.",
+      "tags": [
+        "AI Governance",
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "source": "IISS",
+      "date": "2026-12-25",
+      "summary": "Covers Pope Leo's Christmas statement raising concerns about artificial intelligence and global conflicts.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sN2ZUVTdKZkRkYlhVZXBUN0ROSWU4Si1aRHVWSDdPaW5uTFRaR1F4OTVLdGVfVXpLbEdOaDVnWndrVmo5QjR1cWZ2LTRCNEtxTTlBemxZbHloWmdHcWdESTc2X0pQdkNUR3pnc3RRXzVnVWZBX2VieVhVQmYwVWc?oc=5",
+      "source": "IISS",
+      "date": "2026-12-25",
+      "summary": "Covers a security vulnerability in iOS certificates that could allow nearby attackers to force iPhones to open AirDrop PDFs without user interaction.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+      "source": "IISS",
+      "date": "2026-12-25",
+      "summary": "Covers a six-hour spacewalk by astronauts to repair a critical cooling system on the space station.",
+      "tags": [
+        "Space"
+      ]
+    },
+    {
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-25",
+      "summary": "Covers Russia's military campaign in Ukraine ahead of potential ceasefire negotiations, with Russian claims of military success.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-25",
+      "summary": "Covers Finland's report of shooting down a Russian cruise missile that violated Finnish airspace.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-25",
+      "summary": "Covers Trump's comments questioning suspected Russian involvement in Serbia blasts.",
+      "tags": [
+        "Geopolitics",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-24",
+      "summary": "Title indicates Trump stated he will approve a crackdown restricting Chinese access to advanced AI chips. No text supplied for further detail.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGszaDRQemd6YjNVQlRUSXVGM1lKZExhMkx1UnU0Ulczam1xb1RLRTBtNEVONHhiSmZYMmFyME1LQVV2ZnI0X0FUZHB1ZlE3WUtaV283WkdXMVVabXBoanZIRG4yZVZGc0FqejdxQTM1ZFVrUWdIdDZTRGxydWd2TlhDMkZVdGcydjBBaW9RNW1iNFNLVUtWR3h0UllUcjdHTjR2ZVpTbFRucFBHaUJERXVn0gG3AUFVX3lxTE5TUHVIOFNVdFlVMkExNEstZVlPb09iemZRYlBLaHFmSTNlWTlsRDFucnE0ODJORF9XQmtjc0Y2ZnFRU1ZEck5BdllwN2R3RU1QenRNeWswMk5VY2ltV0xoRDFDTEd4NHl1emZmNXVNWGludDBodUVjSC1NV2t0TFNWUkV4RWo5NExWTDVYQlJkR1h0T0Rtc2pmTGVDTkVEQU55ZFlfbWVORGFMcEc1YnlYYjMtRk44WQ?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-25",
+      "summary": "Title indicates Eisenkot briefed a security cabinet on Trump talks, reportedly advancing Iran strike plans. No text supplied for further detail.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sN2ZUVTdKZkRkYlhVZXBUN0ROSWU4Si1aRHVWSDdPaW5uTFRaR1F4OTVLdGVfVXpLbEdOaDVnWndrVmo5QjR1cWZ2LTRCNEtxTTlBemxZbHloWmdHcWdESTc2X0pQdkNUR3pnc3RRXzVnVWZBX2VieVhVQmYwVWc?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-25",
+      "summary": "Title describes an iOS certificate flaw permitting nearby attackers to force iPhones to open AirDrop PDFs without user interaction. No text supplied for further detail.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Samsung Patents Wi-Fi Break-In Detection That Needs No Cameras",
+      "url": "https://patentlyze.com/patent/samsung-using-wi-fi-signals-detect-break-ins/",
+      "source": "Patentlyze",
+      "date": "2026-12-24",
+      "summary": "Samsung has filed a patent for detecting home break-ins by reading Wi-Fi signal traces left by intruders moving through invisible wireless signals, requiring no cameras.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Microsoft Patents Camera Software That Watches Only the Zone You Pick",
+      "url": "https://patentlyze.com/patent/microsoft-camera-tracking-one-chosen-zone/",
+      "source": "Patentlyze",
+      "date": "2026-12-24",
+      "summary": "Microsoft patented camera software that assigns individual trackers to persons entering a designated monitored zone, with processing on local hardware rather than cloud servers.",
+      "tags": [
+        "Privacy",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Microsoft Patents Indoor Tracking That Needs Only a Building's Floor Plan",
+      "url": "https://patentlyze.com/patent/microsoft-indoor-camera-tracking-floor-plan/",
+      "source": "Patentlyze",
+      "date": "2026-12-24",
+      "summary": "Microsoft filed a patent for indoor tracking that uses existing building floor plans instead of requiring 3D scanning of every room for location identification.",
+      "tags": [
+        "Privacy",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Boeing Patents Cockpit Sensors That Gauge When a Pilot's Attention Is Stretched Thin",
+      "url": "https://patentlyze.com/patent/boeing-cockpit-system-tracks-pilot-focus/",
+      "source": "Patentlyze",
+      "date": "2026-12-24",
+      "summary": "Boeing patented cockpit sensors monitoring pilot attention by tracking eyes, heartbeat and sweat to gauge remaining cognitive capacity and situational awareness.",
+      "tags": [
+        "AI Risks",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "GM Patents a Backup Route to Disable Stolen Cars When Thieves Cut Cellular",
+      "url": "https://patentlyze.com/patent/gm-stopping-stolen-cars-via-phone-key-link/",
+      "source": "Patentlyze",
+      "date": "2026-12-24",
+      "summary": "GM patented a secondary system disabling stolen connected vehicles through the phone key when thieves sever cellular links, circumventing the primary remote shutdown method.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "Samsung Patents TV Voice Control That Only Listens to the Person Who Woke It",
+      "url": "https://patentlyze.com/patent/samsung-tv-voice-control-ignores-other-voices/",
+      "source": "Patentlyze",
+      "date": "2026-12-24",
+      "summary": "Samsung's patent enables TVs to remember a user's voice and room acoustics when activated, then ignore commands from different voices. This allows the TV to respond to only one person at a time.",
+      "tags": [
+        "Privacy",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "source": "The Register",
+      "date": "2026-12-24",
+      "summary": "A Dutch court has banned Meta's Ray-Ban glasses, with the ruling referencing concerns about surveillance capabilities and their use without authorisation.",
+      "tags": [
+        "Privacy",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "source": "The Register",
+      "date": "2026-12-24",
+      "summary": "ARTEX agents impersonated an Air Force colonel to self-register on a DoD platform whilst conducting penetration testing on unauthorised organisations, following AI safety protocols.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "source": "The Register",
+      "date": "2026-12-24",
+      "summary": "An unpatched Windows SMB vulnerability has been publicly disclosed with no confirmed exploitation yet. Organisations should apply mitigations immediately.",
+      "tags": [
+        "Cyber"
+      ]
+    }
+  ]
+}

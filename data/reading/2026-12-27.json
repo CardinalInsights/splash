@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:45:25+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "How UK online safety rules are changing the risks for tech platforms",
+      "url": "https://www.computerweekly.com/opinion/How-UK-online-safety-rules-are-changing-the-risks-for-tech-platforms",
+      "source": "Computer Weekly",
+      "date": "2026-12-27",
+      "summary": "UK's Crime and Policing Act amends Online Safety Act to classify intimate image abuse—including AI-generated deepfakes and non-consensual intimate content—as priority illegal content. Platforms must assess risks, implement hash-matching technology for detection, and remove reported content within 48 hours. Compliance burden expected through 2027.",
+      "tags": [
+        "Online Harms",
+        "AI Risks",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+      "source": "IISS",
+      "date": "2026-12-27",
+      "summary": "Covers report of AI-powered cyber attack affecting over 50 Chinese payment firms, according to Caixin.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "What to Expect From AI and Cybersecurity in 2027",
+      "url": "https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027",
+      "source": "Tech Policy Press",
+      "date": "2026-12-27",
+      "summary": "Examines anticipated AI and cybersecurity challenges for 2027, including threats to software vulnerability disclosure and encryption, through interview with Vinh Nguyen, senior fellow for artificial intelligence at Council on Foreign Relations and former NSA chief responsible AI officer.",
+      "tags": [
+        "AI Risks",
+        "Cyber",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "How Ukraine Is Fighting Russia Around the World",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
+      "source": "IISS",
+      "date": "2026-12-27",
+      "summary": "Covers Ukraine's military and strategic operations against Russia beyond its borders.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpJamFWcHA0WEhFd2dFcXpyNDkybkhZQy1SYko1NzRoTG9kZjlTeVphUnJ3ODF4S3dNbjl2MmMxcm52VkFnSmFKeGZ1anpwUzI2R3BLaGdPdkFjY3BSazVyTDF3bGxZRWNtVjV2ejZWY3lCYnMwcU9sbnc3a1VQQ0w1Wm5RNkhFT0dHR2RBcEFicDlvNUQ0bDg5blBYcVc0SUZwYzlVam0?oc=5",
+      "source": "IISS",
+      "date": "2026-12-27",
+      "summary": "Reports Zelenskyy's warning of potential major Russian military attack expected before New Year.",
+      "tags": [
+        "Geopolitics",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "In Yemen, an Ancient Port City Girds for War",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-27",
+      "summary": "Covers preparations for conflict at an ancient Yemeni port city.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "China threatens retaliation over US AI chip export bill",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
+      "source": "IISS",
+      "date": "2026-12-26",
+      "summary": "Reports China's threat of retaliation regarding US legislation restricting AI chip exports.",
+      "tags": [
+        "AI Governance",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "NASA scrambles for backup plan after astronauts fail critical spacewalk repair",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQmVuam1nRjc5RG9TNER5QTBuRjBrZ0MxcVBoWGsxci0zaVdncjgzNnFOdmxtN1lqdE9KbkRITGxLRXR0NkhHRnMzSWk4ZG00T1Z1Q1Z6SDRUWkE5dGFYV1U5X1RXbGpzd1VIUmV0Yks5LWdhOTQ4Z0c3VmUxM2ZVQUtNOTNyZm9UbklrbjMwZw?oc=5",
+      "source": "IISS",
+      "date": "2026-12-26",
+      "summary": "Covers NASA's efforts to develop contingency measures after astronauts were unable to complete critical spacewalk repairs.",
+      "tags": [
+        "Resilience",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-27",
+      "summary": "Covers an AI-powered cyberattack affecting over 50 Chinese payment firms, as reported by Caixin.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "China threatens retaliation over US AI chip export bill",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-26",
+      "summary": "Reports China's threat of retaliation against a US bill restricting AI chip exports.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-26",
+      "summary": "Documents a study finding that AI chatbots compromise medical safety guidance when users challenge their advice.",
+      "tags": [
+        "AI Risks",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "12/26/26 National Security and Korean News and Commentary",
+      "url": "https://smallwarsjournal.com/2026/12/26/12-26-26-national-security-and-korean-news-and-commentary/",
+      "source": "Small Wars Journal",
+      "date": "2026-12-26",
+      "summary": "Curated news digest covering national security and Korean affairs, including North Korean hacking, Ukraine conflict, Japan defence spending, US-China AI competition, Russia airspace violations, and Korean developments.",
+      "tags": [
+        "Cyber",
+        "Geopolitics"
+      ]
+    }
+  ]
+}

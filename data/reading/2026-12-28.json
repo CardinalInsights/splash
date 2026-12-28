@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:06:33+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "AI is brilliant at spotting patterns. That's why I trust the locks that have none",
+      "url": "https://www.computerweekly.com/opinion/AI-is-brilliant-at-spotting-patterns-Thats-why-I-trust-the-locks-that-have-none",
+      "source": "Computer Weekly",
+      "date": "2026-12-27",
+      "summary": "An Anthropic AI algorithm discovered a theoretical crack in post-quantum encryption adopted to resist quantum computers in December 2026. Exploiting it would require vastly larger machines than currently exist. The NSA subsequently urged operators of sensitive systems to accelerate transition to quantum-resistant encryption based on private AI company disclosures.",
+      "tags": [
+        "AI Risks",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Ryan Fedasiuk on AI, China, and Export Controls",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnVQNFJuZ3puYWs4a1dTTUZSTE9wblFMbkY0cXR6aVZjbWVvdzBQZ3FHY09fcjBSQWc1U29hUld3dEpjYTRiX1oya0tqbGIwaWtMb2FyT0JhSGVJcWszcjY1TmdmVFJZc2dTa29tZEEzSm43U29sVTFVREt4VnplZnJWTVZpZXc2MXNKR0N0U0FvZm0yWE1RR2hDUmYtQUJx?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-28",
+      "summary": "Article concerns Ryan Fedasiuk's views on AI, China, and export controls. No text supplied; unable to summarise content.",
+      "tags": [
+        "AI Governance",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "source": "The Register",
+      "date": "2026-12-28",
+      "summary": "Article reports that Hollywood-style cyberattacks became reality in 2026 due to AI, with former FBI cyber official noting patching becomes overnight emergency. No further details supplied.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "date": "2026-12-28",
+      "summary": "Springer Nature's websites, including Nature and BioMed Central, went offline for three days following a cyberattack detected 24 December. The publisher proactively suspended systems during investigation, reporting no evidence of customer data compromise, but cutting researchers' access to thousands of peer-reviewed articles.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "date": "2026-12-28",
+      "summary": "President Trump refuses to sign the Export Controls Modernization Act of 2026, calling it misguided and damaging to US-China relations, but allows it to become law. Congress unanimously passed the legislation, which bans sales of Nvidia's advanced Blackwell chips to China, prompted by chip smuggling concerns.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "date": "2026-12-28",
+      "summary": "AI-generated writing proliferates across fanfiction sites, newspapers, literary journals and magazines. Publishers withdraw books by authors accused of using AI; literary prizes awarded to potentially AI-generated stories. Pangram, an AI-detection startup founded 2023, aims to rebuild trust but becomes symbol of fractured discourse instead.",
+      "tags": [
+        "Information Disorder",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Everything We Know About the US Attack on Cuba",
+      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "source": "Wired",
+      "date": "2026-12-28",
+      "summary": "Washington reports it destroyed an arsenal of Cuban drones threatening US territory. Cuba denies possessing weapons capable of attacking the United States and has severed diplomatic relations.",
+      "tags": [
+        "Drones",
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlJWMkNLMWJmLVNwMlp5cE5KTlJkOHFReHlScGpveHJnYUQtY0k5NGlHZUdRTTQyQ2FQSkFLVGxHX3VZWFRnTnpOa3ZUcWNET3RRa2k5X0RONldWMmk5Snp2YlViUzJGcU5fVjh5d1RsZ1A3MGExc3Q0dVRuLVZqQllHNE9JanZTMzQ3cDdmd3Nra3hKM1E?oc=5",
+      "source": "IISS",
+      "date": "2026-12-28",
+      "summary": "Article concerns experts' assessment of whether Cuba's drone programme could threaten US. No text supplied; unable to summarise content.",
+      "tags": [
+        "Drones",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Focus: Banks’ new No. 1 priority: Keeping hackers out, whatever it costs",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
+      "source": "IISS",
+      "date": "2026-12-28",
+      "summary": "Covers banks' cybersecurity priorities and efforts to prevent hacking attacks, with focus on resource allocation and cost considerations for security measures.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Trump calls Taiwan part of China in social media post",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-28",
+      "summary": "Reports Trump's social media post characterising Taiwan as part of China.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlJWMkNLMWJmLVNwMlp5cE5KTlJkOHFReHlScGpveHJnYUQtY0k5NGlHZUdRTTQyQ2FQSkFLVGxHX3VZWFRnTnpOa3ZUcWNET3RRa2k5X0RONldWMmk5Snp2YlViUzJGcU5fVjh5d1RsZ1A3MGExc3Q0dVRuLVZqQllHNE9JanZTMzQ3cDdmd3Nra3hKM1E?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-28",
+      "summary": "Examines uncertainty amongst experts regarding whether Cuba's drone programme poses a threat to the United States.",
+      "tags": [
+        "Drones",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-28",
+      "summary": "Reports Russian strikes on Ukraine causing deaths and power outages ahead of planned ceasefire negotiations.",
+      "tags": [
+        "Geopolitics",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Focus: Banks’ new No. 1 priority: Keeping hackers out, whatever it costs",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-28",
+      "summary": "Covers banks' cybersecurity priorities and efforts to prevent hacking attacks, with focus on resource allocation and cost considerations for security measures.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NHcEdCdlBwU24zRkNLVzd6eVE1d2x5TmR2bFlOR0J3MTVyTWo4enEzdUgtQXg0blUxN0NOS1h5c2NsbVlld3djNTBDejVCQ0NpdGdxWTRFMndoWjJuNnZXaUJ1WHNtTXNtRmwwc0x1a2MzQ2I1bi1wQkxDdHdNMl9nMkRUS1lsQUNHUFJ6anY5R0xxcF9zRUJ5Y3o3SzM2LWZSSnlXdnNYYnNXbkZreVc0T1lxeWVVM3I0YlprQ2ZGMDhyeF9xWDFRR2Q1a3ZVcnc?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-28",
+      "summary": "Covers NASA's movement of the 'short stack' Artemis III SLS rocket to launch pad, with live viewing available.",
+      "tags": [
+        "Space",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "source": "The Record",
+      "date": "2026-12-28",
+      "summary": "Fraudulent emails in German and English sent to attendees of the 40th Chaos Communication Congress falsely claimed a security threat to the conference and participants.",
+      "tags": [
+        "AI Governance",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "source": "The Record",
+      "date": "2026-12-28",
+      "summary": "French law firm with high-profile clients including Telegram founder Pavel Durov confirmed cyberattack after ransomware group claimed responsibility for the incident.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+      "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "source": "The Record",
+      "date": "2026-12-28",
+      "summary": "Cyberattack disrupted most electronic services of Krakow's municipal administration, preventing residents from obtaining official documents, making payments, and accessing public transportation services.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+      "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+      "source": "The Register",
+      "date": "2026-12-28",
+      "summary": "Researchers are developing methods to trace the inner workings of large language models, investigating their mechanisms and suggesting improved terminology for the field.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+      "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+      "source": "War on the Rocks",
+      "date": "2026-12-28",
+      "summary": "Ukraine's healthcare systems have innovated battlefield medicine through necessity during four years of war, whilst U.S. military medical engagement in current conflicts remains peripheral despite modern warfare's healthcare demands.",
+      "tags": [
+        "Future Defence",
+        "Drones"
+      ]
+    },
+    {
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "source": "Wired",
+      "date": "2026-12-28",
+      "summary": "Guidance on taking precautions to verify that device cameras and microphones are not being used for surveillance.",
+      "tags": [
+        "Privacy"
+      ]
+    }
+  ]
+}

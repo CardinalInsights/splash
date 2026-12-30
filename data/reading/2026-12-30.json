@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:30:04+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUo3WDFCSXVIa0dLbzNIRGg0dDNwaFl1bzJ2d3ZZb0hoTEZaTThzVkQyQTVxamhPRzlkMDFTWjVLTVB4TVpsSUNpNHVEcFA0S0ZxbXdHNlVqM3FvaWY4c0VKS2pDSkNrYlRGdjhuXy14S01TSzhzYUJyQzFUNWtCRnN2V0F0SHBybU42NDBDa3NYXzVzaWFxOENQWDBjVWtQZ3FmTlYzWDh5QjJuT1hYYWVrSkNRZ1hFVndHMnp2V3BOamZj?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-29",
+      "summary": "Explores legal frameworks for AI agents by drawing parallels to how law treats ships, corporations, and rivers; discusses potential legal structures for autonomous AI systems.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-30",
+      "summary": "Reports hacker stole Gemini 4 AI code during Christmas cyberattack on Google systems, according to company disclosure.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Slovakia confirms cyberattack on government systems",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "source": "The Record",
+      "date": "2026-12-30",
+      "summary": "Slovakia's Government Office took services offline as precaution following cyberattack on systems supporting prime minister and cabinet.",
+      "tags": [
+        "Cyber",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "source": "The Record",
+      "date": "2026-12-30",
+      "summary": "Researcher reports hacker deployed autonomous AI to scan Uzbekistan's internet infrastructure, gaining access to dozens of systems in approximately 16 hours.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "source": "The Record",
+      "date": "2026-12-29",
+      "summary": "Wyoming declared state of emergency after experiencing series of separate, similarly styled cyberattacks targeting state websites and infrastructure.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "source": "The Register",
+      "date": "2026-12-29",
+      "summary": "Google reports attacker stole code from two AI models; FBI reportedly investigating the theft.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source": "The Verge",
+      "date": "2026-12-30",
+      "summary": "Snapchat agreed to 90-minute daily time limit for teens, nighttime restrictions, and feed controls in US child safety settlement. Paying $350 million to 39 states and territories; potentially $500 million if more join.",
+      "tags": [
+        "Child Safety",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "date": "2026-12-30",
+      "summary": "FBI investigating cyberattack enabling hackers to steal code from Gemini 4 Hydrogen and Carbon models. Extent of theft unconfirmed; speculation includes possible theft of model weights determining AI outputs.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "date": "2026-12-30",
+      "summary": "2026 saw frequent AI security breaches. Anthropic's model detecting operating system and web browser vulnerabilities was accessed by unauthorised users and later pulled offline for national security reasons. Multiple cybersecurity incidents emerged throughout the year.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired",
+      "date": "2026-12-30",
+      "summary": "AI agents pose new privacy threats beyond targeted advertising. The piece warns of privacy destruction when AI agents are deployed to solve personal problems, though specific mechanisms are not detailed in the supplied text.",
+      "tags": [
+        "Privacy",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Top 10 quantum computing stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655690/Top-10-quantum-computing-stories-of-2026",
+      "source": "Computer Weekly",
+      "date": "2026-12-30",
+      "summary": "Quantum computing shifted from theoretical to government-purchased technology in 2026. UK committed £1bn over four years for quantum at scale. Microsoft's Discovery AI tool halved development time for viable quantum computers. HSBC and NatWest partnered with quantum researchers on financial applications.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Gaming, Radicalisation, and Prevention: The European Policy Approach to Threats and Opportunities in the Gaming Spaces",
+      "url": "https://gnet-research.org/2026/12/29/gaming-radicalisation-and-prevention-the-european-policy-approach-to-threats-and-opportunities-in-the-gaming-spaces/",
+      "source": "GNET",
+      "date": "2026-12-29",
+      "summary": "EU policy addresses gaming spaces as counterterrorism and violent extremism concerns. ProtectEU Agenda 2026 proposes cooperation between gaming sector and law enforcement, guidance to prevent recruitment, and Europol capability to monitor misuse in gaming ecosystems.",
+      "tags": [
+        "Terrorism",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+      "source": "IISS",
+      "date": "2026-12-30",
+      "summary": "No text supplied. Item concerns alleged theft of Gemini 4 AI code during Christmas intrusion by hacker, according to Google.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "The year... in space: The best space stories of 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0MxUTFFTWFVQno2dTJlbkVtbmN4WkFtSUxRZWtvTjlERmtTNVFkZFh3S2pZemdPVlRpOGZNYnlLQ3UxWExjbTcwYWN1ajNKNE82S19NUHJydHRsOVB3dThUY1BTYk8tSm9pUzN2dHdWb19iTE9QakxwT2VNTWY3VERzcTZpM1U?oc=5",
+      "source": "IISS",
+      "date": "2026-12-29",
+      "summary": "No text supplied. Item covers notable space stories from 2026.",
+      "tags": [
+        "Space"
+      ]
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-30",
+      "summary": "Neural implant trainers work with patients like ALS sufferers to train brain-computer interfaces translating neural signals to speech. The role involves weekly sessions, algorithm refinement, patience with uncertain outcomes, and accepting the position may become obsolete as technology automates.",
+      "tags": [
+        "AI Governance",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-30",
+      "summary": "No text supplied. Item title concerns Trump's deceptive operations regarding Iran policy.",
+      "tags": [
+        "Geopolitics",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3BwdXotZy1WUWh0TFpNaWVlWmN0TU1iT1Vxc3QxWGFTMFdwSVBBWVJRUzRLQW42RXBiWDNmQ0UtS3lMaU05LTRiVnRKYTFsbVl6enFuNmtzY3k1RDJzOEJxNjdvNVRTLXdkNG45ZU5nSXNaOVNmMGF2VmNRNUo4UzBXbmtreG1rV0FDdFRQd1dIZw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-30",
+      "summary": "Mozambique has confirmed attacks on religious communities following reports of beheadings of 34 Christians. The item covers the government's acknowledgement of these violent incidents targeting faith groups.",
+      "tags": [
+        "Terrorism",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Russia and Ukraine begin prisoner swap despite barrages and before brief ceasefire begins",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-30",
+      "summary": "Russia and Ukraine have initiated a prisoner exchange despite ongoing military bombardments, occurring before a scheduled brief ceasefire begins. The item reports on this exchange proceeding amid continued hostilities.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-29",
+      "summary": "Astronauts have successfully restored International Space Station functionality during their third spacewalk to repair the station's cooling system. The item covers this maintenance operation and its successful completion.",
+      "tags": [
+        "Space",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "The year... in space: The best space stories of 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0MxUTFFTWFVQno2dTJlbkVtbmN4WkFtSUxRZWtvTjlERmtTNVFkZFh3S2pZemdPVlRpOGZNYnlLQ3UxWExjbTcwYWN1ajNKNE82S19NUHJydHRsOVB3dThUY1BTYk8tSm9pUzN2dHdWb19iTE9QakxwT2VNTWY3VERzcTZpM1U?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-29",
+      "summary": "Overview of notable space stories from 2026. The item provides an annual summary of significant space-related events and achievements from the year.",
+      "tags": [
+        "Space"
+      ]
+    }
+  ]
+}

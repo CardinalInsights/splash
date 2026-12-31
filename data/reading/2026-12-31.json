@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:40:01+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "Top 10 police technology stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655758/Top-10-police-technology-stories-of-2026",
+      "source": "Computer Weekly",
+      "date": "2026-12-31",
+      "summary": "UK government rolled out facial recognition technology to police and immigration enforcement in 2026 without dedicated legislation. Computer Weekly reported on expansion to civil immigration offences, legal challenges, opposition, and unlawful custody image retention. Also investigated Europol's shadow IT system.",
+      "tags": [
+        "Future Policing",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Top 10 investigations, surveillance, privacy and encryption stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026",
+      "source": "Computer Weekly",
+      "date": "2026-12-31",
+      "summary": "Computer Weekly investigations revealed six UK police forces contracted with Palantir; HMRC built surveillance technology capturing mobile phone data; French cyber spies hacked EncroChat encrypted phones causing thousands of arrests; Europol stored sensitive data on inadequate systems; UK Investigatory Powers Tribunal confirmed secret notice enabling iCloud access.",
+      "tags": [
+        "Privacy",
+        "AI Governance",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Top 10 data sovereignty stories of 2026",
+      "url": "https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026",
+      "source": "Computer Weekly",
+      "date": "2026-12-31",
+      "summary": "Data sovereignty debate shifted from location-based promises to complex questions about law, encryption keys and audit rights. Hyperscalers repackaged sovereignty into tiered offerings whilst suppliers outpaced legislators. Europe pursued tech independence but faced trade-offs between sovereignty, competitiveness and affordability.",
+      "tags": [
+        "Sovereignty",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Working Paper: The Operational Use and Governance of Automated License Plate Readers: Evidence from 1,544 U.S. Police Agencies and 22 Million Search Records",
+      "url": "https://www.crimrxiv.com/pub/jtgpiyym",
+      "source": "CrimRxiv",
+      "date": "2026-12-31",
+      "summary": "Study analyses transparency portals covering 1,544 US law enforcement agencies across 45 states, examining 22.3 million automated licence plate reader search records to assess routine operational use and governance practices beyond debates on data retention and sharing.",
+      "tags": [
+        "Future Policing",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Misogyny in Gaming Spaces: An Expansion to the Extremist and Terrorist Games Database",
+      "url": "https://gnet-research.org/2026/12/30/misogyny-in-gaming-spaces-an-expansion-to-the-extremist-and-terrorist-games-database/",
+      "source": "GNET",
+      "date": "2026-12-30",
+      "summary": "Misogynistic violent extremism, accelerated by the manosphere, increasingly exploits video games and gaming platforms. The Extremist and Terrorist Games Database was expanded to document this trend, recognising misogyny as connected to broader violent extremism, particularly amongst teenagers and young adults.",
+      "tags": [
+        "Terrorism",
+        "VAWG",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3hRWnhVLXVjTWFlYkhiQm5obFZqdWNldHByNlUxdWJJM0pRUm9EcDQ2QnVfQTBWOUhBbW9NbXpPVFRMSEtZV054TlRiWXNsZmNyUlQySkx4WFZUaVI5X2FIb0tMV2VDM0dtbE1nV01YWU1aNEF4ZExJM2FXX2pQRjFTM0I0YnZnc18yS0E5MXJRbTBIQzNkMlRIVHhTenR6Y2dWUkpjdE9IS25o?oc=5",
+      "source": "IISS",
+      "date": "2026-12-31",
+      "summary": "No text supplied; title indicates report on retail cyber-attacks with Woolworths announcing $1 billion lost sales and David Jones pausing gift cards.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3hRWnhVLXVjTWFlYkhiQm5obFZqdWNldHByNlUxdWJJM0pRUm9EcDQ2QnVfQTBWOUhBbW9NbXpPVFRMSEtZV054TlRiWXNsZmNyUlQySkx4WFZUaVI5X2FIb0tMV2VDM0dtbE1nV01YWU1aNEF4ZExJM2FXX2pQRjFTM0I0YnZnc18yS0E5MXJRbTBIQzNkMlRIVHhTenR6Y2dWUkpjdE9IS25o?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-31",
+      "summary": "No text supplied; title indicates report on retail cyber-attacks with Woolworths announcing $1 billion lost sales and David Jones pausing gift cards.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+      "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+      "source": "NCSC",
+      "date": "2026-12-30",
+      "summary": "NCSC CEO emphasises urgent action required on post-quantum cryptography migration following US advisory update.",
+      "tags": [
+        "Cyber",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Challenges When Collaborating with China on Super Intelligence Research",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4104-1.html",
+      "source": "RAND research reports",
+      "date": "2026-12-31",
+      "summary": "Report identifying and analysing risks that may emerge from participating in super intelligence research collaboration with Chinese research institutions.",
+      "tags": [
+        "AI Governance",
+        "AI Risks",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "source": "The Record",
+      "date": "2026-12-31",
+      "summary": "French government took tax website offline and suspended driver's licence applications following cyber intrusion. Prime Minister warned of unprecedented wave of cyberattacks disrupting public services.",
+      "tags": [
+        "Cyber",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "date": "2026-12-31",
+      "summary": "At least 18 banks across six European countries restricted online services over two weeks due to security breaches or precautionary measures amid concerns about AI-enabled cyberattacks on financial sector.",
+      "tags": [
+        "Cyber",
+        "AI Risks",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "source": "The Record",
+      "date": "2026-12-30",
+      "summary": "NSA and other agencies identified four vulnerable cryptologic algorithms requiring replacement with higher-security, post-quantum encryption to protect organisations.",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Defining Cybercrime in Terms of Routine Activity and Spatial Distribution: Issues and Concerns",
+      "url": "https://www.crimrxiv.com/pub/6tr2zdk9",
+      "source": "CrimRxiv",
+      "date": "2026-12-31",
+      "summary": "Published research examining cybercrime definitions using routine activity theory and spatial distribution analysis, addressing conceptual issues and concerns in the field.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "Integrated Model of Cybercrime Dynamics: A Comprehensive Framework for Understanding Offending and Victimization in the Digital Realm",
+      "url": "https://www.crimrxiv.com/pub/1yi5lavm",
+      "source": "CrimRxiv",
+      "date": "2026-12-30",
+      "summary": "Published research presenting comprehensive framework for understanding cybercrime dynamics, integrating theories of offending and victimisation in digital contexts.",
+      "tags": [
+        "Cyber",
+        "Future Crime"
+      ]
+    },
+    {
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0FjTGxUY2twT3hYbjRoVGVGblduZXBtX0tXcTNzRFJweFpsY0tHUDREaTFJa2RYODRIRnF6bEFkZkdHOVpWX1VvcHhGb1g0amZ4ekxGSXRWc1I0R3F0WGxVM0g4bExySFVIUkxKXzNWTlJPUUt3Yl9sVktHcU1CVw?oc=5",
+      "source": "IISS",
+      "date": "2026-12-30",
+      "summary": "Report documents institutional failures that enabled abuse at New Mexico ranch.",
+      "tags": [
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "source": "IISS",
+      "date": "2026-12-31",
+      "summary": "Report on China's Xi calling for peaceful Taiwan relations whilst Trump remarks generate concern.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-31",
+      "summary": "Russia and Ukraine observed a two-day New Year ceasefire and exchanged hundreds of prisoners.",
+      "tags": [
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
+      "source": "IISS",
+      "date": "2026-12-31",
+      "summary": "Examines how Tehran's secret plans and a critical mistake altered the course of the Iran War.",
+      "tags": [
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Every Browser Has To Add This Privacy Switch In 2027",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPam9fTU1vZWN0bWNVV1h3MjJnbVhjZ0h6amtUZG1LYnF3YVRfTzFEeE9vM2FicW5WbWNZei1icHk0ZVhmbDRZWWxJOFRHc201YXFiZ3J4dlNfSjJGcmxCTExnckszVVlERTgxUXVGQU9NOFIzM28tWEs4cFNyWGRLeks3X1VBVUtBTEE?oc=5",
+      "source": "IISS",
+      "date": "2026-12-31",
+      "summary": "Reports that all browsers must implement a specific privacy switch by 2027.",
+      "tags": [
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Trump Submits to Congress War Powers Report on Cuba Strikes",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTRtMGpBd1VHT3UxcGktQ1VmY0JQVW5pMjJ0WklJTkZXdDhCOWNjYnNycGZXTkYyazliY0REdDgxbWpYRnVvU1FzLVJiN0pweHRENTRJNnR6ay01djJ6NFZwcHU4WlVnYzFSTjNoYnZ1V2U1cTRwdzU4ODRQbkVVTW9xQkJsZ2h1UXBtdVZPczZmeEN4RzZiTzBxcHQ?oc=5",
+      "source": "Lawfare",
+      "date": "2026-12-30",
+      "summary": "Trump submitted a War Powers Report to Congress regarding strikes on Cuba.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    }
+  ]
+}

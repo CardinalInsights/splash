@@ -1,0 +1,217 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:59:12+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "source": "The Register",
+      "date": "2026-12-31",
+      "summary": "NSA has identified cryptographic algorithms that artificial intelligence has weakened, creating urgent work for security teams.",
+      "tags": [
+        "AI Risks",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "date": "2027-01-01",
+      "summary": "New state laws effective January 1st regulate AI and social media, including bans on algorithmic feeds for children, transparency requirements for frontier AI companies, and restrictions on AI chatbot interactions with minors.",
+      "tags": [
+        "AI Governance",
+        "Online Harms"
+      ]
+    },
+    {
+      "title": "The Online Afterlife of the Milwaukee Attack: Extremist Narratives, Supporters and Detractors",
+      "url": "https://gnet-research.org/2026/12/31/the-online-afterlife-of-the-milwaukee-attack-extremist-narratives-supporters-and-detractors/",
+      "source": "GNET",
+      "date": "2026-12-31",
+      "summary": "Analysis of online extremist responses to a December 11th attack on an Islamic centre in Milwaukee, examining the perpetrator's neo-Nazi manifesto themes including Great Replacement and white genocide conspiracy theories, and subsequent ideological spread across platforms.",
+      "tags": [
+        "Terrorism",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG83ZS1sSWE1RVJ0NjZvVmdtRUgwb3N6V25taE4zTXlsdk5lU0RtQS1zY2NXYzFiS3dNR2RfVDFBMDhZbEtid2ZiT0FwdXk1ZGRvbDA2TlI5c2VQTXkxQWkwcElyVmwzNlBOTjVEXzBCVWh5TTlfZkZhdmdrX0R5Mzk1a3NFeFY0U2xBM3ROdkwycUZuYnNXMmVHNDVGVldsUXJWaHhzVk1YMy1rX2pPWUFpMEZ0VU0wSi1qaXFQZEYydlg4NXp3bjlaTFU?oc=5",
+      "source": "IISS",
+      "date": "2027-01-01",
+      "summary": "Covers new regulations taking effect January 1st affecting drug costs, minimum wage, and AI policy.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmQUVDRkRQTlctWF9malExbjVUZGF5M05lTGZrR2o2dURxNm9lRnZkdXc2ZUs3akRTMEhSTTFwNXBwY3pGaUdSSUZaX040aV9qQ09SSHJiUlZhcThPUEpjOHEwX0Nyb09OVjlqSm1pUWhTS3lFdXlSRw?oc=5",
+      "source": "IISS",
+      "date": "2026-12-31",
+      "summary": "Reports vulnerability affecting millions of iPhones and provides protective measures for users.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG83ZS1sSWE1RVJ0NjZvVmdtRUgwb3N6V25taE4zTXlsdk5lU0RtQS1zY2NXYzFiS3dNR2RfVDFBMDhZbEtid2ZiT0FwdXk1ZGRvbDA2TlI5c2VQTXkxQWkwcElyVmwzNlBOTjVEXzBCVWh5TTlfZkZhdmdrX0R5Mzk1a3NFeFY0U2xBM3ROdkwycUZuYnNXMmVHNDVGVldsUXJWaHhzVk1YMy1rX2pPWUFpMEZ0VU0wSi1qaXFQZEYydlg4NXp3bjlaTFU?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2027-01-01",
+      "summary": "Covers new regulations taking effect January 1st affecting drug costs, minimum wage, and AI policy.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmQUVDRkRQTlctWF9malExbjVUZGF5M05lTGZrR2o2dURxNm9lRnZkdXc2ZUs3akRTMEhSTTFwNXBwY3pGaUdSSUZaX040aV9qQ09SSHJiUlZhcThPUEpjOHEwX0Nyb09OVjlqSm1pUWhTS3lFdXlSRw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2026-12-31",
+      "summary": "Reports vulnerability affecting millions of iPhones and provides protective measures for users.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Zoox Patents Call Sorting That Gets Human Help to Urgent Robotaxis First",
+      "url": "https://patentlyze.com/patent/zoox-ranking-which-robotaxi-gets-human-help-first/",
+      "source": "Patentlyze",
+      "date": "2027-01-01",
+      "summary": "Zoox patent application describes software that prioritises driverless car support requests by risk level when multiple vehicles simultaneously request human assistance.",
+      "tags": [
+        "Future Defence",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Intel Patents AI Chip Wiring That Moves More Data in the Same Space",
+      "url": "https://patentlyze.com/patent/intel-lopsided-wiring-speeds-up-ai-chips/",
+      "source": "Patentlyze",
+      "date": "2027-01-01",
+      "summary": "Intel's patent application identifies asymmetrical data flow in AI chips where traffic moves predominantly one direction, yet wiring distributes capacity evenly. The proposed solution allocates more wiring lanes to the busy direction without increasing overall space.",
+      "tags": [
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "IBM Patents Practice Code That Fills Gaps in What AI Coding Tools Know",
+      "url": "https://patentlyze.com/patent/ibm-filling-gaps-what-ai-coding-tools-learn/",
+      "source": "Patentlyze",
+      "date": "2027-01-01",
+      "summary": "IBM's patent application describes a method to identify gaps in programming language knowledge acquired by AI trained on real-world code examples, then automatically generates practice code to fill those gaps.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Wing Patents Drone Software That Finds the Way Home When GPS Fails",
+      "url": "https://patentlyze.com/patent/google-drones-fly-home-landmarks-gps-fails/",
+      "source": "Patentlyze",
+      "date": "2027-01-01",
+      "summary": "Wing's patent application equips drones with visual memory. Cameras record scenery along GPS-enabled routes; if GPS fails, drones recognise landmarks to navigate home independently.",
+      "tags": [
+        "Drones"
+      ]
+    },
+    {
+      "title": "IBM Patents an AI Coding Helper That Studies Your Data Before Writing Code",
+      "url": "https://patentlyze.com/patent/ibm-ai-coding-tool-checks-data-first/",
+      "source": "Patentlyze",
+      "date": "2027-01-01",
+      "summary": "IBM's patent application describes an AI coding helper that analyses a company's data first, then routes the coding request to an appropriately sized AI model for the task.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "IBM Patents AI That Decides Which App Monitoring Records Are Worth Saving",
+      "url": "https://patentlyze.com/patent/ibm-ai-cuts-duplicate-app-monitoring-records/",
+      "source": "Patentlyze",
+      "date": "2027-01-01",
+      "summary": "IBM's patent application gives AI the responsibility to evaluate software system behaviour records, retaining significant ones whilst discarding near-duplicate entries.",
+      "tags": [
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "The Year to Resist the Online ID Check",
+      "url": "https://reclaimthenet.org/the-year-to-resist-the-online-id-check",
+      "source": "Reclaim The Net",
+      "date": "2026-12-31",
+      "summary": "Multiple US states implement age verification laws starting January 2027. California's Digital Age Assurance Act requires users to supply age information to devices and apps. Laws in California, Indiana, South Carolina, Vermont, Alabama, and New York impose age checks before accessing personalized feeds and addictive features.",
+      "tags": [
+        "Child Safety",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Judge Refuses to Block California Law Requiring Age Checks for Personalized Feeds",
+      "url": "https://reclaimthenet.org/california-age-check-law-personalized-feeds-court-ruling",
+      "source": "Reclaim The Net",
+      "date": "2026-12-31",
+      "summary": "A federal judge refused to block California law AB 1709 requiring age verification for personalized feeds. Google, Meta, and TikTok sought preliminary injunctions but failed. The judge rejected free speech and federal preemption arguments, finding no constitutional burden in requiring age checks for personalised content.",
+      "tags": [
+        "Child Safety",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "UK Teen Sues Police After Arrest Over Facebook Mockery",
+      "url": "https://reclaimthenet.org/uk-teen-sues-police-facebook-mockery",
+      "source": "Reclaim The Net",
+      "date": "2026-12-31",
+      "summary": "A 15-year-old UK boy sues West Midlands Police for wrongful arrest over Facebook posts mocking a councillor; prosecutors dropped the case. Between 2021-2025, 62,199 people were arrested over online speech in the UK with only 12,292 convicted, highlighting widespread police overreach in enforcing offensiveness laws.",
+      "tags": [
+        "Online Harms",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again.",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "source": "Reclaim The Net",
+      "date": "2026-12-31",
+      "summary": "France's ID agency ANTS was hacked twice in 2023, with the latest breach allegedly exposing 5.4 million civil records, 5 million driver's license applications, and 70,000 ID documents. Despite this, France proposes requiring social media platforms to verify user IDs, raising security concerns about centralised data storage.",
+      "tags": [
+        "Privacy",
+        "Cyber"
+      ]
+    },
+    {
+      "title": "ManxOS steps onto the stage to honor the Isle of Man",
+      "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+      "source": "The Register",
+      "date": "2026-12-31",
+      "summary": "ManxOS is a new digital sovereignty-focused remix of Kubuntu with added AI capabilities, created to honour the Isle of Man.",
+      "tags": [
+        "Sovereignty",
+        "AI Governance"
+      ]
+    }
+  ]
+}

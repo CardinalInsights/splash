@@ -1,0 +1,213 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:45:55+00:00",
+  "topics": [
+    "AI Governance",
+    "AI Risks",
+    "Child Safety",
+    "Cyber",
+    "Drones",
+    "Future Crime",
+    "Future Defence",
+    "Future Policing",
+    "Geopolitics",
+    "Information Disorder",
+    "Online Harms",
+    "Privacy",
+    "Public Sector AI",
+    "Resilience",
+    "Sovereignty",
+    "Space",
+    "Terrorism",
+    "VAWG"
+  ],
+  "entries": [
+    {
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2027-01-02",
+      "summary": "Covers US restrictions on China's access to AI chips following an Nvidia-related incident. No details supplied.",
+      "tags": [
+        "AI Governance",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeExrWXltcjc0c3liQUp2SmVDMHRMdUZ0SlZFUENMV2N4TUVlRUc0aUZsX3VHdDRKSWdkc3BwaVllMlF6al9uRmE2bUFnYmJtTFc0b3V2MngtRlhjZ2h2UXR4ZzdvWFFCd3FCeUlEaGJoRXN1d3I4ZThtaDZ6UllRbzZ3ODJlYi1rYW5idUV0c1BTNlRkWkFfRGFWekNRNTNFY1EtUXJPaG5PeWJ6bG1zbw?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2027-01-01",
+      "summary": "Covers China's proposed draft law calling for strict controls on artificial intelligence to address extreme risks. No details supplied.",
+      "tags": [
+        "AI Governance",
+        "AI Risks"
+      ]
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "date": "2027-01-01",
+      "summary": "Plaud, a popular AI voice recorder brand with 3 million users, announced a data breach where hackers accessed users' private recordings, transcriptions and AI summaries. The incident was detected 15 December.",
+      "tags": [
+        "Cyber",
+        "Privacy"
+      ]
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "date": "2027-01-01",
+      "summary": "Anthropic unintentionally sent Claude chat titles and location data to fraud prevention platform Sift for over two years. The company also recently removed a device monitoring module from its desktop application.",
+      "tags": [
+        "Privacy",
+        "AI Governance"
+      ]
+    },
+    {
+      "title": "Officer Fatalities During Warrant Service: Examining Surround and Call-Out",
+      "url": "https://www.crimrxiv.com/pub/mkogarmw",
+      "source": "CrimRxiv",
+      "date": "2027-01-02",
+      "summary": "Descriptive review examining officer fatalities during warrant service operations, distinguishing between initially planned and subsequently adopted surround and call-out tactics, using FBI LEOKA data from 1996–2024.",
+      "tags": [
+        "Future Policing",
+        "Resilience"
+      ]
+    },
+    {
+      "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+      "source": "IISS",
+      "date": "2027-01-02",
+      "summary": "UN nuclear watchdog IAEA confirms Iran conducted attacks on Fordow nuclear facility. No details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "The road back to war: Inside Trump's decision to strike Iran again",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QblZ3d3Q0SHJCb0xGN09LZi1oNjhQTUU4azcybnZRdUpXM1RYLWVFVUJKbUcyMktYWGpaczB2YW5IczgzdUkwYmE3enMtbkpLNkQ3YUVpc3hVZTVLQTB2RWpyaUo2d2cyRnEtbHlVTXU1R1FzdXdPUDVQTm0?oc=5",
+      "source": "IISS",
+      "date": "2027-01-02",
+      "summary": "Examines Trump's decision to authorise strikes against Iran. No details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
+      "source": "IISS",
+      "date": "2027-01-02",
+      "summary": "Cuba expanded its drone programme following a raid on Venezuela, according to testimony from US intelligence chiefs to Congress. No details supplied.",
+      "tags": [
+        "Drones",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+      "source": "IISS",
+      "date": "2027-01-02",
+      "summary": "Covers US restrictions on China's access to AI chips following an Nvidia-related scandal. Title indicates policy action but no details supplied.",
+      "tags": [
+        "AI Governance",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+      "source": "IISS",
+      "date": "2027-01-02",
+      "summary": "Covers Trump's justification for new Iran strikes, citing threats of chemical weapons and aerosolised fentanyl. Title indicates rationale but no details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQy1iNjB1NmdjdVBNSzgwTEtTQ1VHM2FiM3Q0dThpT2hzRjRLYWF5cUQyU291VHkyRjdNc1RjYTNGdktqVFUwRjJpbk14cWRwS3I4UDdTdk8xNTZXTXVhd00xVkJ5UkhWbjNOMW1WTDl0UFp4U1NjWVhlOThFbGMxVTdmeFZaZUhSTTlqUlBkWGpDU1RObWFoeDJjeExHdmZGNTFXRE5uTUVpVVFRb09XeXlCTEZoODRWbUhlN1FxQ2gtc1lvNVM2el8zZ0J1dw?oc=5",
+      "source": "IISS",
+      "date": "2027-01-01",
+      "summary": "Covers Beijing's response to Trump's announced 15-year ban on Chinese car sales, with China vowing countermeasures. No details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Sovereignty"
+      ]
+    },
+    {
+      "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2027-01-02",
+      "summary": "Covers IAEA confirmation that Iran acknowledges attacks on Fordow nuclear facility. Title indicates UN watchdog assessment but no details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "The road back to war: Inside Trump's decision to strike Iran again",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QblZ3d3Q0SHJCb0xGN09LZi1oNjhQTUU4azcybnZRdUpXM1RYLWVFVUJKbUcyMktYWGpaczB2YW5IczgzdUkwYmE3enMtbkpLNkQ3YUVpc3hVZTVLQTB2RWpyaUo2d2cyRnEtbHlVTXU1R1FzdXdPUDVQTm0?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2027-01-02",
+      "summary": "Covers analysis of Trump's decision-making process regarding renewed strikes on Iran. Title suggests insider account but no details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Future Defence"
+      ]
+    },
+    {
+      "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2027-01-02",
+      "summary": "Covers expansion of Cuba's drone programme following Venezuela raid, based on intelligence briefings to Congress. No details supplied.",
+      "tags": [
+        "Drones",
+        "Geopolitics"
+      ]
+    },
+    {
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+      "source": "NATO StratCom COE",
+      "date": "2027-01-02",
+      "summary": "Covers Trump's justification for new Iran strikes, citing threats of chemical weapons and aerosolised fentanyl. Title indicates rationale but no details supplied.",
+      "tags": [
+        "Geopolitics",
+        "Terrorism"
+      ]
+    },
+    {
+      "title": "Iran Faces Near Total Nationwide Internet Blackout",
+      "url": "https://reclaimthenet.org/iran-faces-near-total-nationwide-internet-blackout",
+      "source": "Reclaim The Net",
+      "date": "2027-01-02",
+      "summary": "Iran experienced near-total nationwide internet blackout from 2 January 2027, coinciding with US and Israeli strikes. Government has not confirmed responsibility, though previously shut internet during military operations. Blackout lasted approximately half hour to take effect.",
+      "tags": [
+        "Sovereignty",
+        "Information Disorder"
+      ]
+    },
+    {
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+      "source": "The Register",
+      "date": "2027-01-02",
+      "summary": "Engineers are redesigning power delivery systems for high-capacity GPU datacenters, moving beyond traditional approaches. Solid-state transformers are being considered as a solution to handle the increased voltage demands of megawatt-scale GPU racks.",
+      "tags": [
+        "AI Risks",
+        "Resilience"
+      ]
+    }
+  ]
+}
